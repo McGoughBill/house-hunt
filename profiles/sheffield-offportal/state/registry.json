@@ -11804,7 +11804,7 @@
     "date": "2026-11-30",
     "status": "unknown",
     "url": null,
-    "evidence": "No listing page for this house opened, so no status word could be read for it. About 9 search wordings (street, S2, postcode 1DY, Haybrook, price, for sale) returned no listing that names Darnley Drive with Haybrook at about 170k. The WebSearch budget then ran out ('web search budget is used up'), s"
+    "evidence": "No listing page for this house was found or opened. 13 searches were run (street, S2/S2 1DY, Heeley, Haybrook, price, and the saved ID hay031076614). No search returned a page for Darnley Drive, and the saved Haybrook link never appeared in any result, so it was not fetched. The pages that opened we"
    }
   },
   "H0140-s8-osmaston-road": {
@@ -17595,7 +17595,13 @@
      }
     }
    ],
-   "retries": {}
+   "retries": {},
+   "check": {
+    "date": "2026-11-30",
+    "status": "unknown",
+    "url": null,
+    "evidence": "No listing page for 23 Raleigh Road opened. The saved OnTheMarket link (details/19299394) was never returned by any WebSearch result (about 12 queries: street, S2 3AZ, listing ID, price, agent-less, sold STC wordings), so it was not fetched. Search-returned pages checked, none of them this house: on"
+   }
   },
   "H0218-s2-richards-road": {
    "street": "Richards Road",
@@ -19367,7 +19373,13 @@
      }
     }
    ],
-   "retries": {}
+   "retries": {},
+   "check": {
+    "date": "2026-11-30",
+    "status": "live",
+    "url": "https://www.rightmove.co.uk/properties/87651939",
+    "evidence": "Rightmove listing opened and is this house's own single-house page (3-bed freehold end-of-terrace, Ainsty Road, Nether Edge, Sheffield; agent shown as haus, Sheffield). It shows 'Asking Price £250,000' and no sold, STC, SSTC, sale agreed, under offer or reserved badge in the main listing. The only s"
+   }
   },
   "H0241-s11-guest-road": {
    "street": "Guest Road",
@@ -20213,10 +20225,11 @@
    },
    "check": {
     "date": "2026-11-30",
-    "status": "unknown",
+    "status": "sstc",
     "url": null,
-    "evidence": "No listing page opened. The WebSearch budget for this turn was used up (limit of 200 shared by all agents), so both planned searches returned no results and no search returned a URL to fetch. The saved Zoopla link was not fetched because the prompt only allows fetching URLs that a search in this run"
-   }
+    "evidence": "Zoopla copy (v.zoopla.co.uk/for-sale/details/67789875; single listing, Whitehorne Independent Estate Agents, 3-bed semi-detached): the only status label is \"Sold STC\" (near top, above \"Freehold\"); \"Guide price\" £250,000. Same agent and description on guildproperty.co.uk/property-for-sale/sheffield/s"
+   },
+   "parked": "sstc on listing check 2026-11-30: Zoopla copy (v.zoopla.co.uk/for-sale/details/67789875; single listing, Whitehorne Independent Estate Agents, 3-bed semi-"
   },
   "H0252-s2-delf-street": {
    "street": "Delf Street",
@@ -20548,10 +20561,11 @@
    "retries": {},
    "check": {
     "date": "2026-11-30",
-    "status": "unknown",
+    "status": "gone",
     "url": null,
-    "evidence": "No page could be opened for this house. All three WebSearch calls (street/area/agent/for sale; street/price; agent/street) returned only 'Web search was not performed: this turn's web search budget is used up (limit: 200 WebSearch calls per turn, shared by every agent in it).' No search returned any"
-   }
+    "evidence": "Saved link https://www.zoopla.co.uk/for-sale/details/73863203/ opened only as a search page ('near Wath Road, Sheffield S7', 25 results, no homes found in the exact search area, none on Wath Road). No house-specific listing page opened. The only status-type words on that search page were tags on oth"
+   },
+   "parked": "gone on listing check 2026-11-30: Saved link https://www.zoopla.co.uk/for-sale/details/73863203/ opened only as a search page ('near Wath Road, Sheffield "
   },
   "H0255-s11-ecclesall-road": {
    "street": "Ecclesall Road",
@@ -21555,7 +21569,7 @@
     "date": "2026-11-30",
     "status": "unknown",
     "url": null,
-    "evidence": "No page opened. Three WebSearch calls (Reney Walk S8 for sale Blundells; Reney Walk Sheffield S8 property for sale £190,000; Reney Walk Sheffield S8 house for sale) each returned only: Web search was not performed: this turn's web search budget is used up (limit: 200 WebSearch calls per turn, shared"
+    "evidence": "The saved Blundells link (WDS220306, guide price £190,000) did not come back from any search, so it was not opened or fetched. The only Reney Walk + Blundells single-house page that opened was https://app.zoopla.co.uk/for-sale/details/72894361/ . Its status words: '3 bed end terrace house for sale' "
    }
   },
   "H0266-s11-777-ecclesall-road": {
@@ -23950,10 +23964,11 @@
    "retries": {},
    "check": {
     "date": "2026-11-30",
-    "status": "unknown",
+    "status": "under_offer",
     "url": null,
-    "evidence": "WebSearch budget for this turn was used up, so no search was performed. Three WebSearch attempts (agent and street wording; price wording; rightmove wording) each returned 'Web search was not performed'. No search returned any URL for this house, so no page was fetched. The saved Rightmove link is a"
-   }
+    "evidence": "Rightmove 173778650 opened: heading 'Machon Bank Road, Nether Edge, Sheffield', agent 'Hunters, Sheffield - Crookes', property reference 34562694, 3 bedrooms, end terrace, 907 sq ft. Status label quoted verbatim: 'Recently sold & under offer', sitting between 'Renovation potential' and 'See similar "
+   },
+   "parked": "under_offer on listing check 2026-11-30: Rightmove 173778650 opened: heading 'Machon Bank Road, Nether Edge, Sheffield', agent 'Hunters, Sheffield - Crookes', pr"
   },
   "H0300-s11-frickley-road": {
    "street": "Frickley Road",
@@ -24059,7 +24074,7 @@
     "no chain"
    ],
    "agent": "Whitehorn Estate Agents",
-   "url": "https://whitehornes.co.uk/property-for-sale/ashford-road-sharrowvale-s11/",
+   "url": "https://www.rightmove.co.uk/properties/88787592",
    "status": "judged",
    "verified": false,
    "source": "Rightmove",
@@ -24131,9 +24146,9 @@
    "reprice_from": null,
    "check": {
     "date": "2026-11-30",
-    "status": "unknown",
-    "url": null,
-    "evidence": "No page opened. Three WebSearch calls (street, area, agent and 'for sale' wording; street and area with the price; and a whitehornes.co.uk site-style query) each returned: 'Web search was not performed: this turn's web search budget is used up (limit: 200 WebSearch calls per turn, shared by every ag"
+    "status": "live",
+    "url": "https://www.rightmove.co.uk/properties/88787592",
+    "evidence": "Rightmove listing opened and is a single-house page (3 bedroom terraced house, Ashford Road, Sharrowvale, S11; agent Whitehornes, Banner Cross). No sale-status label on this house's listing: no 'Sold STC', 'SSTC', 'Sale agreed', 'Under offer', 'Sold' or 'Reserved' status. Chain wording only: 'SOLD W"
    }
   },
   "H0302-s11-cruise-road": {
@@ -24549,7 +24564,7 @@
     "date": "2026-11-30",
     "status": "unknown",
     "url": null,
-    "evidence": "No page could be opened. Three WebSearch calls (agent plus street and S8; asking price wording; Rightmove/Zoopla wording) each returned only 'Web search was not performed: this turn's web search budget is used up (limit: 200 WebSearch calls per turn, shared by every agent in it).' With no search res"
+    "evidence": "No page opened that matches this house on street, agent and price. The saved Whitehornes link was never returned by any of 7 searches, so it was not fetched. Nearest candidates, none counted: (a) https://www.guildproperty.co.uk/property-for-sale/sheffield/s8-9jf/4092452 is a Whitehornes (Banner Cros"
    }
   },
   "H0309-s8-lismore-road": {
@@ -25824,7 +25839,13 @@
      }
     }
    ],
-   "retries": {}
+   "retries": {},
+   "check": {
+    "date": "2026-11-30",
+    "status": "live",
+    "url": "https://www.blundells.com/properties/21997212/sales/WDS260401",
+    "evidence": "Blundells single-house listing page opened (found via WebSearch with blundells.com domain filter). Page title: '2 bedroom property for sale in Cartmell Road, Sheffield, S8 - Guide price £190,000'. Heading: 'Cartmell Road, Sheffield, S8 Property for sale' (listing-type label, not a status). Price blo"
+   }
   },
   "H0324-s11-fulmer-road": {
    "street": "Fulmer Road",
@@ -26433,9 +26454,9 @@
    },
    "check": {
     "date": "2026-11-30",
-    "status": "unknown",
-    "url": null,
-    "evidence": "No listing page could be opened. Three WebSearch calls (street+area+agent+for sale; street+guide price; agent+Banner Cross+rightmove) returned no results: the per-turn WebSearch budget (200 calls shared by all agents in this turn) was already used up before this run searched. No search returned any "
+    "status": "live",
+    "url": "https://www.rightmove.co.uk/properties/169310891",
+    "evidence": "Rightmove single-house listing opened (Hunter House Road, Hunters Bar, S11; agent Whitehornes, Banner Cross). Listing-area text: \"GUIDE PRICE £250,000-£260,000\"; \"AVAILABLE TO MARKET WITH NO UPWARD CHAIN AND VACANT POSSESSION ON COMPLETION\"; \"is now available to market with no upward chain\". No Sold"
    }
   },
   "H0331-s8-hackthorn-road": {
@@ -26720,7 +26741,7 @@
     "date": "2026-11-30",
     "status": "unknown",
     "url": null,
-    "evidence": "No listing page could be opened. The WebSearch budget for this turn was used up (limit 200 calls, shared by every agent in the turn), so three searches (street and postcode for sale; Staves agent with 2 bedroom semi; street with price 225,000) each returned 'Web search was not performed' and no resu"
+    "evidence": "No listing page for this house opened. The saved Staves link was not fetched because no search returned it. About 28 listing URLs from searches were checked (Rightmove, Zoopla, OnTheMarket, PrimeLocation, Haybrook, Hunters); none is this house (2-bed semi, Staves, about £225k). Nearest matches were "
    }
   },
   "H0335-s8-6-greenfield-road": {
