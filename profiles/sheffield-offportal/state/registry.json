@@ -970,7 +970,7 @@
     "leasehold"
    ],
    "agent": "Hunters Woodseats",
-   "url": "https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-meersbrook-avenue-meersbrook-sheffield-s8-9eb-s8/34676379/",
+   "url": "https://www.rightmove.co.uk/properties/88522116",
    "status": "judged",
    "verified": true,
    "source": "Hunters",
@@ -1121,10 +1121,10 @@
    "retries": {},
    "reprice_from": null,
    "check": {
-    "date": "2026-11-18",
+    "date": "2026-11-30",
     "status": "live",
-    "url": null,
-    "evidence": "checked in main session"
+    "url": "https://www.rightmove.co.uk/properties/88522116",
+    "evidence": "Opened Rightmove single-house page 88522116: Meersbrook Avenue, Meersbrook, Sheffield, S8 9EB; agent Hunters, Woodseats; 3 bedrooms, House (end terrace). Only status shown for this house: \"Reduced on 07/10/2026\". No Sold STC, SSTC, Sale agreed, Under offer, Sold or Reserved label for this house. The"
    }
   },
   "H0013-s8-norton-lees-crescent": {
@@ -2357,7 +2357,7 @@
     "no chain"
    ],
    "agent": "Redbrik (Sheffield branch)",
-   "url": "https://www.redbrik.co.uk/properties-for-sale/woodseats-road-sheffield-s-8/67353e3f-1a76-47ef-8cd1-1fa8a2dc84cc",
+   "url": "https://www.rightmove.co.uk/properties/169739540",
    "status": "judged",
    "verified": true,
    "source": "Redbrik",
@@ -2515,10 +2515,10 @@
    "retries": {},
    "reprice_from": null,
    "check": {
-    "date": "2026-11-18",
+    "date": "2026-11-30",
     "status": "live",
-    "url": null,
-    "evidence": "checked in main session"
+    "url": "https://www.rightmove.co.uk/properties/169739540",
+    "evidence": "Own single-house page opened (Rightmove 169739540): Redbrik, Sheffield branch; Woodseats Road, Sheffield, S8 (no house number); 3-bedroom mid-terrace; 'Guide Price: £230,000 - £240,000'. No sale-status label on this house. 'Sold Subject To Contract (SSTC)' appears only in the Redbrik SecureMove expl"
    }
   },
   "H0028-s6-43-walkley-street": {
@@ -3351,10 +3351,10 @@
    ],
    "retries": {},
    "check": {
-    "date": "2026-11-18",
+    "date": "2026-11-30",
     "status": "live",
-    "url": null,
-    "evidence": "checked in main session"
+    "url": "https://www.vebra.com/details/property/34277975",
+    "evidence": "Page opened and shows this house's own details: 868 Chesterfield Road, Woodseats, Sheffield, S8 0SH; agent SK Estate Agents; three-bedroom semi-detached. Sentence on page: \"delighted to offer to the market for sale this well proportioned, three bedroom semi-detached property\"; \"situated on this quie"
    }
   },
   "H0036-s8-address-not-given-feed-shows": {
@@ -3900,11 +3900,12 @@
    ],
    "retries": {},
    "check": {
-    "date": "2026-11-18",
-    "status": "live",
+    "date": "2026-11-30",
+    "status": "sstc",
     "url": null,
-    "evidence": "checked in main session"
-   }
+    "evidence": "OnTheMarket single-house page opened. Its own details: 'Rushdale Road, Meersbrook, S8 9QB' (no house number), agent 'Staves Estate Agents- Woodseats', heading '3 bedroom terraced house', label 'Sold STC', label 'Added > 14 days', heading 'No longer on the market', sentence 'This property is no longe"
+   },
+   "parked": "sstc on listing check 2026-11-30: OnTheMarket single-house page opened. Its own details: 'Rushdale Road, Meersbrook, S8 9QB' (no house number), agent 'Sta"
   },
   "H0049-s6-79-cromwell-street": {
    "street": "79 Cromwell Street",
@@ -4131,10 +4132,10 @@
    ],
    "retries": {},
    "check": {
-    "date": "2026-11-18",
-    "status": "live",
+    "date": "2026-11-30",
+    "status": "unknown",
     "url": null,
-    "evidence": "checked in main session"
+    "evidence": "No listing page for 36 Rushdale Avenue opened. The saved Staves link (stavesestateagents.co.uk ...-in-sheffield-64) was never returned by any WebSearch in this run, so it was not fetched. 13 WebSearch queries (street, S8/Meersbrook, Staves, guide price, 'for sale', quoted address) found no Staves li"
    }
   },
   "H0051-s8-615-chesterfield-road": {
@@ -4999,7 +5000,7 @@
    "condition": "good / done",
    "flags": [],
    "agent": "Whitehornes",
-   "url": "https://whitehornes.co.uk/property-for-sale/hollythorpe-road-norton-lees-s8/",
+   "url": "https://street.co.uk/platform/properties/0b2fd8dc-486c-4c04-8b70-d84ba3c2837b",
    "status": "judged",
    "verified": true,
    "source": "Whitehornes",
@@ -5181,10 +5182,10 @@
     "H0060-s8-hollythorpe-road_r3": 1
    },
    "check": {
-    "date": "2026-11-18",
+    "date": "2026-11-30",
     "status": "live",
-    "url": null,
-    "evidence": "checked in main session"
+    "url": "https://street.co.uk/platform/properties/0b2fd8dc-486c-4c04-8b70-d84ba3c2837b",
+    "evidence": "Only status label on the page: 'For Sale'. No 'Sold', 'Under offer', 'Sold STC', 'SSTC', 'Sale agreed' or 'Reserved' found. The page shows agent Whitehornes (Woodseats office address), Hollythorpe Road, Norton Lees, S8, '£280,000 Guide Price', 3 bedrooms. Conflict noted, not counted: a Hunters (Wood"
    },
    "reprice_from": null
   },
@@ -5953,10 +5954,10 @@
    "retries": {},
    "reprice_from": null,
    "check": {
-    "date": "2026-11-18",
+    "date": "2026-11-30",
     "status": "live",
-    "url": null,
-    "evidence": "checked in main session"
+    "url": "https://www.haybrook.com/buying/3-bedroom-house-for-sale/nether-edge-sheffield-s7/hay030769017/",
+    "evidence": "Haybrook listing page opened. Heading: '3 Bedroom mid-terrace house Abbeydale Road, Nether Edge £240,000'. Body: 'Guide Price: £240,000 – £260,000'. No sold or under-offer label for this house. Searched for and not found on the page: Sold STC, SSTC, Sold subject to contract, Sale agreed, Under offer"
    }
   },
   "H0074-s8-derbyshire-lane": {
@@ -6472,10 +6473,10 @@
    ],
    "retries": {},
    "check": {
-    "date": "2026-11-18",
-    "status": "live",
+    "date": "2026-11-30",
+    "status": "unknown",
     "url": null,
-    "evidence": "checked in main session"
+    "evidence": "No page for this house opened. The saved Purplebricks link was not returned by any of 8 searches, so it was not fetched. No search returned a Purplebricks or other listing for Myrtle Drive S2 at about GBP 240,000. The only Myrtle Drive listing found (haushomes, agent Haus, GBP 225,000) returned 'Pro"
    }
   },
   "H0079-s8-upper-albert-road": {
@@ -6984,10 +6985,10 @@
    ],
    "retries": {},
    "check": {
-    "date": "2026-11-18",
-    "status": "live",
+    "date": "2026-11-30",
+    "status": "unknown",
     "url": null,
-    "evidence": "checked in main session"
+    "evidence": "No page for this house opened. The saved Purplebricks link (purplebricks.co.uk/property-for-sale/3-bedroom-terraced-house-sheffield-1227998) was not returned by any of ten searches, so it was not fetched. Fifteen URLs from search results were fetched; none is this house's own page (Crawford Road, ag"
    }
   },
   "H0082-s8-derbyshire-lane": {
@@ -8048,10 +8049,10 @@
    ],
    "retries": {},
    "check": {
-    "date": "2026-11-18",
+    "date": "2026-11-30",
     "status": "live",
-    "url": null,
-    "evidence": "checked in main session"
+    "url": "https://www.reedsrains.co.uk/property/semi-detached-house-for-sale-cockayne-place-sheffield-s8-id-woo240265",
+    "evidence": "Agent's single-house page opened. Page title as returned by search and fetch: '3 bedroom Semi Detached House for sale, Cockayne Place, Sheffield, South Yorkshire, S8'. The only status wording on the page is 'for sale' (title and description). No 'Sold STC', 'SSTC', 'Sale agreed', 'Under offer', 'Res"
    }
   },
   "H0097-s7-cawthorne-grove": {
@@ -8942,11 +8943,12 @@
    ],
    "retries": {},
    "check": {
-    "date": "2026-11-18",
-    "status": "live",
+    "date": "2026-11-30",
+    "status": "sstc",
     "url": null,
-    "evidence": "checked in main session"
-   }
+    "evidence": "Status badge directly below the Share and Save links, above the photo gallery: 'Sold subject to contract'. Other labels on the page: 'Chain free', 'Leasehold'. Main heading: '3 bed terraced house for sale Bingham Road, Woodseats. S8'. Page title: 'Bingham Road, Woodseats. S8, 3 bed terraced house fo"
+   },
+   "parked": "sstc on listing check 2026-11-30: Status badge directly below the Share and Save links, above the photo gallery: 'Sold subject to contract'. Other labels "
   },
   "H0107-s2-174-edmund-road": {
    "street": "174 Edmund Road",
@@ -9280,7 +9282,7 @@
     "leasehold"
    ],
    "agent": "Whitehornes",
-   "url": "https://whitehornes.co.uk/property-for-sale/vincent-road-nether-edge-s7-3/",
+   "url": "https://www.rightmove.co.uk/properties/89371416",
    "status": "judged",
    "verified": true,
    "source": "Whitehornes",
@@ -9584,10 +9586,10 @@
    },
    "reprice_from": null,
    "check": {
-    "date": "2026-11-18",
+    "date": "2026-11-30",
     "status": "live",
-    "url": null,
-    "evidence": "checked in main session"
+    "url": "https://www.rightmove.co.uk/properties/89371416",
+    "evidence": "Rightmove listing opened. Agent Whitehornes, Banner Cross; Vincent Road, Nether Edge, S7; 3 bedroom terraced house; Guide Price £225,000. Status wording quoted from the page: '3 bedroom terraced house for sale in Vincent Road, Nether Edge, S7' and 'AVAILABLE TO MARKET WITH NO UPWARD CHAIN INVOLVED'."
    }
   },
   "H0111-s7-": {
@@ -11663,10 +11665,10 @@
     "H0138-s2-gleadless-road_r3": 1
    },
    "check": {
-    "date": "2026-11-23",
+    "date": "2026-11-30",
     "status": "unknown",
     "url": null,
-    "evidence": "Nearest candidate, NOT confirmed as this house: Rightmove 151534838 opened (search-returned URL). It shows 'Gleadless Road, Sheffield', Haybrook Estate Agents Gleadless branch, semi-detached, 3 bedrooms, 1 bathroom, freehold. The page has no £ price figure and no price wording (checked twice), so 'O"
+    "evidence": "No WebSearch result returned the saved link (hay031074370) or any URL for this house, so the saved link was not fetched. Roughly 15 searches (street, S2, Heeley/Gleadless, Haybrook, 3 bed semi, offers in excess of £180,000, no longer on the market, sold STC) found no listing on Gleadless Road with a"
    },
    "reprice_from": null
   },
@@ -11799,10 +11801,10 @@
     "H0139-s2-darnley-drive_r3": 1
    },
    "check": {
-    "date": "2026-11-18",
-    "status": "live",
+    "date": "2026-11-30",
+    "status": "unknown",
     "url": null,
-    "evidence": "checked in main session"
+    "evidence": "No listing page for this house opened, so no status word could be read for it. About 9 search wordings (street, S2, postcode 1DY, Haybrook, price, for sale) returned no listing that names Darnley Drive with Haybrook at about 170k. The WebSearch budget then ran out ('web search budget is used up'), s"
    }
   },
   "H0140-s8-osmaston-road": {
@@ -13478,10 +13480,10 @@
     "H0162-s7-sheldon-road_r3": 1
    },
    "check": {
-    "date": "2026-11-23",
+    "date": "2026-11-30",
     "status": "unknown",
     "url": null,
-    "evidence": "No listing page for this house opened. About 12 WebSearch wordings (street, S7, Nether Edge, Pattinson, online auction, starting bid, £215,000, Rd/Sheldon Road variants) returned no Pattinson or £215,000 online-auction listing on Sheldon Road. Fetches that opened were other houses: rightmove 8786648"
+    "evidence": "No listing page for this house opened. The saved Pattinson auction search link (p=1&Radius=1&IncludeCommercialProperties=true&OnlineOnly=true&BranchIds=95) failed on fetch with client_error. About 18 WebSearch queries (street, S7, Nether Edge, Pattinson, auction, price, 0191 425 1510) found no Patti"
    }
   },
   "H0163-s8-meersbrook-road": {
@@ -14669,11 +14671,12 @@
    },
    "reprice_from": null,
    "check": {
-    "date": "2026-11-18",
-    "status": "live",
+    "date": "2026-11-30",
+    "status": "sstc",
     "url": null,
-    "evidence": "checked in main session"
-   }
+    "evidence": "CONFLICT between sources for the same house (Reeds Rains ref WOO250110, 3-bed semi, Fraser Road, Reeds Rains Woodseats). Rightmove https://www.rightmove.co.uk/properties/161598785 header reads 'SOLD STC'; also 'Offered Chain Free!'. OnTheMarket https://www.onthemarket.com/details/17062379 reads 'Thi"
+   },
+   "parked": "sstc on listing check 2026-11-30: CONFLICT between sources for the same house (Reeds Rains ref WOO250110, 3-bed semi, Fraser Road, Reeds Rains Woodseats)."
   },
   "H0178-s8-lupton-road": {
    "street": "Lupton Road",
@@ -16704,10 +16707,10 @@
    ],
    "retries": {},
    "check": {
-    "date": "2026-11-18",
+    "date": "2026-11-30",
     "status": "live",
     "url": "https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-falmouth-road-sheffield-s7/34891232/",
-    "evidence": "checked in main session by WebFetch; page opened, no sold/STC label for this house"
+    "evidence": "Hunters listing page opened (agent shown as Sheffield Hunters Bar; 3 bedrooms; no house number shown). Status words on the page: 'Available' (beside the price) and 'For Sale' (heading '3 bedroom House For Sale'). No sold, SSTC, under-offer, reserved, sale-agreed or no-longer-on-market label on this "
    }
   },
   "H0208-s7-wolseley-road": {
@@ -18789,10 +18792,10 @@
    ],
    "retries": {},
    "check": {
-    "date": "2026-11-18",
-    "status": "live",
-    "url": "https://www.rightmove.co.uk/properties/155424092",
-    "evidence": "checked in main session by WebFetch; page opened, no sold/STC label for this house"
+    "date": "2026-11-30",
+    "status": "unknown",
+    "url": null,
+    "evidence": "No page for this house opened. The saved Rightmove link was never fetched because no search returned it. The Staves Ulverston Road listing was not found in 11 searches (street, area, agent, price and saved-ID wordings). Unconfirmed lead: onthemarket.com/details/14232202, agent 'Staves Estate Agent -"
    }
   },
   "H0233-s8-moor-view-road": {
@@ -18967,7 +18970,7 @@
    "condition": "unknown",
    "flags": [],
    "agent": null,
-   "url": "https://www.rightmove.co.uk/properties/173771870",
+   "url": "https://street.co.uk/platform/properties/76ead99f-ee15-479d-9dbc-917a6801dd4f",
    "status": "judged",
    "verified": false,
    "source": "Rightmove",
@@ -19032,10 +19035,10 @@
    ],
    "retries": {},
    "check": {
-    "date": "2026-11-18",
+    "date": "2026-11-30",
     "status": "live",
-    "url": "https://www.rightmove.co.uk/properties/173771870",
-    "evidence": "checked in main session by WebFetch; page opened, no sold/STC label for this house"
+    "url": "https://street.co.uk/platform/properties/76ead99f-ee15-479d-9dbc-917a6801dd4f",
+    "evidence": "Street listing opened. Address line verbatim: 'Richards Road, Heeley, S2'. Agent on page: Whitehornes. Status words on page, verbatim: 'For Sale'. No 'Under Offer', 'SSTC', 'Sold', 'Sale Agreed', 'Reserved' or 'No longer on the market' found. Match basis is street, area and roughly the same price on"
    }
   },
   "H0236-s2-heeley-bank-road": {
@@ -19751,7 +19754,13 @@
      }
     }
    ],
-   "retries": {}
+   "retries": {},
+   "check": {
+    "date": "2026-11-30",
+    "status": "unknown",
+    "url": null,
+    "evidence": "No page for this house opened, so no status word was read from its own page. 13 WebSearch queries (street, S8 and Norton Lees, Saxton Mee, 3362, 92757393, price, SSTC and no-longer-on-market wordings) never returned the saved Rightmove link https://www.rightmove.co.uk/properties/92757393 or the Saxt"
+   }
   },
   "H0246-s8-lees-hall-road": {
    "street": "Lees Hall Road",
@@ -20203,10 +20212,10 @@
     "H0251-s8-woodbank-crescent_r3": 1
    },
    "check": {
-    "date": "2026-11-23",
+    "date": "2026-11-30",
     "status": "unknown",
     "url": null,
-    "evidence": "Saved link (search result for it is tagged 'Just added') opened only as a Zoopla search page, not a house page: 'We couldn't find any homes in your exact search area', '0 results found' for the exact area, then '25 close matches' from nearby areas. No status word applies to a house on that page. No "
+    "evidence": "No listing page opened. The WebSearch budget for this turn was used up (limit of 200 shared by all agents), so both planned searches returned no results and no search returned a URL to fetch. The saved Zoopla link was not fetched because the prompt only allows fetching URLs that a search in this run"
    }
   },
   "H0252-s2-delf-street": {
@@ -20538,10 +20547,10 @@
    ],
    "retries": {},
    "check": {
-    "date": "2026-11-23",
+    "date": "2026-11-30",
     "status": "unknown",
     "url": null,
-    "evidence": "No listing page for this house opened. Six WebSearch runs (street, S7/Nether Edge, Blundells, agent, and price wordings) returned no Blundells listing on Wath Road at about £210,000. The saved link https://www.zoopla.co.uk/for-sale/details/73863203/ never appeared in any search result, so it was not"
+    "evidence": "No page could be opened for this house. All three WebSearch calls (street/area/agent/for sale; street/price; agent/street) returned only 'Web search was not performed: this turn's web search budget is used up (limit: 200 WebSearch calls per turn, shared by every agent in it).' No search returned any"
    }
   },
   "H0255-s11-ecclesall-road": {
@@ -21541,7 +21550,13 @@
      }
     }
    ],
-   "retries": {}
+   "retries": {},
+   "check": {
+    "date": "2026-11-30",
+    "status": "unknown",
+    "url": null,
+    "evidence": "No page opened. Three WebSearch calls (Reney Walk S8 for sale Blundells; Reney Walk Sheffield S8 property for sale £190,000; Reney Walk Sheffield S8 house for sale) each returned only: Web search was not performed: this turn's web search budget is used up (limit: 200 WebSearch calls per turn, shared"
+   }
   },
   "H0266-s11-777-ecclesall-road": {
    "street": "777 Ecclesall Road",
@@ -23932,7 +23947,13 @@
      }
     }
    ],
-   "retries": {}
+   "retries": {},
+   "check": {
+    "date": "2026-11-30",
+    "status": "unknown",
+    "url": null,
+    "evidence": "WebSearch budget for this turn was used up, so no search was performed. Three WebSearch attempts (agent and street wording; price wording; rightmove wording) each returned 'Web search was not performed'. No search returned any URL for this house, so no page was fetched. The saved Rightmove link is a"
+   }
   },
   "H0300-s11-frickley-road": {
    "street": "Frickley Road",
@@ -24107,7 +24128,13 @@
     }
    ],
    "retries": {},
-   "reprice_from": null
+   "reprice_from": null,
+   "check": {
+    "date": "2026-11-30",
+    "status": "unknown",
+    "url": null,
+    "evidence": "No page opened. Three WebSearch calls (street, area, agent and 'for sale' wording; street and area with the price; and a whitehornes.co.uk site-style query) each returned: 'Web search was not performed: this turn's web search budget is used up (limit: 200 WebSearch calls per turn, shared by every ag"
+   }
   },
   "H0302-s11-cruise-road": {
    "street": "Cruise Road",
@@ -24517,7 +24544,13 @@
      }
     }
    ],
-   "retries": {}
+   "retries": {},
+   "check": {
+    "date": "2026-11-30",
+    "status": "unknown",
+    "url": null,
+    "evidence": "No page could be opened. Three WebSearch calls (agent plus street and S8; asking price wording; Rightmove/Zoopla wording) each returned only 'Web search was not performed: this turn's web search budget is used up (limit: 200 WebSearch calls per turn, shared by every agent in it).' With no search res"
+   }
   },
   "H0309-s8-lismore-road": {
    "street": "Lismore Road",
@@ -26397,6 +26430,12 @@
    "retries": {
     "H0330-s11-hunter-house-road_r2": 1,
     "H0330-s11-hunter-house-road_r3": 1
+   },
+   "check": {
+    "date": "2026-11-30",
+    "status": "unknown",
+    "url": null,
+    "evidence": "No listing page could be opened. Three WebSearch calls (street+area+agent+for sale; street+guide price; agent+Banner Cross+rightmove) returned no results: the per-turn WebSearch budget (200 calls shared by all agents in this turn) was already used up before this run searched. No search returned any "
    }
   },
   "H0331-s8-hackthorn-road": {
@@ -26676,6 +26715,12 @@
    "retries": {
     "H0334-s8-178-rushdale-road_r2": 1,
     "H0334-s8-178-rushdale-road_r3": 1
+   },
+   "check": {
+    "date": "2026-11-30",
+    "status": "unknown",
+    "url": null,
+    "evidence": "No listing page could be opened. The WebSearch budget for this turn was used up (limit 200 calls, shared by every agent in the turn), so three searches (street and postcode for sale; Staves agent with 2 bedroom semi; street with price 225,000) each returned 'Web search was not performed' and no resu"
    }
   },
   "H0335-s8-6-greenfield-road": {
