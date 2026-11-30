@@ -1,0 +1,33 @@
+{"id": "H0311-s8-cyprus-road", "run": "3", "live": true, "listing_url": "https://street.co.uk/platform/properties/98f6aa0d-0b23-4079-8205-a81f1f8c36ca", "asking": 270000, "floor_area_m2": 98,
+ "house_type": "end-terrace",
+ "gates": {
+  "area": {"pass": true, "reason": "Cyprus Road, Meersbrook S8 is inside the brief's Meersbrook search area."},
+  "budget": {"pass": true, "reason": "Asking 270000 is at most 325000; asking + 1.15W + C = 270000 + 92000 + 3000 = 365000, at most 425000 (W est.)."},
+  "tenure": {"pass": true, "reason": "unconfirmed: freehold per the run header; listing page not opened; the 2 Cyprus Road sale is recorded as freehold."},
+  "structure": {"pass": true, "reason": "unconfirmed: no survey or structural text seen; listing page not opened."},
+  "vacant": {"pass": true, "reason": "unconfirmed: occupancy not stated in any source seen."},
+  "hall": {"pass": true, "reason": "unconfirmed: listing and floorplan not opened, so where the front door opens is unknown."}
+ },
+ "V": 275000, "v_basis": "Fewer than 3 same-street sales: only 2 Cyprus Road, 23 Mar 2026, 275000, terraced freehold (nethouseprices, domovita); one search summary also shows 250000 on 18 Mar 2026. Condition unknown, so not confirmed done-up. V est.",
+ "W": 80000, "w_basis": "est., no floorplan or photos opened: rewire 8k, heating 5k, kitchen 12k, bathroom 7k, knock-through 10k, windows/decor/floors 25k, roof/external 10k, professional fees 3k; excludes contingency", "C": 3000,
+ "scores": [
+  {"n": 1, "score": 2, "est": true, "evidence": "As bought 270000/98 = 2755 per m2; 2 Cyprus Road 275000/81 = 3395 per m2 (81 m2 from Resi); 81%."},
+  {"n": 3, "score": 2, "est": true, "evidence": "V 275000 equals the only same-street sale found (2 Cyprus Road), so 100%, band 95-100%."},
+  {"n": 4, "score": 4, "est": true, "evidence": "Sector max not found; est. 350000 from the S8 9 semi average of 317288, so 275/350 = 79%."},
+  {"n": 5, "score": 4, "est": false, "evidence": "1053 sq ft = 98 m2 (Zoopla listing summary; page not opened)."},
+  {"n": 6, "score": 4, "est": true, "evidence": "3 bedrooms listed; room sizes unknown, so assume one small."},
+  {"n": 7, "score": 4, "est": true, "evidence": "2 receptions listed; likely one knock-through to open-plan (est.)."},
+  {"n": 8, "score": 3, "est": true, "evidence": "No garden, loft or neighbour extension data seen; est. one route."},
+  {"n": 9, "score": 4, "est": true, "evidence": "Rewire or heating likely for the age and state (est.)."},
+  {"n": 10, "score": 3, "est": true, "evidence": "Full refurb with knock-through est. 7-12 months."},
+  {"n": 11, "score": 3, "est": true, "evidence": "No survey, damp or roof information seen; minor, cause unclear (est.)."},
+  {"n": 12, "score": 3, "est": true, "evidence": "Meersbrook area passes; owner-occupancy and main-road status unknown (est.)."},
+  {"n": 13, "score": 3, "est": true, "evidence": "Walk to Meersbrook Park est. 10-15 min."},
+  {"n": 14, "score": 3, "est": true, "evidence": "Walk to a big supermarket est. 15-20 min."},
+  {"n": 15, "score": 2, "est": true, "evidence": "No drive or garage seen, so street parking assumed; Meersbrook slope est. steep."},
+  {"n": 16, "score": 3, "est": true, "evidence": "Photos not seen; average bones assumed, dated decor not penalised."},
+  {"n": 17, "score": 3, "est": true, "evidence": "End-terrace, plain brick assumed; photos not seen."}
+ ],
+ "anchors": {"Sheffield railway station": "est. 25 min by bus (no source)"},
+ "verdict": "PASS", "biggest_risk": "Layout and condition unverified: listing and floorplan could not be opened (proxy refused), so the hall gate, W and V (one same-street sale, condition unknown) are est.",
+ "sources": ["https://street.co.uk/platform/properties/98f6aa0d-0b23-4079-8205-a81f1f8c36ca", "https://www.zoopla.co.uk/for-sale/details/71235510", "https://nethouseprices.com/house-prices-print/Meersbrook, Sheffield, South Yorkshire", "https://domovita.co.uk/sold-prices/s8", "https://resi.co.uk/house-prices/s8?page=15", "https://www.zoopla.co.uk/house-prices/s8-9/"]}

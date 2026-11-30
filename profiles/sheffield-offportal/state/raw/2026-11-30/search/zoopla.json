@@ -1,0 +1,27 @@
+[
+  {
+    "street": "Todwick Road",
+    "area": "Woodseats",
+    "postcode_district": "S8",
+    "price_gbp": 200000,
+    "price_text": "Guide £200,000 (page also states £200,000 to £210,000)",
+    "property_type": "semi-detached",
+    "beds": 3,
+    "baths": 1,
+    "receptions": 2,
+    "floor_area_m2": null,
+    "floor_area_source": null,
+    "tenure": "freehold",
+    "condition": "dated / cosmetic",
+    "features": "period fireplaces, brick outbuilding, generous rear garden with fruit trees, loft with development potential (subject to consents), partly double glazed, EPC C",
+    "flags": ["no chain"],
+    "agent": "Haus",
+    "url": "https://www.zoopla.co.uk/for-sale/details/71072642/",
+    "date_listed": null,
+    "status": "For sale (tagged Just added)",
+    "verified": true,
+    "known": false,
+    "source": "Zoopla",
+    "notes": "Opened live listing; kitchen needs modernising, floor area not stated; price guide wording inconsistent."
+  }
+]

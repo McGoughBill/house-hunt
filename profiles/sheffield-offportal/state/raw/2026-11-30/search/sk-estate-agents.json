@@ -1,0 +1,27 @@
+[
+  {
+    "street": "Abbey Brook Court",
+    "area": "Chancet Wood, Sheffield",
+    "postcode_district": "S8",
+    "price_gbp": 230000,
+    "price_text": "Guide price £230,000 to £250,000",
+    "property_type": "semi-detached",
+    "beds": 3,
+    "baths": 1,
+    "receptions": 1,
+    "floor_area_m2": null,
+    "floor_area_source": null,
+    "tenure": "freehold",
+    "condition": "good / done",
+    "features": "Lounge plus dining kitchen, downstairs WC, rear garden with tiered decking and shed, driveway parking, virtual tour",
+    "flags": [],
+    "agent": "SK Estate Agents",
+    "url": "https://www.skestateagents.co.uk/property-details/34784084/south-yorkshire/sheffield/abbey-brook-court",
+    "date_listed": null,
+    "status": "For sale",
+    "verified": true,
+    "known": false,
+    "source": "SK Estate Agents",
+    "notes": "Listing gives locality as Chancet Wood (S8 7UU); confirm it falls in Norton Lees or Woodseats under the brief. EPC rating not shown in text."
+  }
+]

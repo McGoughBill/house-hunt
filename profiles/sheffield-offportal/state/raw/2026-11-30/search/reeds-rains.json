@@ -1,0 +1,27 @@
+[
+  {
+    "street": "Lupton Road",
+    "area": "Sheffield",
+    "postcode_district": "S8",
+    "price_gbp": 175000,
+    "price_text": "Guide price £175,000 – £180,000",
+    "property_type": "semi-detached",
+    "beds": 3,
+    "baths": 1,
+    "receptions": 2,
+    "floor_area_m2": null,
+    "floor_area_source": null,
+    "tenure": "freehold",
+    "condition": "good / done",
+    "features": "new kitchen with integrated units, new bathroom, new windows and roof, combi boiler (2 years old), conservatory, enclosed rear garden, on-street parking",
+    "flags": [],
+    "agent": "Reeds Rains",
+    "url": "https://www.reedsrains.co.uk/property/semi-detached-house-for-sale-lupton-road-sheffield-s8-id-woo250430",
+    "date_listed": null,
+    "status": "for sale",
+    "verified": true,
+    "known": false,
+    "source": "Reeds Rains",
+    "notes": "Listing gives S8 only, no full postcode or area name; Lupton Road assumed to be Norton Lees/Woodseats. Different listing URL from the known end-terrace on the same street."
+  }
+]

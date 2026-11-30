@@ -1,0 +1,27 @@
+[
+  {
+    "street": "Thorpe House Avenue",
+    "area": "Norton Lees",
+    "postcode_district": "S8",
+    "price_gbp": 220000,
+    "price_text": "Offers around £220,000",
+    "property_type": "semi-detached",
+    "beds": 3,
+    "baths": 1,
+    "receptions": 1,
+    "floor_area_m2": null,
+    "floor_area_source": null,
+    "tenure": "unknown",
+    "condition": "needs full refurb",
+    "features": "bay-fronted lounge and principal bedroom; fitted kitchen with large pantry; driveway parking; rear garden backing onto woodland; side door blocked up, rear/patio door option noted",
+    "flags": ["no chain"],
+    "agent": "Saxton Mee (Banner Cross)",
+    "url": "https://www.saxtonmee.co.uk/properties-for-sale/property/3362-thorpe-house-avenue-norton-lees-sheffield",
+    "date_listed": null,
+    "status": "For Sale",
+    "verified": true,
+    "known": false,
+    "source": "Saxton Mee",
+    "notes": "Sold strictly as seen; no renegotiation after offer. Retained land to east excluded from sale, may be developable subject to planning."
+  }
+]

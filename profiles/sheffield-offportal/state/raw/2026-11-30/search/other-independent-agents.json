@@ -1,0 +1,27 @@
+[
+  {
+    "street": "Witney Street",
+    "area": "S8 (neighbourhood not stated on listing)",
+    "postcode_district": "S8",
+    "price_gbp": 190000,
+    "price_text": "Offers in the Region of £190,000",
+    "property_type": "end-terrace",
+    "beds": 3,
+    "baths": 1,
+    "receptions": 1,
+    "floor_area_m2": null,
+    "floor_area_source": null,
+    "tenure": "leasehold",
+    "condition": "good / done",
+    "features": "Renovated throughout, ready to move into; modern rear kitchen (5.03m x 2.47m); eaves storage in bedroom two; first-floor sitting room",
+    "flags": ["leasehold"],
+    "agent": "Purplebricks",
+    "url": "https://www.purplebricks.co.uk/property-for-sale/3-bedroom-end-of-terrace-house-sheffield-2095138",
+    "date_listed": null,
+    "status": "New (badge only; no For Sale label shown)",
+    "verified": true,
+    "known": false,
+    "source": "Other independent agents",
+    "notes": "Lease length not stated; no floor area given; district within S8 not confirmed (Meersbrook/Woodseats boundary to check)."
+  }
+]

@@ -1,0 +1,53 @@
+{
+ "id": "H0177-s8-fraser-road",
+ "run": "2",
+ "live": null,
+ "listing_url": "https://www.reedsrains.co.uk/property/WOO250110",
+ "asking": 260000,
+ "floor_area_m2": null,
+ "house_type": "semi",
+ "gates": {
+  "area": {"pass": true, "reason": "unconfirmed: listing not opened. Address is Fraser Road, Woodseats S8 (https://www.reedsrains.co.uk/property/WOO250110). The brief names Woodseats proper as in scope but scoring lower."},
+  "budget": {"pass": true, "reason": "Asking 260000 is within 325000. The total test (asking + 1.15W + C <= 425000) needs W, which is unpriced, so unconfirmed: W would need to be about 141000 or less to pass."},
+  "tenure": {"pass": true, "reason": "unconfirmed: tenure not seen because the listing was not opened. Search snippets for a similar chain-free 250k-260k Fraser Road semi say leasehold (https://www.primelocation.com/for-sale/details/73753907/), so lease length must be checked."},
+  "structure": {"pass": true, "reason": "unconfirmed: no structural information seen; listing not opened."},
+  "vacant": {"pass": true, "reason": "unconfirmed: search snippet says chain free, which is not the same as vacant possession."},
+  "hall": {"pass": true, "reason": "unconfirmed: listing text and floorplan not opened, so it is not known where the front door opens."}
+ },
+ "V": 280000,
+ "v_basis": "est.: 3 Fraser Road sales from search snippets of Rightmove and Primelocation house-price pages: 155 Fraser Rd 280000 (Jan 2024); 72 Fraser Rd 280000 (Oct 2024); 54 Fraser Rd 220000 (semi-detached leasehold, Mar 2025). Median 280000. Type of the first two and done-up status of all three not checked, so est.",
+ "W": null,
+ "w_basis": "Not priced: no floorplan or photos could be opened (all fetches refused). C = nil stamp duty at 260000 plus 3000 fees.",
+ "C": 3000,
+ "scores": [
+  {"n": 1, "score": null, "est": false, "evidence": "Floor area not seen; listing not opened."},
+  {"n": 3, "score": null, "est": false, "evidence": "V is est. and street max sale not checked."},
+  {"n": 4, "score": null, "est": false, "evidence": "Sector max sale not checked."},
+  {"n": 5, "score": null, "est": false, "evidence": "Floor area not seen; listing not opened."},
+  {"n": 6, "score": null, "est": false, "evidence": "3 beds per search snippet (https://www.reedsrains.co.uk/property/WOO250110); room sizes not seen."},
+  {"n": 7, "score": null, "est": false, "evidence": "Layout not seen; listing not opened."},
+  {"n": 8, "score": null, "est": false, "evidence": "Garden length and neighbour extensions not checked."},
+  {"n": 9, "score": null, "est": false, "evidence": "Works not priced."},
+  {"n": 10, "score": null, "est": false, "evidence": "Works not priced."},
+  {"n": 11, "score": null, "est": false, "evidence": "No survey or listing flags seen; listing not opened."},
+  {"n": 12, "score": null, "est": false, "evidence": "Street and tenure not checked; the brief scores Woodseats proper lower."},
+  {"n": 13, "score": null, "est": false, "evidence": "Walk to park not checked."},
+  {"n": 14, "score": null, "est": false, "evidence": "Walk to big supermarket not checked."},
+  {"n": 15, "score": null, "est": false, "evidence": "Drive or garage not seen; listing not opened."},
+  {"n": 16, "score": null, "est": false, "evidence": "Photos not opened."},
+  {"n": 17, "score": null, "est": false, "evidence": "Photos not opened."}
+ ],
+ "anchors": {"Sheffield railway station": "est. 30 min by bus"},
+ "verdict": "PASS",
+ "biggest_risk": "Listing could not be opened (proxy refused every fetch), so there are no scores; every gate passes only as unconfirmed, and tenure may be leasehold. This PASS is not a buy signal.",
+ "sources": [
+  "https://www.reedsrains.co.uk/property/WOO250110",
+  "https://www.primelocation.com/for-sale/details/66989760/?image=6",
+  "https://www.primelocation.com/for-sale/details/73753907/",
+  "https://www.rightmove.co.uk/house-prices/s8-0jl.html",
+  "https://www.rightmove.co.uk/house-prices/S8-0JN.html",
+  "https://primelocation.com/house-prices/sheffield/fraser-road",
+  "https://resi.co.uk/house-prices/fraser-road-s8",
+  "https://housemetric.co.uk/house-prices/Fraser-Road/S8-0JP/"
+ ]
+}
