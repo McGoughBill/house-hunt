@@ -19379,7 +19379,8 @@
     "status": "live",
     "url": "https://www.rightmove.co.uk/properties/87651939",
     "evidence": "Rightmove listing opened and is this house's own single-house page (3-bed freehold end-of-terrace, Ainsty Road, Nether Edge, Sheffield; agent shown as haus, Sheffield). It shows 'Asking Price £250,000' and no sold, STC, SSTC, sale agreed, under offer or reserved badge in the main listing. The only s"
-   }
+   },
+   "parked": "Bill 2026-11-30: taken off the market"
   },
   "H0241-s11-guest-road": {
    "street": "Guest Road",
@@ -24149,7 +24150,8 @@
     "status": "live",
     "url": "https://www.rightmove.co.uk/properties/88787592",
     "evidence": "Rightmove listing opened and is a single-house page (3 bedroom terraced house, Ashford Road, Sharrowvale, S11; agent Whitehornes, Banner Cross). No sale-status label on this house's listing: no 'Sold STC', 'SSTC', 'Sale agreed', 'Under offer', 'Sold' or 'Reserved' status. Chain wording only: 'SOLD W"
-   }
+   },
+   "parked": "Bill 2026-11-30: front door opens into living room"
   },
   "H0302-s11-cruise-road": {
    "street": "Cruise Road",
@@ -25845,7 +25847,8 @@
     "status": "live",
     "url": "https://www.blundells.com/properties/21997212/sales/WDS260401",
     "evidence": "Blundells single-house listing page opened (found via WebSearch with blundells.com domain filter). Page title: '2 bedroom property for sale in Cartmell Road, Sheffield, S8 - Guide price £190,000'. Heading: 'Cartmell Road, Sheffield, S8 Property for sale' (listing-type label, not a status). Price blo"
-   }
+   },
+   "parked": "Bill 2026-11-30: front door opens into living room"
   },
   "H0324-s11-fulmer-road": {
    "street": "Fulmer Road",
@@ -26457,7 +26460,8 @@
     "status": "live",
     "url": "https://www.rightmove.co.uk/properties/169310891",
     "evidence": "Rightmove single-house listing opened (Hunter House Road, Hunters Bar, S11; agent Whitehornes, Banner Cross). Listing-area text: \"GUIDE PRICE £250,000-£260,000\"; \"AVAILABLE TO MARKET WITH NO UPWARD CHAIN AND VACANT POSSESSION ON COMPLETION\"; \"is now available to market with no upward chain\". No Sold"
-   }
+   },
+   "parked": "Bill 2026-11-30: taken off the market"
   },
   "H0331-s8-hackthorn-road": {
    "street": "Hackthorn Road",
