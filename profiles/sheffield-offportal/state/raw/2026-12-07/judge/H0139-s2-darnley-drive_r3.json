@@ -1,0 +1,41 @@
+{"id": "H0139-s2-darnley-drive", "run": "3", "live": null, "listing_url": "https://www.haybrook.com/buying/3-bedroom-semi-for-sale/sheffield-s2/hay031076614/", "asking": 170000, "floor_area_m2": null,
+ "house_type": "semi",
+ "gates": {
+  "area": {"pass": true, "reason": "Heeley is named as fine in the brief and sits next to Meersbrook; Darnley Drive is S2 1DY per Housemetric. District not confirmed."},
+  "budget": {"pass": true, "reason": "unconfirmed: asking £170,000 is within £325,000; the asking + 1.15W + C at most £425,000 check cannot be done because W is not priced (C = £3,000)."},
+  "tenure": {"pass": true, "reason": "unconfirmed: leasehold per job input. A search summary gave 974 years left for a Darnley Drive listing at £165,000 (no URL returned), which is well over 150 years. Streetcheck lists Darnley Drive semi sales as leasehold. Covenant status unknown."},
+  "structure": {"pass": true, "reason": "unconfirmed: listing text could not be opened; no movement, subsidence or dry rot seen in the search summaries."},
+  "vacant": {"pass": true, "reason": "unconfirmed: occupancy not stated in the search summaries."},
+  "hall": {"pass": true, "reason": "unconfirmed: position of the front door not seen; the summaries mention only a front garden and driveway. Risk that it opens straight into a living room."}
+ },
+ "V": null, "v_basis": "Fewer than 3 same-street semi sales in the last 2 years. Only one: No. 1 Darnley Drive, 26 Jun 2025, £176,000 (done-up status not confirmed). No. 4 (22 Jul 2022, £151,500) and No. 9 (Jan 2018, £110,000) fall outside the 2 years. Nearest-street comparables not found because page fetches were refused. V left null.",
+ "W": null, "w_basis": "Not priced: no floorplan or photos opened. C = £3,000 fees plus nil stamp duty at £170,000 as a first-time buyer.", "C": 3000,
+ "scores": [
+  {"n": 1, "score": null, "est": false, "evidence": "not scored: no floor area or photos opened; done-up street £/m² not found"},
+  {"n": 3, "score": null, "est": false, "evidence": "not scored: V not established"},
+  {"n": 4, "score": null, "est": false, "evidence": "not scored: V not established; sector max sale not checked"},
+  {"n": 5, "score": null, "est": false, "evidence": "not given in the listing summaries; street EPC figures (59-77 m²) are for other houses"},
+  {"n": 6, "score": null, "est": false, "evidence": "3 bedrooms per the listing URL and search summary; room sizes unknown"},
+  {"n": 7, "score": null, "est": false, "evidence": "layout not seen"},
+  {"n": 8, "score": null, "est": false, "evidence": "loft, garden length and neighbours not seen; a search summary mentions an enclosed rear garden"},
+  {"n": 9, "score": null, "est": false, "evidence": "works not priced; agent says it needs updating"},
+  {"n": 10, "score": null, "est": false, "evidence": "works plan not priced"},
+  {"n": 11, "score": null, "est": false, "evidence": "no survey, damp, roof or structural information seen"},
+  {"n": 12, "score": null, "est": false, "evidence": "owner-occupied status and street tidiness not checked; Heeley named as fine in the brief"},
+  {"n": 13, "score": null, "est": false, "evidence": "walk to park not measured"},
+  {"n": 14, "score": null, "est": false, "evidence": "walk to supermarket not measured"},
+  {"n": 15, "score": null, "est": false, "evidence": "a search summary mentions a driveway; garage and slope not seen"},
+  {"n": 16, "score": null, "est": false, "evidence": "no photos or floorplan opened"},
+  {"n": 17, "score": null, "est": false, "evidence": "front elevation not seen; a search summary mentions a front garden"}
+ ],
+ "anchors": {"Sheffield railway station": "est. ~40 min walk (not measured)"},
+ "verdict": "PASS", "biggest_risk": "The listing could not be opened (every page fetch was refused), so layout, size, works, live status and V are unverified and no scores are given.",
+ "sources": [
+  "https://www.haybrook.com/buying/3-bedroom-semi-for-sale/sheffield-s2/hay031076614/",
+  "https://haybrook.com/search/?IsPurchase=True&Latitude=53.3781&Longitude=-1.3906&MaxPrice=170000&MinPrice=160000&MinimumBeds=3&NumberOfResults=20&Page=1&SearchDistance=10",
+  "https://housemetric.co.uk/30801637/S2-1DY/1+Darnley+Drive",
+  "https://housemetric.co.uk/27651981/S2-1DY/4+Darnley+Drive",
+  "https://housemetric.co.uk/23517395/S2-1DY/9+Darnley+Drive",
+  "https://streetcheck.co.uk/houseprices/s21dy",
+  "https://domovita.co.uk/sold-prices/street/s2/darnley-drive"
+ ]}

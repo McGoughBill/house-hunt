@@ -1,0 +1,49 @@
+{
+  "id": "H0139-s2-darnley-drive",
+  "run": "2",
+  "live": null,
+  "listing_url": "https://www.haybrook.com/buying/3-bedroom-semi-for-sale/sheffield-s2/hay031076614/",
+  "asking": 170000,
+  "floor_area_m2": null,
+  "house_type": "semi",
+  "gates": {
+    "area": {"pass": true, "reason": "unconfirmed: listing not opened; district not confirmed (Heeley). Brief names Heeley as fine."},
+    "budget": {"pass": true, "reason": "unconfirmed: asking £170,000 is under £325,000; works not priced, so asking + 1.15W + C at most £425,000 cannot be checked."},
+    "tenure": {"pass": true, "reason": "unconfirmed: leasehold per job file and HouseMetric sale record for 1 Darnley Drive; lease length and covenant status not found."},
+    "structure": {"pass": true, "reason": "unconfirmed: no listing text, survey or agent notes found."},
+    "vacant": {"pass": true, "reason": "unconfirmed: occupancy not stated; listing not opened."},
+    "hall": {"pass": true, "reason": "unconfirmed: listing and floorplan not opened; front door position not known."}
+  },
+  "V": null,
+  "v_basis": "Fewer than 3 same-street done-up sales in last 2 years, so V null. Only one sale in 2 years: 1 Darnley Drive, 26 Jun 2025, £176,000, semi, 3-bed, leasehold; not confirmed done-up. Earlier: 4 Darnley Drive, 22 Jul 2022, £151,500; 9 Darnley Drive, 29 Jan 2018, £110,000. Nearest-street comparables not checked (page fetches refused).",
+  "W": null,
+  "w_basis": "Not priced: no floorplan, photos or listing text could be opened. C = £3,000 fees; stamp duty nil (first-time buyer, under £300k).",
+  "C": 3000,
+  "scores": [
+    {"n": 1, "score": null, "est": false, "evidence": "not scored: listing not opened; V null"},
+    {"n": 3, "score": null, "est": false, "evidence": "not scored: V null"},
+    {"n": 4, "score": null, "est": false, "evidence": "not scored: V null"},
+    {"n": 5, "score": null, "est": false, "evidence": "not scored: floor area not given"},
+    {"n": 6, "score": null, "est": false, "evidence": "not scored: listing not opened; job file says 3 beds"},
+    {"n": 7, "score": null, "est": false, "evidence": "not scored: floorplan not opened"},
+    {"n": 8, "score": null, "est": false, "evidence": "not scored: no garden or neighbour data"},
+    {"n": 9, "score": null, "est": false, "evidence": "not scored: no works list; W null"},
+    {"n": 10, "score": null, "est": false, "evidence": "not scored: no works list"},
+    {"n": 11, "score": null, "est": false, "evidence": "not scored: no survey or listing text"},
+    {"n": 12, "score": null, "est": false, "evidence": "not scored: no street data beyond sold records"},
+    {"n": 13, "score": null, "est": false, "evidence": "not scored: park distance not checked"},
+    {"n": 14, "score": null, "est": false, "evidence": "not scored: supermarket distance not checked"},
+    {"n": 15, "score": null, "est": false, "evidence": "not scored: parking not given"},
+    {"n": 16, "score": null, "est": false, "evidence": "not scored: interior not seen"},
+    {"n": 17, "score": null, "est": false, "evidence": "not scored: exterior photos not opened"}
+  ],
+  "anchors": {"Sheffield railway station": "est. 45 min walk; est. 15 min bus (distance not checked)"},
+  "verdict": "PASS",
+  "biggest_risk": "Not judged: the Haybrook listing was not found by search and every page fetch was refused by the proxy, so condition, floor area, works, lease length and hall position are unverified. PASS means no gate failed on evidence, not a recommendation.",
+  "sources": [
+    "https://housemetric.co.uk/30801637/S2-1DY/1+Darnley+Drive",
+    "https://housemetric.co.uk/27651981/S2-1DY/4+Darnley+Drive",
+    "https://housemetric.co.uk/23517395/S2-1DY/9+Darnley+Drive",
+    "https://domovita.co.uk/sold-prices/street/s2/darnley-drive"
+  ]
+}

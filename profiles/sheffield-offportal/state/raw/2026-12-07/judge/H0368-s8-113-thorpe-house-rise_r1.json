@@ -1,0 +1,9 @@
+{"id": "H0368-s8-113-thorpe-house-rise", "run": "1", "live": false, "listing_url": "https://www.rightmove.co.uk/properties/174300917", "asking": 190000, "floor_area_m2": null,
+ "house_type": "semi",
+ "gates": {"area": {"pass": true, "reason": "Norton Lees, S8 9NQ, per Rightmove listing title in search result (page not opened)"}, "budget": {"pass": true, "reason": "Asking £190,000 per search snippets is under £325,000. unconfirmed: 1.15W + C not priced, so the £425,000 test is not run"}, "tenure": {"pass": true, "reason": "Freehold per search snippet of Rightmove listing (page not opened)"}, "structure": {"pass": true, "reason": "unconfirmed: no structural statement in any snippet"}, "vacant": {"pass": true, "reason": "unconfirmed: probate sale, occupation not stated in snippets"}, "hall": {"pass": true, "reason": "unconfirmed: front door position and layout not found"}},
+ "V": null, "v_basis": "not computed: stopped because the house appears sold. Domovita Thorpe House Road page (search snippet) shows no 113 entry in its visible part; latest visible entry No. 5, Jan 2026",
+ "W": null, "w_basis": "not priced: stopped at sold status. Snippet says needs modernisation, roughly triangular plot, detached garage", "C": null,
+ "scores": [],
+ "anchors": {"Sheffield railway station": null},
+ "verdict": "REJECT", "biggest_risk": "Probably sold: probate auction lot 69, April 2026, final £220,000 per search snippet. Page could not be opened (all fetches refused), so verify on probate.auction before relying on this",
+ "sources": ["https://www.rightmove.co.uk/properties/174300917", "https://probate.auction/properties/113-thorpe-house-road/", "https://propbar.co.uk/property/england/yorkshire-humber/south-yorkshire/113-thorpe-house-rise-sheffield-s8-9nq", "https://domovita.co.uk/sold-prices/street/s8/thorpe-house-road"]}

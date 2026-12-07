@@ -1,0 +1,27 @@
+[
+  {
+    "street": "Bannerdale Road",
+    "area": "Bannerdale (district not stated on listing)",
+    "postcode_district": null,
+    "price_gbp": 230000,
+    "price_text": "Auction Guide £230,000",
+    "property_type": "semi-detached or detached (listing conflicts: title says semi-detached, body says detached)",
+    "beds": 3,
+    "baths": null,
+    "receptions": null,
+    "floor_area_m2": null,
+    "floor_area_source": null,
+    "tenure": null,
+    "condition": "unknown",
+    "features": "two double bedrooms plus one single, two floors, off-road parking, private driveway, detached garage with workshop/shed at rear, described as excellent renovation opportunity",
+    "flags": ["auction"],
+    "agent": "Eadon Lockwood & Riddle",
+    "url": "https://www.elr.co.uk/properties/21896902/sales",
+    "date_listed": null,
+    "status": "For sale by Modern Method of Auction (per search snippet; auction date not shown)",
+    "verified": false,
+    "known": false,
+    "source": "Eadon Lockwood & Riddle",
+    "notes": "Not opened: ELR pages refused by proxy, so this is from the search snippet only. Postcode district not shown (check S7 vs S11 against brief). Auction date unknown. Type conflicts."
+  }
+]

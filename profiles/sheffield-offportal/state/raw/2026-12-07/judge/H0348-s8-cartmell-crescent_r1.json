@@ -1,0 +1,33 @@
+{"id": "H0348-s8-cartmell-crescent", "run": "1", "live": true, "listing_url": "https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-cartmell-crescent-woodseats-sheffield-s8-0ng-s8/34924605/", "asking": 325000, "floor_area_m2": 59,
+ "house_type": "semi",
+ "gates": {
+  "area": {"pass": true, "reason": "Cartmell Crescent, Woodseats S8 0NG (https://domovita.co.uk/sold-prices/street/s8/cartmell-crescent): S8 is a neighbour of Norton Lees and Meersbrook; brief scores Woodseats proper lower but does not exclude it"},
+  "budget": {"pass": true, "reason": "unconfirmed: asking £325,000 is exactly at the £325,000 cap; works not priced from a floorplan. At est. W £110k, asking + 1.15W + C is about £455,750 vs the £425,000 limit, so the works check likely fails but is a guess, not evidence"},
+  "tenure": {"pass": true, "reason": "Freehold per search snippet of the Hunters listing (https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-cartmell-crescent-woodseats-sheffield-s8-0ng-s8/34924605/); page not opened"},
+  "structure": {"pass": true, "reason": "unconfirmed: no movement, subsidence, knotweed or dry rot mentioned in the listing text seen; no survey"},
+  "vacant": {"pass": true, "reason": "unconfirmed: occupation not stated; 'no onward chain' says nothing about vacant possession"},
+  "hall": {"pass": true, "reason": "unconfirmed: front door position not in the listing text seen and no floorplan opened"}
+ },
+ "V": 360000, "v_basis": "est. only 1 sale in 2 yrs found, not 3: 8 Cartmell Crescent £360,000 on 22 Aug 2025 (https://domovita.co.uk/sold-prices/street/s8/cartmell-crescent); done-up status and type unverified. 9 Cartmell Crescent £400,500 in Sept 2023 is outside 2 yrs (https://streetcheck.co.uk/houseprices/s80ng). Cartmell Road sales are not used (other street, guide prices only)", "W": 110000, "w_basis": "est. (no floorplan or photos opened): +26-30 m² extension to reach 85 m² ≈ £55-75k; refurb of 59 m² (kitchen, bathroom, rewire, heating, windows, decor, knock-through) ≈ £45k; excludes contingency", "C": 4250,
+ "scores": [
+  {"n": 1, "score": 1, "est": true, "evidence": "as bought £325k ÷ 59 m² ≈ £5,500/m²; done-up street est. £4,200/m² (V est. £360k ÷ ~85 m²), so about 130%"},
+  {"n": 3, "score": 2, "est": true, "evidence": "V est. £360k ÷ street max £360k (only 2-yr sale found) = 100%, band 95-100%"},
+  {"n": 4, "score": 4, "est": true, "evidence": "sector max sale not found; est. £475k gives V ≈ 76%"},
+  {"n": 5, "score": 1, "est": false, "evidence": "636 sq ft ≈ 59 m² per portal snippet (https://www.nestoria.co.uk/woodseats/property/buy); page not opened"},
+  {"n": 6, "score": 3, "est": true, "evidence": "3 beds, 1 bath, 2 reception per snippet; room sizes unseen; at ~59 m² total, treated as 2 spacious + 1 small, est."},
+  {"n": 7, "score": 4, "est": true, "evidence": "2 reception rooms likely split by one wall, so knock-through plausible; no floorplan to check"},
+  {"n": 8, "score": 3, "est": true, "evidence": "rear garden described as 'wonderful' in snippet, length unknown; loft and neighbour extensions unchecked"},
+  {"n": 9, "score": 2, "est": true, "evidence": "spec needs +26 m², so single-storey extension plus full refurb, est."},
+  {"n": 10, "score": 2, "est": true, "evidence": "est. 13-18 months for extension plus refurb before happy to live there"},
+  {"n": 11, "score": 3, "est": true, "evidence": "no survey, photos or floorplan; nothing flagged in snippet but nothing checked"},
+  {"n": 12, "score": 3, "est": true, "evidence": "cul-de-sac with no main road per snippet; Woodseats proper scores lower per brief; owner-occupancy and tidiness unknown"},
+  {"n": 13, "score": 3, "est": true, "evidence": "park walk not measured; est. 10-15 min to nearest large park"},
+  {"n": 14, "score": 4, "est": true, "evidence": "supermarket walk not measured; est. 10-15 min"},
+  {"n": 15, "score": 4, "est": false, "evidence": "driveway and level plot per snippet; no garage mentioned, so drive or garage"},
+  {"n": 16, "score": 3, "est": true, "evidence": "no photos or floorplan; light, ceiling height and scope to open up unseen"},
+  {"n": 17, "score": 3, "est": true, "evidence": "semi per search summary; facade not seen; plain and tidy assumed"}
+ ],
+ "anchors": {"Sheffield railway station": "35 min bus (est.)"},
+ "verdict": "PASS",
+ "biggest_risk": "59 m² (636 sq ft) to the 85 m² spec needs a large extension, and est. W £110k would break the budget cap (W must stay under about £83k); the listing page could not be opened (fetches refused), so status, layout and V are unverified.",
+ "sources": ["https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-cartmell-crescent-woodseats-sheffield-s8-0ng-s8/34924605/", "https://www.nestoria.co.uk/woodseats/property/buy", "https://domovita.co.uk/sold-prices/street/s8/cartmell-crescent", "https://streetcheck.co.uk/houseprices/s80ng"]}

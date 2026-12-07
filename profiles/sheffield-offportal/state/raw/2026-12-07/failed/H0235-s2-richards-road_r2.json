@@ -1,0 +1,48 @@
+{
+ "id": "H0235-s2-richards-road",
+ "run": "2",
+ "live": null,
+ "listing_url": "https://street.co.uk/platform/properties/76ead99f-ee15-479d-9dbc-917a6801dd4f",
+ "asking": 220000,
+ "floor_area_m2": null,
+ "house_type": "end-terrace",
+ "gates": {
+  "area": {"pass": true, "reason": "Richards Road, Heeley, S2: the brief names Heeley as fine and it borders Meersbrook. Location from search results; listing not opened."},
+  "budget": {"pass": true, "reason": "unconfirmed: asking £220,000 is under the £325,000 cap. 1.15W + C not computed because the floor plan and photos were not opened. W must be under about £175,000 to pass. C = £3,000."},
+  "tenure": {"pass": true, "reason": "unconfirmed: tenure not seen; listing could not be opened."},
+  "structure": {"pass": true, "reason": "unconfirmed: no structural information seen; listing could not be opened."},
+  "vacant": {"pass": true, "reason": "unconfirmed: occupancy not seen; listing could not be opened."},
+  "hall": {"pass": true, "reason": "unconfirmed: front door position not seen; floor plan could not be opened."}
+ },
+ "V": null,
+ "v_basis": "not computed: only 1 sale in the last 2 years found in search snippets (Richards Road, postcode unclear, 10 Nov 2025, £237,000; done-up status and type unknown). Other snippets: 183 (Sep 2023, £205,000), 157 (Dec 2022, £188,000), 147 (Apr 2023, £155,000), all outside 2 years. Housemetric page not opened. Resi reports no sales in the last year, which conflicts. No nearest-street fallback gathered.",
+ "W": null,
+ "w_basis": "not priced: floor plan and photos not opened. Search summary says the house is already finished to a high standard, so works may be small.",
+ "C": 3000,
+ "scores": [
+  {"n": 1, "score": null, "est": false, "evidence": "not scored: no floor area or sale price per m² (listing not opened)"},
+  {"n": 3, "score": null, "est": false, "evidence": "not scored: V not computed (fewer than 3 done-up sales in 2 years found)"},
+  {"n": 4, "score": null, "est": false, "evidence": "not scored: V not computed; sector max sales not gathered"},
+  {"n": 5, "score": null, "est": false, "evidence": "not scored: floor area not seen"},
+  {"n": 6, "score": null, "est": false, "evidence": "not scored: room sizes not seen; search summary says three double bedrooms"},
+  {"n": 7, "score": null, "est": false, "evidence": "not scored: layout not seen; search summary mentions a double off-shot"},
+  {"n": 8, "score": null, "est": false, "evidence": "not scored: garden length and neighbour extensions not seen; search summary says private rear garden"},
+  {"n": 9, "score": null, "est": false, "evidence": "not scored: works not priced; search summary says finished to a high standard"},
+  {"n": 10, "score": null, "est": false, "evidence": "not scored: works not priced"},
+  {"n": 11, "score": null, "est": false, "evidence": "not scored: no survey or condition information seen"},
+  {"n": 12, "score": null, "est": false, "evidence": "not scored: search summary says residential cul-de-sac; not checked on the ground"},
+  {"n": 13, "score": null, "est": false, "evidence": "not scored: distance to park not measured"},
+  {"n": 14, "score": null, "est": false, "evidence": "not scored: distance to supermarket not measured"},
+  {"n": 15, "score": null, "est": false, "evidence": "not scored: search summary says on-street parking only; no drive or garage seen"},
+  {"n": 16, "score": null, "est": false, "evidence": "not scored: interior not seen"},
+  {"n": 17, "score": null, "est": false, "evidence": "not scored: exterior not seen"}
+ ],
+ "anchors": {"Sheffield railway station": "est. 45 min walk; est. 15 min bus"},
+ "verdict": "PASS",
+ "biggest_risk": "Listing not opened (WebFetch refused on all 10 URLs tried), so status, size, tenure and works are unknown; search summaries say it is already finished to a high standard, so the refurb plan may not fit. PASS only because no gate failed on evidence.",
+ "sources": [
+  "https://street.co.uk/platform/properties/76ead99f-ee15-479d-9dbc-917a6801dd4f",
+  "https://housemetric.co.uk/house-prices/Richards-Road/S2-3DW",
+  "https://resi.co.uk/house-prices/richards-road-s2"
+ ]
+}

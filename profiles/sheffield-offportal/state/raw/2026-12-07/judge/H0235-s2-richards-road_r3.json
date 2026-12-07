@@ -1,0 +1,42 @@
+{"id": "H0235-s2-richards-road", "run": "3", "live": true, "listing_url": "https://street.co.uk/platform/properties/76ead99f-ee15-479d-9dbc-917a6801dd4f", "asking": 220000, "floor_area_m2": 109,
+ "house_type": "end-terrace",
+ "gates": {
+  "area": {"pass": true, "reason": "Richards Road, Heeley, S2; the brief lists Heeley as fine and it borders Meersbrook."},
+  "budget": {"pass": true, "reason": "Asking 220000 is within 325000; asking + 1.15W + C = 269000 with W est. 40000, within 425000."},
+  "tenure": {"pass": true, "reason": "unconfirmed: tenure not stated in the listing text seen (listing page could not be opened)."},
+  "structure": {"pass": true, "reason": "unconfirmed: no movement, subsidence, damp or dry rot stated; no survey seen."},
+  "vacant": {"pass": true, "reason": "unconfirmed: vacant possession not stated and no tenant wording seen."},
+  "hall": {"pass": true, "reason": "unconfirmed: floorplan not seen and listing text does not say where the front door opens; name as risk."}
+ },
+ "V": 237000,
+ "v_basis": "est. Only 1 same-street sale in the last 2 years (fewer than 3): 185 Richards Road, 3-bed terrace, 89 m2, 10 Nov 2025, 237000 (housemetric S2 3DW). Older: 183 Richards Road, 14 Sep 2023, 205000, 84 m2 (housemetric); 157 Richards Road, Dec 2022, 188000 (propertyengine). Cross-check: street average 2153/m2 (housemetric) x 109 m2 = about 235000. Done-up status of 185 unverified; no nearest-street fallback found.",
+ "W": 40000,
+ "w_basis": "est. 40000: kitchen and bathroom refit, decoration, rewire and heating checks, open-plan knock-through allowance. No floorplan or photos seen. Drive or garage not costed (none stated). Excludes contingency.",
+ "C": 3000,
+ "scores": [
+  {"n": 1, "score": 3, "est": true, "evidence": "Asking 220000 / 109 m2 = 2018/m2 vs 2663/m2 on 185 Richards Rd (89 m2, 237000) = 76%. Street average 2153/m2 would give 94% (score 1)."},
+  {"n": 3, "score": 2, "est": true, "evidence": "V 237000 equals the only 2-year street sale, so V is 100% of street max (95-100% band)."},
+  {"n": 4, "score": 4, "est": true, "evidence": "No sector 2-year max sale found; est. sector max about 275000, so V is about 86%."},
+  {"n": 5, "score": 5, "est": true, "evidence": "109 m2 (1,173 sq ft) from search-snippet summary of the Street listing; listing not opened. Above 100 m2."},
+  {"n": 6, "score": 4, "est": true, "evidence": "Listing says three double bedrooms (search snippet); room sizes not checked, so one may be small (est.)."},
+  {"n": 7, "score": 3, "est": true, "evidence": "Layout not seen; est. a single-storey rear extension or one knock-through is needed for open-plan living-dining."},
+  {"n": 8, "score": 2, "est": true, "evidence": "End-of-terrace gives side access (est.), but garden length, loft and neighbours' extensions are unchecked."},
+  {"n": 9, "score": 4, "est": true, "evidence": "Listing says finished to an excellent standard throughout (search snippet), so mostly decor and kitchen/bath, but heating and rewire unknown."},
+  {"n": 10, "score": 4, "est": true, "evidence": "Full rework plus open-plan route, est. 4-6 months."},
+  {"n": 11, "score": 3, "est": true, "evidence": "No survey, damp, roof or cellar notes seen; causes unclear."},
+  {"n": 12, "score": 4, "est": true, "evidence": "Listing describes a residential cul-de-sac with on-street parking (search snippet); Heeley is fine per brief; plain street."},
+  {"n": 13, "score": 3, "est": true, "evidence": "Walk to park not measured; est. 10-15 min."},
+  {"n": 14, "score": 3, "est": true, "evidence": "Walk to big supermarket not measured; est. 15-20 min."},
+  {"n": 15, "score": 2, "est": true, "evidence": "Listing says ample on-street parking; no drive or garage stated; Heeley slope unchecked, so street parking, steep (est.)."},
+  {"n": 16, "score": 3, "est": true, "evidence": "Rooms and light not seen; 'finished to an excellent standard' is agent wording; est. average."},
+  {"n": 17, "score": 3, "est": true, "evidence": "Elevation and front garden not seen; est. plain, tidy terrace end."}
+ ],
+ "anchors": {"Sheffield railway station": "est. 25 min by bus (not timed)"},
+ "verdict": "PASS",
+ "biggest_risk": "Listing not opened (fetch refused), so status comes from search snippets; hall, layout, tenure, works and floor area are unverified; only one same-street sale in 2 years, and 0.9V - 1.15W - C - asking is about -56000 (est.).",
+ "sources": [
+  "https://street.co.uk/platform/properties/76ead99f-ee15-479d-9dbc-917a6801dd4f",
+  "https://housemetric.co.uk/house-prices/Richards-Road/S2-3DW",
+  "https://propertyengine.co.uk/area-overview/s2-3dw/house-prices"
+ ]
+}

@@ -1,0 +1,32 @@
+{"id": "H0351-s8-bishopscourt-road", "run": "3", "live": null, "listing_url": "", "asking": 260000, "floor_area_m2": 118,
+ "house_type": null,
+ "gates": {
+  "area": {"pass": true, "reason": "Bishopscourt Road, Meersbrook S8 is a search area; search title for https://primelocation.com/for-sale/details/66892744 reads 'Bishopscourt Road, Meersbrook S8'."},
+  "budget": {"pass": true, "reason": "unconfirmed: asking £260k is under £325k, but asking + 1.15W + C ≤ £425k cannot be checked because W is not priced."},
+  "tenure": {"pass": true, "reason": "unconfirmed: freehold per the house record; no listing page was opened to confirm."},
+  "structure": {"pass": true, "reason": "unconfirmed: no listing text or survey was opened, so movement, subsidence and dry rot are unknown."},
+  "vacant": {"pass": true, "reason": "unconfirmed: listing not opened, so occupancy is unknown."},
+  "hall": {"pass": true, "reason": "unconfirmed: no floorplan or listing text was opened, so where the front door opens is unknown."}
+ },
+ "V": null, "v_basis": "none: no done-up sales verified; housemetric and onthemarket sold-price pages were refused by the proxy", "W": null, "w_basis": "not priced: no floorplan or photos opened (WebFetch refused)", "C": 3000,
+ "scores": [
+  {"n": 1, "score": null, "est": false, "evidence": "not scored: listing not opened"},
+  {"n": 3, "score": null, "est": false, "evidence": "not scored: V not found"},
+  {"n": 4, "score": null, "est": false, "evidence": "not scored: V not found"},
+  {"n": 5, "score": null, "est": false, "evidence": "not scored: listing not opened"},
+  {"n": 6, "score": null, "est": false, "evidence": "not scored: listing not opened"},
+  {"n": 7, "score": null, "est": false, "evidence": "not scored: no floorplan opened"},
+  {"n": 8, "score": null, "est": false, "evidence": "not scored: no floorplan or street photos opened"},
+  {"n": 9, "score": null, "est": false, "evidence": "not scored: works not priced"},
+  {"n": 10, "score": null, "est": false, "evidence": "not scored: works not priced"},
+  {"n": 11, "score": null, "est": false, "evidence": "not scored: no survey or listing text opened"},
+  {"n": 12, "score": null, "est": false, "evidence": "not scored: street not inspected"},
+  {"n": 13, "score": null, "est": false, "evidence": "not scored: no park walk checked"},
+  {"n": 14, "score": null, "est": false, "evidence": "not scored: no supermarket walk checked"},
+  {"n": 15, "score": null, "est": false, "evidence": "not scored: listing not opened"},
+  {"n": 16, "score": null, "est": false, "evidence": "not scored: listing not opened"},
+  {"n": 17, "score": null, "est": false, "evidence": "not scored: listing not opened"}
+ ],
+ "anchors": {"Sheffield railway station": "est. 20-30 min by bus (not checked)"},
+ "verdict": "PASS", "biggest_risk": "Listing unopened (all WebFetch refused by proxy; Street URL never returned by search), so nothing is scored; a Redbrik 2-bed at £260k on Zoopla 71298757 may be this house but is unconfirmed.",
+ "sources": ["https://primelocation.com/for-sale/details/66892744", "https://primelocation.com/for-sale/details/66826037", "https://www.zoopla.co.uk/for-sale/details/71298757"]}

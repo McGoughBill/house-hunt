@@ -1,0 +1,27 @@
+[
+  {
+    "street": "Annesley Road",
+    "area": "S8, near Graves Park (neighbourhood unconfirmed)",
+    "postcode_district": "S8",
+    "price_gbp": 300000,
+    "price_text": "Offers in region of £300,000",
+    "property_type": "semi-detached",
+    "beds": 3,
+    "baths": 1,
+    "receptions": 1,
+    "floor_area_m2": null,
+    "floor_area_source": null,
+    "tenure": "freehold",
+    "condition": "good / done",
+    "features": "extended; rear kitchen-diner with bi-fold doors to garden; separate front lounge; utility; downstairs WC; home office; about 1 min walk to Graves Park",
+    "flags": [],
+    "agent": "Purplebricks (per Star feature)",
+    "url": "https://www.thestar.co.uk/lifestyle/homes-and-gardens/sheffield-house-extended-family-property-9372168",
+    "date_listed": "2026-11-25",
+    "status": "unverified (Star feature says being marketed)",
+    "verified": false,
+    "known": false,
+    "source": "Private sales and classifieds",
+    "notes": "Not opened (WebFetch refused every host). Date is Star feature date. Older Star piece on same house (c.369 days old) also gives ~£300k. Confirm neighbourhood (S8 Norton Lees/Woodseats/Meersbrook/Heeley) and live status."
+  }
+]

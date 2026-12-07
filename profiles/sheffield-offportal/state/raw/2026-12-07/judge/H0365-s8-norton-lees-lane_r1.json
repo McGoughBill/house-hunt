@@ -1,0 +1,49 @@
+{
+  "id": "H0365-s8-norton-lees-lane",
+  "run": "1",
+  "live": null,
+  "listing_url": "https://www.rightmove.co.uk/properties/166461650",
+  "asking": 325000,
+  "floor_area_m2": null,
+  "house_type": "semi",
+  "gates": {
+    "area": {"pass": true, "reason": "Norton Lees Lane, Norton Lees, S8 9BE, inside the Norton Lees search area (Rightmove search snippet, https://www.rightmove.co.uk/properties/166461650)."},
+    "budget": {"pass": true, "reason": "unconfirmed: asking 325000 is at the £325,000 cap per the house record; Zoopla search snippet shows £275,000 and Rightmove says ask agent. W is not priced, so asking + 1.15W + C (C = 4250) cannot be checked against £425,000."},
+    "tenure": {"pass": true, "reason": "Freehold per Rightmove and Zoopla search snippets (https://www.rightmove.co.uk/properties/166461650)."},
+    "structure": {"pass": true, "reason": "unconfirmed: listing text not read; no structural issue appears in any snippet."},
+    "vacant": {"pass": true, "reason": "unconfirmed: vacant possession not stated in snippets; 'chain free' does not prove it."},
+    "hall": {"pass": true, "reason": "unconfirmed: entrance layout not seen and no floorplan reached; named as a risk."}
+  },
+  "V": null,
+  "v_basis": "Fewer than 3 same-street done-up sales in 2 years found. Only one same-street sale in the window: 66b Norton Lees Lane, S8 9BE, 14 Mar 2025, £285,000 (search snippet, primelocation S8 9BE page; done-up status unknown). 25 Norton Lees Lane (12 Jul 2024, £300,000) is outside 2 years. Nearest-street comparables not gathered. V null.",
+  "W": null,
+  "w_basis": "Not priced: no floorplan or photos reached, so W is null. C is computed, not guessed: stamp duty (325000 − 300000) × 5% = 1250, plus fees 3000.",
+  "C": 4250,
+  "scores": [
+    {"n": 1, "score": null, "est": false, "evidence": "Not scored: floor area and done-up street £/m² not established; listing not opened."},
+    {"n": 3, "score": null, "est": false, "evidence": "Not scored: V not established (one same-street sale in 2 years found)."},
+    {"n": 4, "score": null, "est": false, "evidence": "Not scored: V and sector max sale not established."},
+    {"n": 5, "score": null, "est": false, "evidence": "Not scored: floor area not given in any snippet found."},
+    {"n": 6, "score": null, "est": false, "evidence": "Not scored: snippets say 3 bedrooms, 1 bathroom (Rightmove 166461650 and 152063315); rooms not seen."},
+    {"n": 7, "score": null, "est": false, "evidence": "Not scored: layout not seen; no floorplan reached."},
+    {"n": 8, "score": null, "est": false, "evidence": "Not scored: garden, loft and neighbour extensions not seen; corner plot per Rightmove snippet (166461650)."},
+    {"n": 9, "score": null, "est": false, "evidence": "Not scored: work scope not priced."},
+    {"n": 10, "score": null, "est": false, "evidence": "Not scored: work scope unknown, so months to live there unknown."},
+    {"n": 11, "score": null, "est": false, "evidence": "Not scored: no survey or condition information seen."},
+    {"n": 12, "score": null, "est": false, "evidence": "Not scored: Norton Lees Lane, Norton Lees S8 9BE per Rightmove snippet; owner-occupation and tidiness not seen."},
+    {"n": 13, "score": null, "est": false, "evidence": "Not scored: a Zoopla snippet links the street to Meersbrook Park; walk time not measured."},
+    {"n": 14, "score": null, "est": false, "evidence": "Not scored: supermarket walk not measured."},
+    {"n": 15, "score": null, "est": false, "evidence": "Not scored: off-road parking and garage per Rightmove snippet (166461650); slope not known."},
+    {"n": 16, "score": null, "est": false, "evidence": "Not scored: interior not seen."},
+    {"n": 17, "score": null, "est": false, "evidence": "Not scored: semi-detached on a corner plot per snippet; front elevation not seen."}
+  ],
+  "anchors": {"Sheffield railway station": "est. 30 min by bus (not checked)"},
+  "verdict": "PASS",
+  "biggest_risk": "Listing could not be opened (8 WebFetch attempts on 8 different result URLs all refused by the proxy), so live and every score are null; the price is unresolved (Zoopla snippet £275,000 vs £325,000 in the record), and W, V and floor area are unknown.",
+  "sources": [
+    "https://www.rightmove.co.uk/properties/166461650",
+    "https://www.rightmove.co.uk/properties/152063315",
+    "https://primelocation.com/house-prices/sheffield/norton-lees-lane/s8-9be",
+    "https://housemetric.co.uk/house-prices/Norton-Lees-Lane/S8-9BE"
+  ]
+}
