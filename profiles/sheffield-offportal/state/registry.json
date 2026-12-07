@@ -7103,7 +7103,8 @@
     "status": "live",
     "url": "https://www.purplebricks.co.uk/property-for-sale/3-bedroom-terraced-house-sheffield-1227998",
     "evidence": "Purplebricks page opened as a single 3-bedroom terraced house at Crawford Road, Sheffield, S8 9BU, £215,000. No sold or under-offer status word shown for this house. Caveat: the fetch returned a stored copy retrieved 2026-11-09, so it may be out of date. Conflicting signal: Rightmove listing 1619834"
-   }
+   },
+   "parked": "Bill 2026-12-07: sold or pulled"
   },
   "H0082-s8-derbyshire-lane": {
    "street": "Derbyshire Lane",
@@ -12066,7 +12067,8 @@
     "status": "live",
     "url": "https://www.haybrook.com/buying/3-bedroom-semi-for-sale/sheffield-s2/hay031076614/",
     "evidence": "Page opened as the single-house listing (3 Bedroom semi-detached house, Darnley Drive, Sheffield). No sold or under-offer status words for this house. Only status text is 'Sold Subject to contract' on a similar-property card, which was ignored. Price shown as '£165,000 (Offers In The Region Of)', ve"
-   }
+   },
+   "parked": "Bill 2026-12-07: sold or pulled"
   },
   "H0140-s8-osmaston-road": {
    "street": "Osmaston Road",
@@ -20273,7 +20275,8 @@
     "status": "live",
     "url": "https://www.rightmove.co.uk/properties/92757393",
     "evidence": "Page opened as this house's own Rightmove listing (ID 92757393). No sold or under-offer status words found; only 'Recently sold & under offer' appears as a navigation link, so ignored. Description says 'Offers in Excess of £220,000'. Caveat: the WebFetch result was a stored copy retrieved 2026-09-16"
-   }
+   },
+   "parked": "Bill 2026-12-07: sold or pulled"
   },
   "H0246-s8-lees-hall-road": {
    "street": "Lees Hall Road",
@@ -26887,7 +26890,8 @@
     "status": "live",
     "url": "https://www.onthemarket.com/details/18353710/",
     "evidence": "Page opened for this house (Carter Knowle Road, Sheffield S7, 3-bed semi-detached). Status words on page: \"Auction\", \"Added yesterday\". No Sold STC, SSTC, Sale agreed, Under offer, Reserved, Sold, No longer on the market or Property not found wording found. Caveat: the fetch returned a stored copy w"
-   }
+   },
+   "parked": "Bill 2026-12-07: sold or pulled"
   },
   "H0328-s8-23-cockayne-place": {
    "street": "23 Cockayne Place",
@@ -28943,7 +28947,8 @@
     "status": "live",
     "url": "https://www.rightmove.co.uk/properties/172407089",
     "evidence": "Rightmove page opened for Thorpe House Avenue, Norton Lees, S8 9NG (3-bed semi-detached freehold), agent Staves Estate Agents, Sheffield. Quoted: \"Guide Price £300,000 - £310,000\". No sold or under-offer label for this house. Only status phrase seen was \"Recently sold & under offer\", a heading in th"
-   }
+   },
+   "parked": "Bill 2026-12-07: sold or pulled"
   },
   "H0358-s8-warminster-road": {
    "street": "Warminster Road",
