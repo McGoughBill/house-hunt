@@ -1,0 +1,52 @@
+{
+ "id": "H0373-s8-backmoor-road",
+ "run": "3",
+ "live": true,
+ "listing_url": "https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-backmoor-road-sheffield-s8-8lb-s8/34790693/",
+ "asking": 240000,
+ "floor_area_m2": null,
+ "house_type": "semi",
+ "gates": {
+  "area": {"pass": true, "reason": "unconfirmed: listing does not name the district; Backmoor Road S8 8LB, Norton Lees area per run brief"},
+  "budget": {"pass": true, "reason": "asking 240000 (Hunters snippet; a Rightmove snippet shows 260000, https://www.rightmove.co.uk/properties/90552006, unverified) is under 325000; 240000 + 1.15 x 80000 (est.) + 3000 = 335000 est., under 425000"},
+  "tenure": {"pass": false, "reason": "long leasehold, 200 years from 1970, 144 years left (listing text in run brief; Hunters snippet 'Lease Years Remaining: 144'); brief needs 150+ years"},
+  "structure": {"pass": true, "reason": "unconfirmed: state unknown; no movement, subsidence, knotweed, spray foam or dry rot mentioned in what I could read"},
+  "vacant": {"pass": true, "reason": "Hunters snippet: vacant possession on completion"},
+  "hall": {"pass": true, "reason": "unconfirmed: where the front door opens is not given in the listing text; no floorplan read"}
+ },
+ "V": 285000,
+ "v_basis": "3 sales: 22 Backmoor Road, 28 May 2024, 285000; 8 Backmoor Road, 18 Dec 2024, 275000; 27 Backmoor Road, 5 Aug 2024, 320000; median 285000. Only 8 Backmoor Road falls inside 2 years, so this is a same-street semi median; done-up status not confirmed; est.",
+ "W": 80000,
+ "w_basis": "est.: kitchen 12000, bathroom 7000, rewire 7000, heating 5000, steel knock-through 6000, floors and decor 12000, windows and doors 8000, making good 6000, prelims 8000, structural and drainage allowance 9000; excludes contingency; no floorplan or survey read",
+ "C": 3000,
+ "scores": [
+  {"n": 1, "score": 2, "est": true, "evidence": "asking 240000 / V 285000 = 84% (same floor area, est. 95 m2)"},
+  {"n": 3, "score": 1, "est": true, "evidence": "V 285000 / street max 2-yr sale 275000 (8 Backmoor Road, 18 Dec 2024) = 104%"},
+  {"n": 4, "score": 5, "est": true, "evidence": "V 285000 / sector max 2-yr sale 413000 (31 Backmoor Crescent, detached, 7 Jan 2025) = 69%"},
+  {"n": 5, "score": 4, "est": true, "evidence": "floor area not given; est. 95 m2, against 98 m2 at 8 Backmoor Road"},
+  {"n": 6, "score": 4, "est": true, "evidence": "3 beds per listing; room sizes not given, one assumed small"},
+  {"n": 7, "score": 4, "est": true, "evidence": "layout not given; est. c.1970 semi (lease from 1970) with one knock-through to open-plan"},
+  {"n": 8, "score": 2, "est": true, "evidence": "garden, loft and neighbours not confirmed; a Backmoor Road semi (S8 8LD) shows an extension, est. 1 weak"},
+  {"n": 9, "score": 3, "est": true, "evidence": "knock-through needs a steel beam; kitchen, bathroom, decor and rewire est."},
+  {"n": 10, "score": 3, "est": true, "evidence": "est. 7-12 months for the full spec"},
+  {"n": 11, "score": 3, "est": true, "evidence": "no survey or condition notes; state unknown; 144-year lease flagged; est."},
+  {"n": 12, "score": 3, "est": true, "evidence": "Backmoor Road S8 8LB at the edge of Norton Lees and Woodseats; owner-occupancy not checked; est."},
+  {"n": 13, "score": 3, "est": true, "evidence": "no park walk time sourced; est. 10-15 min"},
+  {"n": 14, "score": 3, "est": true, "evidence": "no supermarket walk time sourced; est. 15-20 min"},
+  {"n": 15, "score": 3, "est": true, "evidence": "parking not stated; est. street parking on a level road"},
+  {"n": 16, "score": 3, "est": true, "evidence": "photos and floorplan not read; est. average"},
+  {"n": 17, "score": 3, "est": true, "evidence": "house type est. semi; front garden and brick not confirmed; est. plain and tidy"}
+ ],
+ "anchors": {"Sheffield railway station": "30 min by bus (est.)"},
+ "verdict": "REJECT",
+ "biggest_risk": "The lease has 144 years left, under the brief's 150-year minimum, so the tenure gate fails; the listing page could not be opened, so floor area, layout and condition are unverified.",
+ "sources": [
+  "https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-backmoor-road-sheffield-s8-8lb-s8/34790693/",
+  "https://www.rightmove.co.uk/properties/90552006",
+  "https://domovita.co.uk/sold-prices/street/s8/backmoor-road",
+  "https://housemetric.co.uk/29678650/S8-8LD/22+Backmoor+Road",
+  "https://housemetric.co.uk/house-prices/Backmoor-Crescent/S8-8L",
+  "https://www.primelocation.com/house-prices/sheffield/backmoor-road/",
+  "https://www.hunters.com/properties-for-sale/4-bedrooms-semi-detached-house-in-backmoor-road-backmoor-sheffield-s8-8ld-s8/32116188/"
+ ]
+}

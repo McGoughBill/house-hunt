@@ -1,0 +1,27 @@
+[
+  {
+    "street": null,
+    "area": null,
+    "postcode_district": null,
+    "price_gbp": 250000,
+    "price_text": null,
+    "property_type": null,
+    "beds": null,
+    "baths": null,
+    "receptions": null,
+    "floor_area_m2": null,
+    "floor_area_source": null,
+    "tenure": null,
+    "condition": null,
+    "features": null,
+    "flags": null,
+    "agent": null,
+    "url": "https://redbrik.co.uk/property/pomona-street-sheffield/",
+    "date_listed": null,
+    "status": null,
+    "verified": false,
+    "known": true,
+    "source": "Redbrik",
+    "notes": null
+  }
+]

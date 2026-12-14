@@ -1,0 +1,7 @@
+{"id": "H0379-s2-alexandra-road", "run": "1", "live": false, "listing_url": "https://www.onthemarket.com/details/7329754/", "asking": 200000, "floor_area_m2": null,
+ "house_type": "semi",
+ "gates": {"area": {"pass": true, "reason": "Heeley S2 is named as a fine area in the brief's vibe section; listing address Alexandra Road, Heeley, S2 3EG"}, "budget": {"pass": true, "reason": "asking 200000 is within 325000; 1.15W + C not computed because the listing is not live"}, "tenure": {"pass": true, "reason": "unconfirmed: tenure not seen in the search summary; listing page could not be opened"}, "structure": {"pass": true, "reason": "unconfirmed: no survey or structural text seen"}, "vacant": {"pass": true, "reason": "unconfirmed: occupancy not seen; listing reported as Sold STC"}, "hall": {"pass": true, "reason": "unconfirmed: no floorplan or listing text seen showing where the front door opens"}},
+ "V": null, "v_basis": "not computed: listing not live", "W": null, "w_basis": "not estimated: listing not live", "C": 3000,
+ "scores": [],
+ "anchors": {"Sheffield railway station": null},
+ "verdict": "REJECT", "biggest_risk": "Not buyable: the search summary of OnTheMarket 7329754 says Sold STC and removed from sale, but the page could not be opened (proxy refused the fetch), so this status is unverified.", "sources": ["https://www.onthemarket.com/details/7329754/"]}

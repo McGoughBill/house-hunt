@@ -1,0 +1,48 @@
+{
+ "id": "H0388-s2-hartopp-road",
+ "run": "1",
+ "live": null,
+ "listing_url": "https://www.rightmove.co.uk/properties/162245270",
+ "asking": 150000,
+ "floor_area_m2": null,
+ "house_type": null,
+ "gates": {
+  "area": {"pass": true, "reason": "unconfirmed: Hartopp Road, Heeley per search, not confirmed on the listing; brief names Heeley as fine"},
+  "budget": {"pass": true, "reason": "unconfirmed: asking 150000 is within 325000; the 1.15W + C test cannot be run without W"},
+  "tenure": {"pass": true, "reason": "freehold per job file; listing not opened"},
+  "structure": {"pass": true, "reason": "unconfirmed: no structural information; listing not opened"},
+  "vacant": {"pass": true, "reason": "unconfirmed: vacancy not stated; search snippet says no onward chain, which is not the same"},
+  "hall": {"pass": true, "reason": "unconfirmed: floorplan not seen, so where the front door opens is unknown"}
+ },
+ "V": null,
+ "v_basis": "No 3 done-up same-street sales in last 2 yrs found. Hartopp Road sales found: no. 5 £81,000 Oct 2011 and no. 29 £80,500 Aug 2017, neither done-up nor in last 2 yrs. Nearest similar street Hartopp Close: one sale, 12 Sep 2025, £175,000 (fewer than 3). V not set.",
+ "W": null,
+ "w_basis": "Not priced: no floorplan or photos reached (listing fetch refused by proxy).",
+ "C": 3000,
+ "scores": [
+  {"n": 1, "score": null, "est": false, "evidence": "£/m² not computable: no floor area and no V."},
+  {"n": 3, "score": null, "est": false, "evidence": "V not set; listing not opened."},
+  {"n": 4, "score": null, "est": false, "evidence": "V not set."},
+  {"n": 5, "score": null, "est": false, "evidence": "Floor area not given; listing not opened."},
+  {"n": 6, "score": null, "est": false, "evidence": "3 bedrooms per listing title in search; room sizes unknown."},
+  {"n": 7, "score": null, "est": false, "evidence": "No floorplan seen; open-plan route unknown."},
+  {"n": 8, "score": null, "est": false, "evidence": "Garden, loft and neighbour extensions not seen."},
+  {"n": 9, "score": null, "est": false, "evidence": "Work scope not known; no floorplan or photos."},
+  {"n": 10, "score": null, "est": false, "evidence": "Depends on scope, which is not known."},
+  {"n": 11, "score": null, "est": false, "evidence": "Survey flags and condition not seen; listing not opened."},
+  {"n": 12, "score": null, "est": false, "evidence": "Heeley is named as fine in brief; street not seen."},
+  {"n": 13, "score": null, "est": false, "evidence": "Exact address unconfirmed; park walk not measured."},
+  {"n": 14, "score": null, "est": false, "evidence": "Exact address unconfirmed; supermarket walk not measured."},
+  {"n": 15, "score": null, "est": false, "evidence": "Parking, garage and slope not seen."},
+  {"n": 16, "score": null, "est": false, "evidence": "No photos or floorplan seen."},
+  {"n": 17, "score": null, "est": false, "evidence": "No photos seen; outside not judged."}
+ ],
+ "anchors": {"Sheffield railway station": "est. 40 min walk"},
+ "verdict": "PASS",
+ "biggest_risk": "Listing not opened: the Rightmove fetch was refused, so there are no photos, floorplan, size or condition; the search snippet also conflicts on type (semi vs end-terrace) and status (added yesterday vs 572 days old).",
+ "sources": [
+  "https://www.rightmove.co.uk/properties/162245270",
+  "https://propertyengine.co.uk/area-overview/s2-3lg/house-prices",
+  "https://propertyengine.co.uk/area-overview/s2-3lj/house-prices"
+ ]
+}

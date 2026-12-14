@@ -1,0 +1,48 @@
+{
+ "id": "H0376-s8-abbey-view-road",
+ "run": "3",
+ "live": null,
+ "listing_url": "https://www.purplebricks.co.uk/property-for-sale/3-bedroom-semi-detached-house-sheffield-1009389",
+ "asking": 275000,
+ "floor_area_m2": null,
+ "house_type": "semi",
+ "gates": {
+  "area": {"pass": true, "reason": "Norton Lees, S8 8RH, which is in the search area (listing snippet)"},
+  "budget": {"pass": true, "reason": "unconfirmed: asking 275000 is within 325000; asking + C = 278000, so 1.15W must stay under 147000 (W under about 127800); W not priced"},
+  "tenure": {"pass": true, "reason": "unconfirmed: job record says freehold; listing snippet is silent on tenure"},
+  "structure": {"pass": true, "reason": "unconfirmed: no survey or structural text found"},
+  "vacant": {"pass": true, "reason": "unconfirmed: listing snippet does not state vacant possession"},
+  "hall": {"pass": true, "reason": "unconfirmed: snippet does not say where the front door opens; it describes a ground-floor lounge and a lower-ground open-plan kitchen and living area"}
+ },
+ "V": null,
+ "v_basis": "null: fewer than 3 in-window sales. In-window semi sales on the street: No. 89 (26 Feb 2025, 312750, 139 m2, housemetric) and No. 132 (12 Mar 2026, 252000, domovita; the domovita date conflicts with its own coverage note). Neither is confirmed done-up. Nearest-street fallback not run.",
+ "W": null,
+ "w_basis": "null: no floorplan or photos opened (every fetch was refused by the proxy), so not priced",
+ "C": 3000,
+ "scores": [
+  {"n": 1, "score": null, "est": null, "evidence": "not scored: floor area not given and V is null"},
+  {"n": 3, "score": null, "est": null, "evidence": "not scored: V is null"},
+  {"n": 4, "score": null, "est": null, "evidence": "not scored: V is null; sector max not checked"},
+  {"n": 5, "score": null, "est": null, "evidence": "not scored: floor area not in the listing snippet; floorplan not opened"},
+  {"n": 6, "score": null, "est": null, "evidence": "not scored: snippet lists 3 double bedrooms (master with en-suite, second double, third double on lower ground); room sizes unknown"},
+  {"n": 7, "score": null, "est": null, "evidence": "not scored: snippet has a lower-ground open-plan kitchen and living area opening to the garden, with a separate ground-floor lounge"},
+  {"n": 8, "score": null, "est": null, "evidence": "not scored: garden length, loft and neighbours not checked"},
+  {"n": 9, "score": null, "est": null, "evidence": "not scored: no floorplan or survey; snippet mentions an integral storage garage only"},
+  {"n": 10, "score": null, "est": null, "evidence": "not scored: scope of works not known"},
+  {"n": 11, "score": null, "est": null, "evidence": "not scored: no damp, roof, cellar or survey text found"},
+  {"n": 12, "score": null, "est": null, "evidence": "not scored: Norton Lees S8; snippet calls it a quiet cul-de-sac, but the street check is not done"},
+  {"n": 13, "score": null, "est": null, "evidence": "not scored: walk time to park not checked"},
+  {"n": 14, "score": null, "est": null, "evidence": "not scored: walk time to supermarket not checked"},
+  {"n": 15, "score": null, "est": null, "evidence": "not scored: integral storage garage per snippet; drive, slope and level not checked"},
+  {"n": 16, "score": null, "est": null, "evidence": "not scored: no photos opened"},
+  {"n": 17, "score": null, "est": null, "evidence": "not scored: no photos opened; the snippet describes a family home, not the frontage"}
+ ],
+ "anchors": {"Sheffield railway station": "est. 30 min by bus; est. 75 min walk"},
+ "verdict": "PASS",
+ "biggest_risk": "Status unknown and nothing could be opened: the snippet says the viewing days in April have passed, and the floorplan, tenure and hall position are unverified.",
+ "sources": [
+  "https://www.purplebricks.co.uk/property-for-sale/3-bedroom-semi-detached-house-sheffield-1009389",
+  "https://housemetric.co.uk/house-prices/Abbey-View-Road/S8-8RG",
+  "https://domovita.co.uk/sold-prices/street/s8/abbey-view-road"
+ ]
+}

@@ -1,0 +1,37 @@
+{"id": "H0375-s8-nettleham-road-no-75", "run": "1", "live": null, "listing_url": "", "asking": 200000, "floor_area_m2": null,
+ "house_type": "terrace",
+ "gates": {
+  "area": {"pass": true, "reason": "Woodseats, S8 8SW. Woodseats is inside the S8 sweep: the brief lists 17 Helmton Drive S8 (Woodseats) as liked, marked down for Woodseats. Not excluded; criterion 12 scores it lower."},
+  "budget": {"pass": true, "reason": "unconfirmed: asking £200,000 is from the run header; listing not opened. Within £325k. Second test (asking + 1.15W + C <= £425k) needs W, which is not priced, so passes as unconfirmed."},
+  "tenure": {"pass": true, "reason": "unconfirmed: run header says long leasehold, 800 years from 1904 (about 678 years left in 2026), low ground rent; the header says figures differ between sections. Either figure is above 150 years. No covenant dispute found."},
+  "structure": {"pass": true, "reason": "unconfirmed: no listing, survey or search evidence of movement, subsidence, knotweed, spray foam, non-standard build or dry rot."},
+  "vacant": {"pass": true, "reason": "unconfirmed: sale status not confirmed; no sold, let-agreed or occupied evidence found for no. 75."},
+  "hall": {"pass": true, "reason": "unconfirmed: listing text and floorplan not seen, so where the front door opens is unknown."}
+ },
+ "V": null, "v_basis": "not set: no 3 done-up sales found. Undone terraced sales on Nettleham Road in the last 2 years: no. 71 (£186,000, Feb 2025, 64 m2); no. 20 (£180,000, Dec 2025, leasehold); no. 60 (£178,000, Dec 2025, leasehold). Condition unknown, so these are not finished value. Their median £180,000 is est. and a floor, not V.",
+ "W": null, "w_basis": "not priced: no floorplan or photos opened, so any works figure would be a guess", "C": 3000,
+ "scores": [
+  {"n": 1, "score": null, "est": false, "evidence": "not scored: listing not found or opened; no floor area or done-up street £/m2"},
+  {"n": 3, "score": null, "est": false, "evidence": "not scored: no V"},
+  {"n": 4, "score": null, "est": false, "evidence": "not scored: no V"},
+  {"n": 5, "score": null, "est": false, "evidence": "not scored: floor area not given"},
+  {"n": 6, "score": null, "est": false, "evidence": "not scored: no floorplan; bedroom count unconfirmed (2 per run header)"},
+  {"n": 7, "score": null, "est": false, "evidence": "not scored: no floorplan"},
+  {"n": 8, "score": null, "est": false, "evidence": "not scored: no garden, loft or neighbour data"},
+  {"n": 9, "score": null, "est": false, "evidence": "not scored: no works list"},
+  {"n": 10, "score": null, "est": false, "evidence": "not scored: no works list"},
+  {"n": 11, "score": null, "est": false, "evidence": "not scored: no survey or listing flags"},
+  {"n": 12, "score": null, "est": false, "evidence": "not scored: no listing; Woodseats proper scores lower per brief"},
+  {"n": 13, "score": null, "est": false, "evidence": "not scored: no address-level park distance checked"},
+  {"n": 14, "score": null, "est": false, "evidence": "not scored: no address-level supermarket distance checked"},
+  {"n": 15, "score": null, "est": false, "evidence": "not scored: parking not confirmed"},
+  {"n": 16, "score": null, "est": false, "evidence": "not scored: no photos opened"},
+  {"n": 17, "score": null, "est": false, "evidence": "not scored: no photos opened"}
+ ],
+ "anchors": {"Sheffield railway station": "est. 50 min walk (about 4 km); est. 20 min by bus"},
+ "verdict": "PASS", "biggest_risk": "No listing for no. 75 was found or opened (six result URLs refused), so live status, asking, W and every score are unverified.",
+ "sources": [
+  "https://www.rightmove.co.uk/house-prices/s8-8sw.html",
+  "https://housemetric.co.uk/30447361/S8-8SW/71+Nettleham+Road",
+  "https://housemetric.co.uk/house-prices/Nettleham-Road/S8-8SW/?page=2"
+ ]}

@@ -1,5 +1,5 @@
 {
- "next_id": 371,
+ "next_id": 401,
  "houses": {
   "H0001-s11-791-ecclesall-road": {
    "street": "791 Ecclesall Road",
@@ -959,7 +959,7 @@
    "street": "Meersbrook Avenue",
    "area": "Meersbrook",
    "district": "S8",
-   "price": 250000,
+   "price": 275000,
    "price_text": "Guide Price £250,000 - £270,000",
    "property_type": "end terrace",
    "beds": 3,
@@ -986,10 +986,11 @@
     "Hunters",
     "Rightmove",
     "Staves",
-    "OnTheMarket"
+    "OnTheMarket",
+    "Probate and executor sales"
    ],
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-08",
@@ -1002,6 +1003,10 @@
     [
      "2026-11-30",
      250000
+    ],
+    [
+     "2026-12-14",
+     275000
     ]
    ],
    "out_reason": null,
@@ -1121,10 +1126,10 @@
    "retries": {},
    "reprice_from": null,
    "check": {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "status": "live",
     "url": "https://www.rightmove.co.uk/properties/88522116",
-    "evidence": "Opened Rightmove single-house page 88522116: Meersbrook Avenue, Meersbrook, Sheffield, S8 9EB; agent Hunters, Woodseats; 3 bedrooms, House (end terrace). Only status shown for this house: \"Reduced on 07/10/2026\". No Sold STC, SSTC, Sale agreed, Under offer, Sold or Reserved label for this house. The"
+    "evidence": "Rightmove page (summary from WebFetch, not verbatim): status shown as \"Reduced on 07/10/2026\"; no Sold STC, SSTC, Sale agreed, Under offer, Reserved or Sold label on the house's own page. Hunters page (same house, WebFetch summary): header reads \"Guide Price £250,000 | Available\". OnTheMarket page ("
    }
   },
   "H0013-s8-norton-lees-crescent": {
@@ -2519,10 +2524,10 @@
    "retries": {},
    "reprice_from": null,
    "check": {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "status": "live",
     "url": "https://www.rightmove.co.uk/properties/169739540",
-    "evidence": "Own single-house page opened (Rightmove 169739540): Redbrik, Sheffield branch; Woodseats Road, Sheffield, S8 (no house number); 3-bedroom mid-terrace; 'Guide Price: £230,000 - £240,000'. No sale-status label on this house. 'Sold Subject To Contract (SSTC)' appears only in the Redbrik SecureMove expl"
+    "evidence": "No sale-status words shown on the house's own page (Rightmove 169739540, Woodseats Road, S8, agent Redbrik Sheffield). Excluded: 'Sold Subject To Contract (SSTC)' appears only in the description of Redbrik's reservation process, not as this property's status; 'Recently sold & under offer' is a headi"
    }
   },
   "H0028-s6-43-walkley-street": {
@@ -2731,7 +2736,13 @@
     }
    ],
    "retries": {},
-   "reprice_from": null
+   "reprice_from": null,
+   "check": {
+    "date": "2026-12-14",
+    "status": "unknown",
+    "url": null,
+    "evidence": "No page for this house (Reeds Rains, asking £240,000) could be opened. Reeds Rains and Whitehornes listing pages did not come up as single-house pages. The Whitehornes URL returned by search is the agent's homepage. Rightmove 174206255 failed to fetch (client_error). Zoopla 65726999 returned a searc"
+   }
   },
   "H0030-s10-springvale-road": {
    "street": "Springvale Road",
@@ -3357,10 +3368,10 @@
    ],
    "retries": {},
    "check": {
-    "date": "2026-11-30",
-    "status": "live",
-    "url": "https://www.vebra.com/details/property/34277975",
-    "evidence": "Page opened and shows this house's own details: 868 Chesterfield Road, Woodseats, Sheffield, S8 0SH; agent SK Estate Agents; three-bedroom semi-detached. Sentence on page: \"delighted to offer to the market for sale this well proportioned, three bedroom semi-detached property\"; \"situated on this quie"
+    "date": "2026-12-14",
+    "status": "unknown",
+    "url": null,
+    "evidence": "No single-house listing page for this house (868 Chesterfield Road, S8, SK Estate Agents, guide £300,000-£325,000) opened. Searches returned no page for it; the vebra link was not returned by any search, so it was not fetched. Pages that opened were other houses or aggregator/search pages: Rightmove"
    }
   },
   "H0036-s8-address-not-given-feed-shows": {
@@ -4139,10 +4150,10 @@
    ],
    "retries": {},
    "check": {
-    "date": "2026-12-07",
+    "date": "2026-12-14",
     "status": "unknown",
     "url": null,
-    "evidence": "No page for this house opened. Rightmove https://www.rightmove.co.uk/properties/120636380 (3 bed end of terrace, Rushdale Avenue) failed at the site with a client error, so its content was not retrieved. Reeds Rains page https://www.reedsrains.co.uk/property/mid-terrace-house-for-sale-rushdale-avenu"
+    "evidence": "No single-house listing page for 36 Rushdale Avenue opened. Fetched pages were for other houses or were not single-house pages: rightmove 149730893 (rental, Blundells, no status words); rightmove 149653301 (Haybrook, no price, no house number, no status words); zoopla 70927809 (search results page f"
    }
   },
   "H0051-s8-615-chesterfield-road": {
@@ -4818,7 +4829,7 @@
    "street": "Helmton Drive",
    "area": "Woodseats",
    "district": "S8",
-   "price": 265000,
+   "price": 245000,
    "price_text": "Offers Over £265,000",
    "property_type": "semi-detached",
    "beds": 3,
@@ -4843,7 +4854,7 @@
     "Whitehornes"
    ],
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-08",
@@ -4856,6 +4867,10 @@
     [
      "2026-11-30",
      265000
+    ],
+    [
+     "2026-12-14",
+     245000
     ]
    ],
    "out_reason": null,
@@ -4983,22 +4998,47 @@
      "anchors": {
       "Sheffield railway station": "est. 25 min bus"
      }
+    },
+    {
+     "run": "p4",
+     "date": "2026-12-14",
+     "live": null,
+     "asking": 245000,
+     "V": 280000,
+     "W": 20000,
+     "C": 3000,
+     "m2": null,
+     "type": null,
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 6,
+     "scores": {},
+     "est": 16,
+     "verdict": "PASS",
+     "risk": "Not live-checked: every listing fetch was refused by the proxy, and snippets show this Whitehornes semi at £270,000-£300,000, not £245,000; at £245,000 the buy test margin is est. -£19,000",
+     "v_basis": "3 sales carried over from the 2026-11-30 judgement, not re-searched: 1 Helmton Drive 15 May 2025 £280,000 (semi 86 m²); 30 Hollythorpe Rd 27 Mar 2025 £241,000 (semi 69 m²); 80 Hollythorpe Rd 14 Mar 2025 £330,000 (semi 94 m²). Only 1 same-street sale, so nearest similar street used. No URLs this run,",
+     "url": "",
+     "anchors": {
+      "Sheffield railway station": "est. 25-35 min by bus; est. 75-85 min walk; no route checked"
+     }
     }
    ],
-   "retries": {},
+   "retries": {
+    "H0059-s8-helmton-drive_rp4": 1
+   },
    "reprice_from": null,
    "check": {
-    "date": "2026-12-07",
+    "date": "2026-12-14",
     "status": "unknown",
     "url": null,
-    "evidence": "No single-house page for this house opened. Zoopla search page for Helmton Drive (https://www.zoopla.co.uk/for-sale/details/71019065/ returned a search-results page, not a house page) shows one exact-match card: 'Helmton Drive, Woodseats S8, 2 bed semi-detached house for sale, £265,000', 'Offers ove"
+    "evidence": "No single-house page for this listing could be confirmed. Zoopla search result 'Helmton Drive, Woodseats S8, 2 bed semi-detached house for sale, £265,000' (https://www.zoopla.co.uk/for-sale/details/71019065/) opened, but the fetched content was a list page ('Properties for sale in Helmton Drive, She"
    }
   },
   "H0060-s8-hollythorpe-road": {
    "street": "Hollythorpe Road",
    "area": "Norton Lees",
    "district": "S8",
-   "price": 280000,
+   "price": 270000,
    "price_text": "Offers in region of £280,000",
    "property_type": "semi-detached",
    "beds": 3,
@@ -5024,7 +5064,7 @@
     "Online and hybrid agents"
    ],
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-08",
@@ -5037,6 +5077,10 @@
     [
      "2026-11-30",
      280000
+    ],
+    [
+     "2026-12-14",
+     270000
     ]
    ],
    "out_reason": null,
@@ -5189,10 +5233,10 @@
     "H0060-s8-hollythorpe-road_r3": 1
    },
    "check": {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "status": "live",
     "url": "https://street.co.uk/platform/properties/0b2fd8dc-486c-4c04-8b70-d84ba3c2837b",
-    "evidence": "Only status label on the page: 'For Sale'. No 'Sold', 'Under offer', 'Sold STC', 'SSTC', 'Sale agreed' or 'Reserved' found. The page shows agent Whitehornes (Woodseats office address), Hollythorpe Road, Norton Lees, S8, '£280,000 Guide Price', 3 bedrooms. Conflict noted, not counted: a Hunters (Wood"
+    "evidence": "Street (agent-platform) page opened and is a single 3-bed semi-detached listing on Hollythorpe Road, Norton Lees, S8 marketed by Whitehornes. Status words on it: \"For Sale\" only; no Sold STC, SSTC, Sale agreed, Under offer, Reserved, Sold or \"no longer on the market\" found. CONFLICT: Rightmove listi"
    },
    "reprice_from": null
   },
@@ -5274,10 +5318,10 @@
    ],
    "retries": {},
    "check": {
-    "date": "2026-12-07",
+    "date": "2026-12-14",
     "status": "unknown",
     "url": null,
-    "evidence": "Saved Blundells page (blundells.com/properties/21627026/sales/WDS260200) failed to load: 'failed at its site (client_error)', nothing retrieved. Rightmove 172931543 (3 bedroom terraced, Pearson Place, Meersbrook, S8 9DE, property reference 10746858) opened and shows the banner 'SOLD STC' and 'Recent"
+    "evidence": "Saved Blundells link (https://www.blundells.com/properties/21627026/sales/WDS260200) opened but is now a multi-property listing page ('It shows 10 of 858 properties', 'Load more properties'), not this house's page, so it does not count. No Blundells single-house page for Pearson Place was found in s"
    }
   },
   "H0062-s8-thorpe-house-avenue": {
@@ -5360,7 +5404,7 @@
    "street": "Cartmell Road",
    "area": "S8 (neighbourhood not confirmed)",
    "district": "S8",
-   "price": 290000,
+   "price": 260000,
    "price_text": "Guide price £290,000",
    "property_type": null,
    "beds": 3,
@@ -5383,7 +5427,7 @@
     "Blundells"
    ],
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-09",
@@ -5404,12 +5448,16 @@
     [
      "2026-12-07",
      290000
+    ],
+    [
+     "2026-12-14",
+     260000
     ]
    ],
    "out_reason": "area",
    "runs": [],
    "retries": {},
-   "reprice_from": 260000
+   "reprice_from": 290000
   },
   "H0065-s8-fraser-crescent": {
    "street": "Fraser Crescent",
@@ -5662,6 +5710,12 @@
    ],
    "retries": {
     "H0069-s11-eastwood-road_r1": 1
+   },
+   "check": {
+    "date": "2026-12-14",
+    "status": "unknown",
+    "url": null,
+    "evidence": "Saved ELR link (https://www.elr.co.uk/properties/19798342/sales) returned in search and then failed at fetch with client_error; nothing retrieved. Second ELR candidate (https://elr.co.uk/property/eastwood-road-sheffield/) opened but showed no listing for Eastwood Road, S11 (only a Ecclesall Road lis"
    }
   },
   "H0070-s11-34-eastwood-road": {
@@ -5872,7 +5926,7 @@
    "street": "Abbeydale Road",
    "area": "Nether Edge",
    "district": "S7",
-   "price": 250000,
+   "price": 240000,
    "price_text": "£240,000 (heading); Guide Price £240,000 – £260,000 (description)",
    "property_type": "mid-terrace house",
    "beds": 3,
@@ -5902,7 +5956,7 @@
     "Rightmove"
    ],
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-09",
@@ -5931,6 +5985,10 @@
     [
      "2026-12-07",
      250000
+    ],
+    [
+     "2026-12-14",
+     240000
     ]
    ],
    "out_reason": null,
@@ -6054,6 +6112,29 @@
      "anchors": {
       "Sheffield railway station": "est. 25 min walk or 12 min bus"
      }
+    },
+    {
+     "run": "3",
+     "date": "2026-12-14",
+     "live": null,
+     "asking": 240000,
+     "V": 225000,
+     "W": null,
+     "C": 3000,
+     "m2": null,
+     "type": "terrace",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 4,
+     "scores": {},
+     "est": 0,
+     "verdict": "PASS",
+     "risk": "Live status unconfirmed: the Rightmove snippet shows 'Recently sold & under offer'; asking £240,000 sits above the est. done-up value £225,000, so the buy test is negative before works.",
+     "v_basis": "est.: 3 Abbeydale Road sales from Domovita, none confirmed done-up: 515 freehold terrace £205,000 Jan 2026; 871 terraced leasehold £225,000 Mar 2026; 845 £261,500 Dec 2025 (type not stated). Median £225,000.",
+     "url": "https://www.rightmove.co.uk/properties/166987385",
+     "anchors": {
+      "Sheffield railway station": "not measured: no route check was possible"
+     }
     }
    ],
    "retries": {
@@ -6061,10 +6142,10 @@
    },
    "reprice_from": null,
    "check": {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "status": "live",
     "url": "https://www.haybrook.com/buying/3-bedroom-house-for-sale/nether-edge-sheffield-s7/hay030769017/",
-    "evidence": "Haybrook listing page opened. Heading: '3 Bedroom mid-terrace house Abbeydale Road, Nether Edge £240,000'. Body: 'Guide Price: £240,000 – £260,000'. No sold or under-offer label for this house. Searched for and not found on the page: Sold STC, SSTC, Sold subject to contract, Sale agreed, Under offer"
+    "evidence": "Haybrook page opened (fetched from a search result). No sold, STC, SSTC, sale agreed, under offer, reserved or 'no longer on the market' label for this house. Only status-like text was 'Recently sold in Crookes' as the heading of the similar-properties section, so it was ignored. Page shows a 'Reque"
    }
   },
   "H0074-s8-derbyshire-lane": {
@@ -6591,7 +6672,8 @@
     "url": null,
     "evidence": "Page shows status \"Sold\" above the heading; Price field reads \"Price / Sold\". Listing text gives guide price £240,000-£250,000, address Myrtle Drive, Sheffield, S2 3HG. Note: the fetch returned a summary of the page, so the status wording is as reported by the fetch, not a verbatim copy of the page "
    },
-   "parked": "sold on listing check 2026-12-07: Page shows status \"Sold\" above the heading; Price field reads \"Price / Sold\". Listing text gives guide price £240,000-£2"
+   "parked": "sold on listing check 2026-12-07: Page shows status \"Sold\" above the heading; Price field reads \"Price / Sold\". Listing text gives guide price £240,000-£2",
+   "reprice_from": null
   },
   "H0079-s8-upper-albert-road": {
    "street": "Upper Albert Road",
@@ -7104,13 +7186,14 @@
     "url": "https://www.purplebricks.co.uk/property-for-sale/3-bedroom-terraced-house-sheffield-1227998",
     "evidence": "Purplebricks page opened as a single 3-bedroom terraced house at Crawford Road, Sheffield, S8 9BU, £215,000. No sold or under-offer status word shown for this house. Caveat: the fetch returned a stored copy retrieved 2026-11-09, so it may be out of date. Conflicting signal: Rightmove listing 1619834"
    },
-   "parked": "Bill 2026-12-07: sold or pulled"
+   "parked": "Bill 2026-12-07: sold or pulled",
+   "reprice_from": null
   },
   "H0082-s8-derbyshire-lane": {
    "street": "Derbyshire Lane",
    "area": "Meersbrook",
    "district": "S8",
-   "price": 250000,
+   "price": 235000,
    "price_text": "£250,000",
    "property_type": "semi-detached",
    "beds": 3,
@@ -7126,17 +7209,23 @@
    "notes": "Bathroom count unclear: description mentions an en suite shower room.",
    "id": "H0082-s8-derbyshire-lane",
    "urls": [
-    "https://www.purplebricks.co.uk/property-for-sale/3-bedroom-semi-detached-house-sheffield-1179428"
+    "https://www.purplebricks.co.uk/property-for-sale/3-bedroom-semi-detached-house-sheffield-1179428",
+    "https://www.purplebricks.co.uk/property-for-sale/3-bedroom-semi-detached-house-norton-leessheffield-408887"
    ],
    "sources": [
-    "Online and hybrid agents"
+    "Online and hybrid agents",
+    "Other independent agents"
    ],
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-09",
      250000
+    ],
+    [
+     "2026-12-14",
+     235000
     ]
    ],
    "out_reason": null,
@@ -8160,15 +8249,96 @@
      "anchors": {
       "Sheffield railway station": "est. 20 min by bus; not checked"
      }
+    },
+    {
+     "run": "2",
+     "date": "2026-12-14",
+     "live": true,
+     "asking": 270000,
+     "V": 270000,
+     "W": 30000,
+     "C": 3000,
+     "m2": null,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 3,
+     "scores": {
+      "1": 1,
+      "3": 4,
+      "4": 5,
+      "5": 4,
+      "6": 4,
+      "7": 3,
+      "8": 2,
+      "9": 4,
+      "10": 4,
+      "11": 3,
+      "12": 4,
+      "13": 4,
+      "14": 3,
+      "15": 4,
+      "16": 3,
+      "17": 3
+     },
+     "est": 16,
+     "verdict": "PASS",
+     "risk": "Listing, brochure and floorplan could not be opened (every WebFetch was refused), so live status, hall, structure and W are unconfirmed; the Rightmove brochure (£285k, one bathroom) may be a different house from this £270k listing; at these",
+     "v_basis": "est.: median of 3 Cockayne Place sales since Dec 2024: 69 Cockayne Place £260,000 (Feb 2025, type not shown), 89 Cockayne Place £270,000 (10 Sep 2025, semi-D 3 bed), 25 Cockayne Place (S8 9DF) £306,100 (8 Aug 2025, terrace). Only one is confirmed same-type and none is confirmed done-up; no third sem",
+     "url": "https://www.reedsrains.co.uk/property/semi-detached-house-for-sale-cockayne-place-sheffield-s8-id-woo240265",
+     "anchors": {
+      "Sheffield railway station": "est. 25 min bus"
+     }
+    },
+    {
+     "run": "3",
+     "date": "2026-12-14",
+     "live": true,
+     "asking": 270000,
+     "V": 277270,
+     "W": 60000,
+     "C": 3000,
+     "m2": null,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 3,
+     "scores": {
+      "1": 1,
+      "3": 3,
+      "4": 5,
+      "5": 2,
+      "6": 4,
+      "7": 4,
+      "8": 3,
+      "9": 2,
+      "10": 4,
+      "11": 3,
+      "12": 3,
+      "13": 4,
+      "14": 3,
+      "15": 3,
+      "16": 3,
+      "17": 3
+     },
+     "est": 16,
+     "verdict": "PASS",
+     "risk": "Listing text, photos and floorplan could not be opened (fetches refused), so layout, hall, floor area and condition are unconfirmed; V rests on one same-street sale plus fallbacks; at est. W 60000 the margin is about -92000 (est.).",
+     "v_basis": "3 sales: 89 Cockayne Place (same street, semi), 10 Sep 2025, 270000; 295 Chesterfield Road S8 0RT (nearest-street fallback, semi, leasehold), 25 Jul 2025, 277270; 43 Meersbrook Avenue S8 9EB (nearest-street fallback, semi), Oct 2025, 500000. Only one same-street semi sale in 2 years, so fallback use",
+     "url": "https://www.reedsrains.co.uk/property/semi-detached-house-for-sale-cockayne-place-sheffield-s8-id-woo240265",
+     "anchors": {
+      "Sheffield railway station": "est. 20 min by bus; est. 50 min walk (not measured)"
+     }
     }
    ],
    "retries": {},
    "check": {
-    "date": "2026-11-30",
-    "status": "live",
-    "url": "https://www.reedsrains.co.uk/property/semi-detached-house-for-sale-cockayne-place-sheffield-s8-id-woo240265",
-    "evidence": "Agent's single-house page opened. Page title as returned by search and fetch: '3 bedroom Semi Detached House for sale, Cockayne Place, Sheffield, South Yorkshire, S8'. The only status wording on the page is 'for sale' (title and description). No 'Sold STC', 'SSTC', 'Sale agreed', 'Under offer', 'Res"
-   }
+    "date": "2026-12-14",
+    "status": "sstc",
+    "url": null,
+    "evidence": "Rightmove page (own listing, Reeds Rains, Woodseats): \"SOLD STC\" at top of page; \"Offers Over: £270,000\"; \"Asking Price: £270,000\". Conflict: Reeds Rains page (https://www.reedsrains.co.uk/property/semi-detached-house-for-sale-cockayne-place-sheffield-s8-id-woo240265) opened as the house's own page "
+   },
+   "parked": "sstc on listing check 2026-12-14: Rightmove page (own listing, Reeds Rains, Woodseats): \"SOLD STC\" at top of page; \"Offers Over: £270,000\"; \"Asking Price:"
   },
   "H0097-s7-cawthorne-grove": {
    "street": "Cawthorne Grove",
@@ -8246,7 +8416,14 @@
      }
     }
    ],
-   "retries": {}
+   "retries": {},
+   "check": {
+    "date": "2026-12-14",
+    "status": "gone",
+    "url": null,
+    "evidence": "Saxton Mee saved link (3201-cawthorne-grove-millhouses-sheffield) page title: \"Property Not Found\"; body: \"Sorry, no records were found. Please try again.\" No price shown. Other Cawthorne Grove listings opened and did not match this house (guide £300k-£325k, agent Saxton Mee): Rightmove 150644987 (G"
+   },
+   "parked": "gone on listing check 2026-12-14: Saxton Mee saved link (3201-cawthorne-grove-millhouses-sheffield) page title: \"Property Not Found\"; body: \"Sorry, no rec"
   },
   "H0098-s8-argyle-road": {
    "street": "Argyle Road",
@@ -8554,7 +8731,7 @@
     "Jitty"
    ],
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-09",
@@ -8641,14 +8818,16 @@
    "urls": [
     "https://www.stavesestateagents.co.uk/property-for-sale-3-bedroom-semi-in-sheffield-76",
     "https://whitehornes.co.uk/property-for-sale/argyle-road-sheffield-s8/",
-    "https://whitehornes.co.uk/property-for-sale/argyle-road-meersbrook-s8/"
+    "https://whitehornes.co.uk/property-for-sale/argyle-road-meersbrook-s8/",
+    "https://www.rightmove.co.uk/properties/169852130"
    ],
    "sources": [
     "Staves",
-    "Whitehornes"
+    "Whitehornes",
+    "Rightmove"
    ],
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-09",
@@ -9342,10 +9521,10 @@
     "H0108-s2-10-heeley-green_r3": 1
    },
    "check": {
-    "date": "2026-12-07",
+    "date": "2026-12-14",
     "status": "unknown",
     "url": null,
-    "evidence": "No listing page for 10 Heeley Green opened. Searches (3 wordings plus 3 more) did not return the saved Staves link or any other page for this house. The Staves -23 page returned by search is 70 Occupation Lane, S12 (header 'SALE AGREED: £200,000'), a different house, so it does not count. The reedsr"
+    "evidence": "No listing page for 10 Heeley Green opened. The saved Staves link (property-for-sale-3-bedroom-end-terrace-in-sheffield-22) was not returned by any search, so it was not fetched. The Reeds Rains page for a 3 bedroom end terrace in Heeley Green S2 (reedsrains.co.uk/property/end-terrace-house-for-sale"
    }
   },
   "H0109-s8-6-perigree-road": {
@@ -9742,6 +9921,52 @@
      "anchors": {
       "Sheffield railway station": "est. 50 min walk; est. 15-20 min by car or bus"
      }
+    },
+    {
+     "run": "2",
+     "date": "2026-12-14",
+     "live": null,
+     "asking": 220000,
+     "V": null,
+     "W": null,
+     "C": 3000,
+     "m2": 107,
+     "type": null,
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 5,
+     "scores": {},
+     "est": 0,
+     "verdict": "PASS",
+     "risk": "Listing could not be opened (the proxy refused every WebFetch), so asking, 107 m2, leasehold and agent are unverified and no scores are possible; PASS only means no gate failed on evidence. A chain-free 3-bed leasehold at 225000 (1,153 sq f",
+     "v_basis": "not established: fewer than 3 done-up same-street sales found. Search snippets only: 56 Vincent Road, terraced freehold, sold 215000 on 25 Jul 2025 (condition not known); Resi shows 6 Vincent Road sales in 2025 averaging 179397",
+     "url": "https://www.rightmove.co.uk/properties/89371416",
+     "anchors": {
+      "Sheffield railway station": "est. 45 min walk; est. 20 min by bus"
+     }
+    },
+    {
+     "run": "3",
+     "date": "2026-12-14",
+     "live": false,
+     "asking": 220000,
+     "V": null,
+     "W": null,
+     "C": null,
+     "m2": 107,
+     "type": "terrace",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 5,
+     "scores": {},
+     "est": 0,
+     "verdict": "REJECT",
+     "risk": "Rightmove marks the listing 'Recently sold & under offer', so it cannot be bought as listed; the guide also varies (£225,000 Primelocation, £240,000-£250,000 Street) and the front-door position is unconfirmed.",
+     "v_basis": "not computed: listing sold, so scoring stopped at step 1. Street sales seen in search snippets: No 56 £215,000 on 25 Jul 2025 (terrace, 84 m², not confirmed done-up); No 33 about £200,000 in Dec 2024 (date and sale status unclear). Fewer than 3 done-up sales in 2 years.",
+     "url": "https://www.rightmove.co.uk/properties/89371416",
+     "anchors": {
+      "Sheffield railway station": null
+     }
     }
    ],
    "retries": {
@@ -9942,7 +10167,7 @@
    "street": "Chancet Wood Close",
    "area": "S8, neighbourhood not confirmed",
    "district": "S8",
-   "price": 240000,
+   "price": 250000,
    "price_text": "Offers in the region of £250,000",
    "property_type": "semi-detached",
    "beds": 3,
@@ -9968,7 +10193,7 @@
     "OnTheMarket"
    ],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-16",
@@ -9977,12 +10202,16 @@
     [
      "2026-11-30",
      240000
+    ],
+    [
+     "2026-12-14",
+     250000
     ]
    ],
    "out_reason": "area",
    "runs": [],
    "retries": {},
-   "reprice_from": 250000
+   "reprice_from": 240000
   },
   "H0116-s2-priestley-street": {
    "street": "Priestley Street",
@@ -10197,7 +10426,7 @@
     "Other independent agents"
    ],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-16",
@@ -10427,13 +10656,15 @@
    "notes": "Type not confirmed as a house (could be a flat or maisonette, which are excluded). Page not opened.",
    "id": "H0122-s8-lees-hall-road",
    "urls": [
-    "https://www.blundells.com/properties/21789723/sales/WDS260079"
+    "https://www.blundells.com/properties/21789723/sales/WDS260079",
+    "https://www.yopa.co.uk/properties/details/483053/"
    ],
    "sources": [
-    "Blundells"
+    "Blundells",
+    "Online and hybrid agents"
    ],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-16",
@@ -12068,7 +12299,8 @@
     "url": "https://www.haybrook.com/buying/3-bedroom-semi-for-sale/sheffield-s2/hay031076614/",
     "evidence": "Page opened as the single-house listing (3 Bedroom semi-detached house, Darnley Drive, Sheffield). No sold or under-offer status words for this house. Only status text is 'Sold Subject to contract' on a similar-property card, which was ignored. Price shown as '£165,000 (Offers In The Region Of)', ve"
    },
-   "parked": "Bill 2026-12-07: sold or pulled"
+   "parked": "Bill 2026-12-07: sold or pulled",
+   "reprice_from": null
   },
   "H0140-s8-osmaston-road": {
    "street": "Osmaston Road",
@@ -12968,10 +13200,10 @@
    ],
    "retries": {},
    "check": {
-    "date": "2026-12-07",
+    "date": "2026-12-14",
     "status": "unknown",
     "url": null,
-    "evidence": "No page for this house (Pattinson Auctions, Crawford Road S8, starting bid £170,000, current bid £120,000) could be opened. Saved agent homepage https://chesterfield-property.pattinson.co.uk/ fetch failed (client_error). Street link fetch failed (robots_disallowed). Pattinson auction search-results "
+    "evidence": "No Pattinson Auctions lot for Crawford Road found. Pattinson homepage (chesterfield-property.pattinson.co.uk) opened but showed no Crawford Road, Meersbrook or S8 lot and an empty results header. Pattinson auction search URL was rejected by the proxy (URL too long). Street.co.uk link refused (robots"
    }
   },
   "H0152-s11-blair-athol-road": {
@@ -13766,10 +13998,10 @@
     "H0162-s7-sheldon-road_r3": 1
    },
    "check": {
-    "date": "2026-12-07",
+    "date": "2026-12-14",
     "status": "unknown",
     "url": null,
-    "evidence": "No listing page for this house was confirmed. Closest candidate https://www.rightmove.co.uk/properties/90317349 (Sheldon Road, Sheffield, S7; Guide Price £215,000; 'Being sold via Secure Sale online bidding'; 'Starting Bid £215,000') opened, but its agent is PEAKSTONE ESTATE LTD, not Pattinson, and "
+    "evidence": "No listing page for the house on Sheldon Road S7 (Pattinson online auction, asking GBP 215,000) was found. Six WebSearch queries (street/area/agent/price/auction wordings) returned no Pattinson or single-house page for it. Two Sheldon Road pages were fetched and rejected as not this house: propertya"
    }
   },
   "H0163-s8-meersbrook-road": {
@@ -13900,7 +14132,7 @@
    "street": "Chesterfield Road",
    "area": "",
    "district": "S8",
-   "price": 280000,
+   "price": 290000,
    "price_text": "£280,000",
    "property_type": null,
    "beds": 3,
@@ -13915,16 +14147,23 @@
    "source": "Private sales and classifieds",
    "notes": "Gumtree agency listing (S8 0RT) seen via search snippet only; no URL returned, undated. Check area is Meersbrook/Heeley/Norton Lees/Woodseats, and whether it is the known 615 Chesterfield Road (£280k).",
    "id": "H0165-s8-chesterfield-road",
-   "urls": [],
+   "urls": [
+    "https://www.rightmove.co.uk/properties/145190681"
+   ],
    "sources": [
-    "Private sales and classifieds"
+    "Private sales and classifieds",
+    "Rightmove"
    ],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-16",
      280000
+    ],
+    [
+     "2026-12-14",
+     290000
     ]
    ],
    "out_reason": null,
@@ -13970,7 +14209,8 @@
      }
     }
    ],
-   "retries": {}
+   "retries": {},
+   "reprice_from": null
   },
   "H0166-s8-woodseats-road": {
    "street": "Woodseats Road",
@@ -14265,13 +14505,14 @@
     "url": null,
     "evidence": "Page heading: \"No longer on the market\". Body: \"This property is no longer on the market\". Agent: Redbrik - Sheffield. Address shown as Hunter Hill Road, Sheffield S11. Conflict: a Redbrik Rightmove copy of the same house (https://www.rightmove.co.uk/properties/168039719, stored copy retrieved 2026-"
    },
-   "parked": "gone on listing check 2026-12-07: Page heading: \"No longer on the market\". Body: \"This property is no longer on the market\". Agent: Redbrik - Sheffield. A"
+   "parked": "gone on listing check 2026-12-07: Page heading: \"No longer on the market\". Body: \"This property is no longer on the market\". Agent: Redbrik - Sheffield. A",
+   "reprice_from": null
   },
   "H0170-s11-pomona-street": {
    "street": "Pomona Street",
    "area": "Ecclesall",
    "district": "S11",
-   "price": 260000,
+   "price": 250000,
    "price_text": "Guide £260,000–£270,000",
    "property_type": "terrace",
    "beds": 4,
@@ -14293,16 +14534,21 @@
     "Redbrik"
    ],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-16",
      260000
+    ],
+    [
+     "2026-12-14",
+     250000
     ]
    ],
    "out_reason": "area",
    "runs": [],
-   "retries": {}
+   "retries": {},
+   "reprice_from": 260000
   },
   "H0171-s11-neill-road": {
    "street": "Neill Road",
@@ -14621,11 +14867,12 @@
     "H0173-s8-cartmell-road_r2": 1
    },
    "check": {
-    "date": "2026-11-23",
-    "status": "live",
-    "url": "https://app.zoopla.co.uk/for-sale/details/73323954/",
-    "evidence": "Zoopla listing (app.zoopla.co.uk/for-sale/details/73323954/), from fetch summary: 'Just added'; 'For sale'; £190,000 (£290/sq. ft); agent 'Redbrik Estate Agents, West Sheffield'; 3-bed terraced. No SSTC, Sold, Under offer or Reserved label on this house; the only 'Sold Subject To Contract (sstc)' te"
-   }
+    "date": "2026-12-14",
+    "status": "sstc",
+    "url": null,
+    "evidence": "Redbrik single-house page for Cartmell Road, Sheffield, S8, 3 bedroom mid-terrace. Status badge: \"SOLD STC\"; page title: \"3 Bedroom house sold stc in Cartmell Road, Sheffield, S8\". Low-confidence match: same street, same agent (Redbrik) and same sold-STC status, but the page shows £180,000 not £190,"
+   },
+   "parked": "sstc on listing check 2026-12-14: Redbrik single-house page for Cartmell Road, Sheffield, S8, 3 bedroom mid-terrace. Status badge: \"SOLD STC\"; page title:"
   },
   "H0174-s8-warminster-road": {
    "street": "Warminster Road",
@@ -14884,7 +15131,14 @@
      }
     }
    ],
-   "retries": {}
+   "retries": {},
+   "check": {
+    "date": "2026-12-14",
+    "status": "sstc",
+    "url": null,
+    "evidence": "Reeds Rains page (single house, 3-bed end terrace, Artisan View, ref WOO250293): \"Sale Agreed\" in the listing header and on the \"Sale Agreed | Set up alerts\" buttons; price \"£225,000 Offers over\". Rightmove page https://www.rightmove.co.uk/properties/94854537 (same agent Reeds Rains Woodseats, same "
+   },
+   "parked": "sstc on listing check 2026-12-14: Reeds Rains page (single house, 3-bed end terrace, Artisan View, ref WOO250293): \"Sale Agreed\" in the listing header and"
   },
   "H0177-s8-fraser-road": {
    "street": "Fraser Road",
@@ -15926,7 +16180,7 @@
     "Rightmove"
    ],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-16",
@@ -15972,7 +16226,7 @@
     "Rightmove"
    ],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-16",
@@ -15992,6 +16246,14 @@
     ],
     [
      "2026-12-07",
+     225000
+    ],
+    [
+     "2026-12-14",
+     220000
+    ],
+    [
+     "2026-12-14",
      225000
     ]
    ],
@@ -16617,7 +16879,7 @@
    "street": "101 Rushdale Road",
    "area": "unconfirmed (S8)",
    "district": "S8",
-   "price": 210000,
+   "price": 240000,
    "price_text": "£210,000 (no guide range shown)",
    "property_type": "terrace",
    "beds": 3,
@@ -16632,21 +16894,39 @@
    "source": "Staves",
    "notes": "Search snippet only; no URL or status captured. Neighbourhood within S8 not confirmed against the brief.",
    "id": "H0201-s8-101-rushdale-road",
-   "urls": [],
+   "urls": [
+    "https://www.stavesestateagents.co.uk/property-for-sale-3-bedroom-end-terrace-in-sheffield-12",
+    "https://www.stavesestateagents.co.uk/property-for-sale-3-bedroom-end-terrace-in-sheffield-19",
+    "https://whitehornes.co.uk/property-for-sale/rushdale-road-meers7-s8/"
+   ],
    "sources": [
-    "Staves"
+    "Staves",
+    "Whitehornes"
    ],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-16",
      210000
+    ],
+    [
+     "2026-12-14",
+     240000
+    ],
+    [
+     "2026-12-14",
+     250000
+    ],
+    [
+     "2026-12-14",
+     240000
     ]
    ],
    "out_reason": "area",
    "runs": [],
-   "retries": {}
+   "retries": {},
+   "reprice_from": 250000
   },
   "H0202-s8-thorpe-house-rise": {
    "street": "Thorpe House Rise",
@@ -17122,10 +17402,10 @@
    ],
    "retries": {},
    "check": {
-    "date": "2026-11-30",
-    "status": "live",
-    "url": "https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-falmouth-road-sheffield-s7/34891232/",
-    "evidence": "Hunters listing page opened (agent shown as Sheffield Hunters Bar; 3 bedrooms; no house number shown). Status words on the page: 'Available' (beside the price) and 'For Sale' (heading '3 bedroom House For Sale'). No sold, SSTC, under-offer, reserved, sale-agreed or no-longer-on-market label on this "
+    "date": "2026-12-14",
+    "status": "unknown",
+    "url": null,
+    "evidence": "No single-house listing page for this house opened. Saved link (hunters.com .../34891232/) was never returned by a search, so it was not fetched. Hunters search-returned link .../34589909/ opened as a generic search-results page with nine unrelated cards (status word seen only: 'Available' on cards)"
    }
   },
   "H0208-s7-wolseley-road": {
@@ -17610,7 +17890,7 @@
    "street": "Norton Lees Road",
    "area": "Meersbrook",
    "district": "S8",
-   "price": 220000,
+   "price": 230000,
    "price_text": "£220,000",
    "property_type": "terraced",
    "beds": 3,
@@ -17626,17 +17906,23 @@
    "notes": "Title from search only; no live check.",
    "id": "H0212-s8-norton-lees-road",
    "urls": [
-    "https://www.onthemarket.com/details/14262932/"
+    "https://www.onthemarket.com/details/14262932/",
+    "https://www.zoopla.co.uk/for-sale/details/62772799/"
    ],
    "sources": [
-    "OnTheMarket"
+    "OnTheMarket",
+    "Zoopla"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-18",
      220000
+    ],
+    [
+     "2026-12-14",
+     230000
     ]
    ],
    "out_reason": null,
@@ -17665,7 +17951,8 @@
      }
     }
    ],
-   "retries": {}
+   "retries": {},
+   "reprice_from": null
   },
   "H0213-s8-144-warminster-road": {
    "street": "144 Warminster Road",
@@ -17811,7 +18098,8 @@
     "url": null,
     "evidence": "OnTheMarket page (stored copy, retrieved 2026-11-03 20:32 UTC): \"Sold STC\" (above the property details); also \"No longer on the market\" (main heading) and \"This property is no longer on the market\" (body text). Conflicting labels on the same page; the copy is about five weeks old. Agent shown as Sta"
    },
-   "parked": "sstc on listing check 2026-12-07: OnTheMarket page (stored copy, retrieved 2026-11-03 20:32 UTC): \"Sold STC\" (above the property details); also \"No longer"
+   "parked": "sstc on listing check 2026-12-07: OnTheMarket page (stored copy, retrieved 2026-11-03 20:32 UTC): \"Sold STC\" (above the property details); also \"No longer",
+   "reprice_from": null
   },
   "H0215-s8-thorpe-house-road": {
    "street": "Thorpe House Road",
@@ -18019,10 +18307,10 @@
    ],
    "retries": {},
    "check": {
-    "date": "2026-12-07",
+    "date": "2026-12-14",
     "status": "unknown",
     "url": null,
-    "evidence": "Search returned the saved OnTheMarket page https://www.onthemarket.com/details/19299394/ (titled '23 Raleigh Road Heeley Sheffield S2 3AZ 3 bed detached house for sale - £230,000'), but the WebFetch failed at the site (client_error) and no page content was retrieved, so no status words could be read"
+    "evidence": "The only search result for this house's own listing was https://www.onthemarket.com/details/19299394/ (title: '23 Raleigh Road Heeley Sheffield S2 3AZ 3 bed detached house for sale - £230,000'). WebFetch on it failed with client_error and nothing was retrieved, so no status word could be read. A sec"
    }
   },
   "H0218-s2-richards-road": {
@@ -18905,10 +19193,10 @@
    ],
    "retries": {},
    "check": {
-    "date": "2026-12-07",
+    "date": "2026-12-14",
     "status": "unknown",
     "url": null,
-    "evidence": "The saved Rightmove link (https://www.rightmove.co.uk/properties/90569424) was returned by WebSearch but WebFetch failed at the site (client_error), so no page content was retrieved. No other single-house listing page for this house (Derbyshire Lane, S8, haus, about GBP 300,000) could be opened. Hau"
+    "evidence": "No search returned the saved link (rightmove.co.uk/properties/90569424) or a haus listing at £300,000 for Derbyshire Lane S8, so the saved listing was never opened. Pages checked that did open, none matching (agent, price or address): rightmove 148776017 (SK Estate Agents, no price, no status word);"
    }
   },
   "H0230-s8-chesterfield-road": {
@@ -19237,7 +19525,8 @@
     "url": null,
     "evidence": "Staves page (50b Ulverston Road, S8; no postcode shown): heading \"SALE AGREED: £205,000\"; description \"BACK ON THE MARKET DUE TO CHANGE IN BUYERS CIRCUMSTANCES\". Rightmove page (155424092, Ulverston Road, Woodseats, S8 0NY, Staves): description \"BACK ON THE MARKET DUE TO BACKWORD FROM BUYER\"; \"Recen"
    },
-   "parked": "sstc on listing check 2026-12-07: Staves page (50b Ulverston Road, S8; no postcode shown): heading \"SALE AGREED: £205,000\"; description \"BACK ON THE MARKE"
+   "parked": "sstc on listing check 2026-12-07: Staves page (50b Ulverston Road, S8; no postcode shown): heading \"SALE AGREED: £205,000\"; description \"BACK ON THE MARKE",
+   "reprice_from": null
   },
   "H0233-s8-moor-view-road": {
    "street": "Moor View Road",
@@ -19418,13 +19707,15 @@
    "notes": "No renovation notes in snippet",
    "id": "H0235-s2-richards-road",
    "urls": [
-    "https://www.rightmove.co.uk/properties/173771870"
+    "https://www.rightmove.co.uk/properties/173771870",
+    "https://whitehornes.co.uk/property-for-sale/richards-road-heeley-s2/"
    ],
    "sources": [
-    "Rightmove"
+    "Rightmove",
+    "Whitehornes"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-18",
@@ -19535,6 +19826,29 @@
      "anchors": {
       "Sheffield railway station": "est. 25 min by bus (not timed)"
      }
+    },
+    {
+     "run": "2",
+     "date": "2026-12-14",
+     "live": null,
+     "asking": 220000,
+     "V": null,
+     "W": null,
+     "C": 3000,
+     "m2": 109,
+     "type": "end-terrace",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 5,
+     "scores": {},
+     "est": 0,
+     "verdict": "PASS",
+     "risk": "Listing never opened (every fetch refused): status unresolved, as one Whitehornes search page says Sold STC and another does not; lease length, layout, hall and works all unseen.",
+     "v_basis": "Not met, so null. Only one same-street sale in the last 2 years: 185 Richards Road S2 3DW, terrace (3 bed), 89 m², 10 Nov 2025, £237,000, done-up status unknown (https://housemetric.co.uk/house-prices/Richards-Road/S2-3DW). Nearby: 89 Heeley Bank Road S2 3GL, terrace, 67 m², Sep 2025, £172,500, bedr",
+     "url": "https://street.co.uk/platform/properties/76ead99f-ee15-479d-9dbc-917a6801dd4f",
+     "anchors": {
+      "Sheffield railway station": "est. 15-25 min by bus, est. 50 min walk (not checked)"
+     }
     }
    ],
    "retries": {
@@ -19542,10 +19856,10 @@
     "H0235-s2-richards-road_r3": 1
    },
    "check": {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "status": "live",
     "url": "https://street.co.uk/platform/properties/76ead99f-ee15-479d-9dbc-917a6801dd4f",
-    "evidence": "Street listing opened. Address line verbatim: 'Richards Road, Heeley, S2'. Agent on page: Whitehornes. Status words on page, verbatim: 'For Sale'. No 'Under Offer', 'SSTC', 'Sold', 'Sale Agreed', 'Reserved' or 'No longer on the market' found. Match basis is street, area and roughly the same price on"
+    "evidence": "Street listing page opened and is the single house's own page (Richards Road, Heeley, S2; agent Whitehornes). Status words on page: \"For Sale\". No sold, SSTC, under offer or reserved label shown."
    }
   },
   "H0236-s2-heeley-bank-road": {
@@ -19758,7 +20072,7 @@
    "street": "Northcote Road",
    "area": "S2 (district not stated)",
    "district": "S2",
-   "price": 280000,
+   "price": 290000,
    "price_text": "£290,000–£300,000 guide",
    "property_type": "semi",
    "beds": 3,
@@ -19782,7 +20096,7 @@
     "OnTheMarket"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-18",
@@ -19791,12 +20105,16 @@
     [
      "2026-11-23",
      280000
+    ],
+    [
+     "2026-12-14",
+     290000
     ]
    ],
    "out_reason": "area",
    "runs": [],
    "retries": {},
-   "reprice_from": 290000
+   "reprice_from": 280000
   },
   "H0240-s7-ainsty-road": {
    "street": "Ainsty Road",
@@ -20219,7 +20537,7 @@
     "Saxton Mee"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-18",
@@ -20276,7 +20594,8 @@
     "url": "https://www.rightmove.co.uk/properties/92757393",
     "evidence": "Page opened as this house's own Rightmove listing (ID 92757393). No sold or under-offer status words found; only 'Recently sold & under offer' appears as a navigation link, so ignored. Description says 'Offers in Excess of £220,000'. Caveat: the WebFetch result was a stored copy retrieved 2026-09-16"
    },
-   "parked": "Bill 2026-12-07: sold or pulled"
+   "parked": "Bill 2026-12-07: sold or pulled",
+   "reprice_from": null
   },
   "H0246-s8-lees-hall-road": {
    "street": "Lees Hall Road",
@@ -20362,14 +20681,15 @@
    "id": "H0247-s11-ecclesall-road",
    "urls": [
     "https://www.rightmove.co.uk/properties/87512664",
-    "https://whitehornes.co.uk/property-for-sale/ecclesall-road-ecclesall-s11/"
+    "https://whitehornes.co.uk/property-for-sale/ecclesall-road-ecclesall-s11/",
+    "https://whitehornes.co.uk/property-for-sale/ecclesall-road-ecclesall-s11-3/"
    ],
    "sources": [
     "Rightmove",
     "Whitehornes"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-18",
@@ -20389,7 +20709,7 @@
    "street": "Blair Athol Road",
    "area": "Ecclesall",
    "district": "S11",
-   "price": 299950,
+   "price": 290000,
    "price_text": "£290,000–£300,000 guide",
    "property_type": "terrace",
    "beds": 3,
@@ -20406,14 +20726,17 @@
    "id": "H0248-s11-blair-athol-road",
    "urls": [
     "https://www.rightmove.co.uk/properties/89095569",
-    "https://www.zoopla.co.uk/for-sale/details/71595002/"
+    "https://www.zoopla.co.uk/for-sale/details/71595002/",
+    "https://whitehornes.co.uk/property-for-sale/blair-athol-road-ecclesall-s11-2/",
+    "https://whitehornes.co.uk/property-for-sale/blair-athol-road-ecclesall-s11-4/"
    ],
    "sources": [
     "Rightmove",
-    "Zoopla"
+    "Zoopla",
+    "Whitehornes"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-18",
@@ -20422,12 +20745,16 @@
     [
      "2026-11-23",
      299950
+    ],
+    [
+     "2026-12-14",
+     290000
     ]
    ],
    "out_reason": "area",
    "runs": [],
    "retries": {},
-   "reprice_from": 290000
+   "reprice_from": 299950
   },
   "H0249-s11-bowood-road": {
    "street": "Bowood Road",
@@ -21445,11 +21772,12 @@
     "H0259-s8-mount-view-road_r1": 1
    },
    "check": {
-    "date": "2026-12-07",
-    "status": "unknown",
+    "date": "2026-12-14",
+    "status": "sstc",
     "url": null,
-    "evidence": "OnTheMarket single-house page (Mount View Road, Sheffield, 3 bed semi-detached, Haybrook - Gleadless, 807 sq ft) opened and shows conflicting status words: \"No longer on the market\" (main status section) and \"Sold STC\" (property summary). Also shown: \"Featured\", \"Chain-free\", \"Added > 14 days\". Agen"
-   }
+    "evidence": "OnTheMarket listing (3 bed semi-detached, Mount View Road, Sheffield, £240,000) opened from search, but the copy served is a stored copy retrieved 2026-12-07, not a fresh load. Status words on the page: \"Sold STC\" (in the property summary) and \"No longer on the market\" (heading) and \"This property i"
+   },
+   "parked": "sstc on listing check 2026-12-14: OnTheMarket listing (3 bed semi-detached, Mount View Road, Sheffield, £240,000) opened from search, but the copy served "
   },
   "H0260-s2-alderson-road": {
    "street": "Alderson Road",
@@ -21672,7 +22000,14 @@
      }
     }
    ],
-   "retries": {}
+   "retries": {},
+   "check": {
+    "date": "2026-12-14",
+    "status": "sstc",
+    "url": null,
+    "evidence": "Rightmove page (single house, Charlotte Road, Sheffield, South Yorkshire, S2, 3 bedroom end of terrace, freehold): quoted status \"SOLD STC\". Agent not shown on this page and price shows \"Ask agent\", so the match to the saved Blundells listing (Offers in the region of £190,000) is inferred from stree"
+   },
+   "parked": "sstc on listing check 2026-12-14: Rightmove page (single house, Charlotte Road, Sheffield, South Yorkshire, S2, 3 bedroom end of terrace, freehold): quote"
   },
   "H0263-s2-walden-road": {
    "street": "Walden Road",
@@ -22102,16 +22437,44 @@
      "anchors": {
       "Sheffield railway station": "est. 30 min by bus; not checked"
      }
+    },
+    {
+     "run": "2",
+     "date": "2026-12-14",
+     "live": null,
+     "asking": 200000,
+     "V": null,
+     "W": null,
+     "C": 3000,
+     "m2": null,
+     "type": "end-terrace",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 4,
+     "scores": {
+      "5": 2,
+      "6": 4,
+      "7": 4,
+      "12": 3
+     },
+     "est": 4,
+     "verdict": "PASS",
+     "risk": "The listing could not be opened, so the house cannot be priced: no recent done-up comparables, no floorplan, and no evidence on condition, hall layout, structure or vacancy; live status unconfirmed.",
+     "v_basis": "Not computed: fewer than 3 done-up same-type sales in the last 2 years found on Reney Walk, and no done-up sales found on a nearby street. Recorded sales are older than 2 years and not shown as done-up: 14 Reney Walk £198,000 on 21 Aug 2023 (https://www.bricksandlogic.co.uk/place/postcode/s8-7fu); 4",
+     "url": "https://app.zoopla.co.uk/for-sale/details/72894361/",
+     "anchors": {
+      "Sheffield railway station": "est. 35-40 min by bus; route not checked"
+     }
     }
    ],
    "retries": {
     "H0265-s8-reney-walk_rp2": 1
    },
    "check": {
-    "date": "2026-12-07",
+    "date": "2026-12-14",
     "status": "unknown",
     "url": null,
-    "evidence": "The saved Blundells link (guide price £190,000) was returned by search but failed to load (WebFetch: client_error, nothing retrieved). Three WebSearch wordings returned no other listing page for this house. The second Blundells link (properties/21611107, Reney Walk, S8) opened but is priced at 'Guid"
+    "evidence": "Saved link https://www.blundells.com/properties/16132493/sales/WDS220306 opened but is a search page showing '858 properties for sale' with no Reney Walk listing and no GBP 190,000 price; it does not count as the house's own page. Only other Reney Walk Blundells page found, https://www.blundells.com"
    },
    "reprice_from": null
   },
@@ -23530,7 +23893,8 @@
     "url": null,
     "evidence": "Page opened and is this house's own Yopa listing (Northcote Avenue, Sheffield S2, Yopa Sheffield). Description text reads \"currently listed for sale\". Page includes a board image file named \"Yopa_Board_Sold.svg\", which the rule treats as a sold status. No visible text reading Sold STC, SSTC, Under o"
    },
-   "parked": "sold on listing check 2026-12-07: Page opened and is this house's own Yopa listing (Northcote Avenue, Sheffield S2, Yopa Sheffield). Description text read"
+   "parked": "sold on listing check 2026-12-07: Page opened and is this house's own Yopa listing (Northcote Avenue, Sheffield S2, Yopa Sheffield). Description text read",
+   "reprice_from": null
   },
   "H0287-s8-helmton-road": {
    "street": "Helmton Road",
@@ -24228,10 +24592,10 @@
    ],
    "retries": {},
    "check": {
-    "date": "2026-12-07",
+    "date": "2026-12-14",
     "status": "unknown",
     "url": null,
-    "evidence": "No page for this house (Tavistock Road, Nether Edge, S7; Hunters; £260,000) opened. Saved Rightmove link 157475327 was refused (PROVENANCE_REQUIRED) and was not returned by any search, so not retried. Hunters page https://hunters.com/properties-for-sale/3-bedrooms-house-in-tavistock-road-sheffield-s"
+    "evidence": "Saved Rightmove link https://www.rightmove.co.uk/properties/157475327 was returned by search but WebFetch failed at the site (client_error), nothing retrieved. Alternate Rightmove result https://www.rightmove.co.uk/properties/163051508 (3 bed terraced, Nether Edge, S7) also failed (client_error). Ha"
    }
   },
   "H0297-s8-thorpe-house-rise": {
@@ -24261,10 +24625,11 @@
    ],
    "sources": [
     "Rightmove",
-    "Other independent agents"
+    "Other independent agents",
+    "Online and hybrid agents"
    ],
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-23",
@@ -24900,7 +25265,7 @@
    "street": "58 Norton Lees Road",
    "area": "Norton Lees",
    "district": "S8",
-   "price": 275000,
+   "price": 260000,
    "price_text": "£275,000",
    "property_type": "terrace",
    "beds": 3,
@@ -24916,17 +25281,22 @@
    "notes": "Live page refused; page tag says out of stock, so may be sold or withdrawn. Check before use. Postcode S8 9BY.",
    "id": "H0305-s8-58-norton-lees-road",
    "urls": [
-    "https://www.stavesestateagents.co.uk/property-for-sale-3-bedroom-terrace-in-sheffield-52"
+    "https://www.stavesestateagents.co.uk/property-for-sale-3-bedroom-terrace-in-sheffield-52",
+    "https://www.stavesestateagents.co.uk/property-for-sale-3-bedroom-end-terrace-in-sheffield-3"
    ],
    "sources": [
     "Staves"
    ],
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-23",
      275000
+    ],
+    [
+     "2026-12-14",
+     260000
     ]
    ],
    "out_reason": null,
@@ -24957,13 +25327,14 @@
    ],
    "retries": {
     "H0305-s8-58-norton-lees-road_r1": 1
-   }
+   },
+   "reprice_from": null
   },
   "H0306-s8-213-woodseats-road": {
    "street": "213 Woodseats Road",
    "area": "Woodseats",
    "district": "S8",
-   "price": 170000,
+   "price": 150000,
    "price_text": "£150,000",
    "property_type": "end-terrace",
    "beds": 2,
@@ -24988,7 +25359,7 @@
     "Staves"
    ],
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-23",
@@ -24997,12 +25368,16 @@
     [
      "2026-11-30",
      170000
+    ],
+    [
+     "2026-12-14",
+     150000
     ]
    ],
    "out_reason": "beds",
    "runs": [],
    "retries": {},
-   "reprice_from": 150000
+   "reprice_from": 170000
   },
   "H0307-s8-thorpe-house-road": {
    "street": "Thorpe House Road",
@@ -25089,7 +25464,8 @@
     "url": null,
     "evidence": "Saved Whitehornes link (https://whitehornes.co.uk/property-for-sale/thorpe-house-road-sheffield-s8/) returned by search, but fetch showed the Whitehornes homepage, not a listing for Thorpe House Road. Homepage status tags: 'Reduced', 'added last [day]'; no 'Sold STC', 'SSTC', 'Sale agreed', 'Under o"
    },
-   "parked": "gone on listing check 2026-12-07: Saved Whitehornes link (https://whitehornes.co.uk/property-for-sale/thorpe-house-road-sheffield-s8/) returned by search,"
+   "parked": "gone on listing check 2026-12-07: Saved Whitehornes link (https://whitehornes.co.uk/property-for-sale/thorpe-house-road-sheffield-s8/) returned by search,",
+   "reprice_from": null
   },
   "H0308-s8-lees-hall-avenue": {
    "street": "Lees Hall Avenue",
@@ -25167,14 +25543,94 @@
      "anchors": {
       "Sheffield railway station": "est. 30 min by bus (about 4 miles, est.)"
      }
+    },
+    {
+     "run": "2",
+     "date": "2026-12-14",
+     "live": true,
+     "asking": 290000,
+     "V": 360000,
+     "W": 65000,
+     "C": 3000,
+     "m2": 76,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 3,
+     "scores": {
+      "1": 1,
+      "3": 2,
+      "4": 2,
+      "5": 2,
+      "6": 4,
+      "7": 4,
+      "8": 3,
+      "9": 3,
+      "10": 3,
+      "11": 3,
+      "12": 4,
+      "13": 3,
+      "14": 3,
+      "15": 3,
+      "16": 3,
+      "17": 3
+     },
+     "est": 15,
+     "verdict": "PASS",
+     "risk": "The listing page could not be opened, so live status (Zoopla 'Just added', undated) and the floorplan are unverified, and V rests on three sales of unknown condition.",
+     "v_basis": "3 sales: 46 Lees Hall Avenue, 23 Jun 2025, £360000 (93 m², freehold semi); 15 Lees Hall Road, 24 Mar 2025, £377000 (leasehold semi); 99 Lees Hall Road, 31 Jan 2025, £340000 (leasehold semi); median £360000. Lees Hall Avenue has only 2 sales in the last 2 years (46, and 50 at £250000 on 29 Nov 2024 w",
+     "url": "https://www.zoopla.co.uk/for-sale/details/72188073",
+     "anchors": {
+      "Sheffield railway station": "est. 35 min walk; est. 20 min bus"
+     }
+    },
+    {
+     "run": "3",
+     "date": "2026-12-14",
+     "live": null,
+     "asking": 290000,
+     "V": 275000,
+     "W": 95000,
+     "C": 3000,
+     "m2": 76,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 4,
+     "scores": {
+      "1": 1,
+      "3": 5,
+      "4": 5,
+      "5": 2,
+      "6": 4,
+      "7": 4,
+      "8": 3,
+      "9": 2,
+      "10": 3,
+      "11": 3,
+      "12": 4,
+      "13": 3,
+      "14": 2,
+      "15": 3,
+      "16": 3,
+      "17": 3
+     },
+     "est": 16,
+     "verdict": "PASS",
+     "risk": "Listing page never opened (WebFetch refused on every host), and the 290000 Whitehorn Estate Agents listing is unconfirmed as this house; at est. V 275000 and W 95000 the margin is about -154750 at asking, so no value at asking.",
+     "v_basis": "No done-up sale confirmed; only 1 same-street sale in last 2 years, so nearest street used (est.). 46 Lees Hall Avenue S8 9JF, 23 Jun 2025, 360000 (93 m2, housemetric.co.uk/house-prices/Lees-Hall-Avenue/S8-9JF); 26 Lees Hall Road S8 9JJ, 7 May 2025, 275000 (84 m2, housemetric.co.uk/house-prices/Lees",
+     "url": "https://whitehornes.co.uk/property-for-sale/lees-hall-avenue-sheffield-s8/",
+     "anchors": {
+      "Sheffield railway station": "est. 25 min bus; est. 15 min drive"
+     }
     }
    ],
    "retries": {},
    "check": {
-    "date": "2026-12-07",
+    "date": "2026-12-14",
     "status": "unknown",
     "url": null,
-    "evidence": "Saved Whitehornes link (https://whitehornes.co.uk/property-for-sale/lees-hall-avenue-sheffield-s8/) returned the Whitehornes homepage, not a listing; no Lees Hall Avenue house on it. Rightmove 171045512 (title '3 bedroom semi-detached house for sale in Lees Hall Avenue, Norton Lees, S8', same wordin"
+    "evidence": "Saved Whitehornes page (https://whitehornes.co.uk/property-for-sale/lees-hall-avenue-sheffield-s8/) redirected to the Whitehornes homepage with no Lees Hall Avenue listing on it; not a not-found page. Rightmove 171045512 failed to load (client_error). Rightmove 173916746 is a single-house page for a"
    }
   },
   "H0309-s8-lismore-road": {
@@ -25601,10 +26057,10 @@
    ],
    "retries": {},
    "check": {
-    "date": "2026-12-07",
+    "date": "2026-12-14",
     "status": "unknown",
     "url": null,
-    "evidence": "No single-house listing page for this house opened. Whitehornes URL https://whitehornes.co.uk/property-for-sale/cyprus-road-meersbook-s8/ (returned by search) opened but was the agent's homepage ('Residential Sales and Lettings in Sheffield | Whitehornes Estate Agent'); no Cyprus Road content or sta"
+    "evidence": "No single-house listing page for this property opened. Whitehornes URL https://whitehornes.co.uk/property-for-sale/cyprus-road-meersbook-s8/ (returned by search) opened only as the agent's homepage with featured cards; no status word for this house. Rightmove https://www.rightmove.co.uk/properties/1"
    }
   },
   "H0312-s8-pearson-place": {
@@ -26152,7 +26608,8 @@
     "url": null,
     "evidence": "Page heading: \"No longer on the market\" (note: \"This property is no longer on the market.\"). Main listing area: \"Sold STC\". Also shows \"Added > 14 days\". Page does not show house number 8; address shown as Haughton Road, Woodseats, S8 8QH; agent Staves Estate Agents- Woodseats. Price shown £210,000 "
    },
-   "parked": "sstc on listing check 2026-12-07: Page heading: \"No longer on the market\" (note: \"This property is no longer on the market.\"). Main listing area: \"Sold ST"
+   "parked": "sstc on listing check 2026-12-07: Page heading: \"No longer on the market\" (note: \"This property is no longer on the market.\"). Main listing area: \"Sold ST",
+   "reprice_from": null
   },
   "H0320-s11-jarrow-road": {
    "street": "Jarrow Road",
@@ -26379,7 +26836,13 @@
      }
     }
    ],
-   "retries": {}
+   "retries": {},
+   "check": {
+    "date": "2026-12-14",
+    "status": "live",
+    "url": "https://www.blundells.com/properties/21015135/sales/GLD250544",
+    "evidence": "Blundells single-house page opened. Page heading reads \"Property for sale\"; no sold or under-offer label found for this house. Blundells 'Sales' appears only in the URL path. The fetch summary gave no verbatim status words beyond these. Rightmove listing https://www.rightmove.co.uk/properties/167005"
+   }
   },
   "H0323-s8-cartmell-road": {
    "street": "Cartmell Road",
@@ -27016,13 +27479,15 @@
    "notes": "Listing states no upward chain and vacant possession on completion.",
    "id": "H0330-s11-hunter-house-road",
    "urls": [
-    "https://www.rightmove.co.uk/properties/169310891"
+    "https://www.rightmove.co.uk/properties/169310891",
+    "https://whitehornes.co.uk/property-for-sale/hunter-house-road-hunters-bar-s11-2/"
    ],
    "sources": [
-    "Rightmove"
+    "Rightmove",
+    "Whitehornes"
    ],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-11-30",
@@ -27869,7 +28334,7 @@
    "street": "Cobnar Road",
    "area": "Woodseats",
    "district": "S8",
-   "price": 285000,
+   "price": 275000,
    "price_text": "Guide Price £285,000 - £300,000",
    "property_type": "detached bungalow",
    "beds": 2,
@@ -27885,17 +28350,23 @@
    "notes": "Own page not opened (haus pages refused by proxy). URL matched by elimination among Cobnar Road results (12782002 is Ashlea Cottage, Sold STC). Price and status from search snippet. Haus gives no district; sister Cobnar Road listings are labelled Woodseats.",
    "id": "H0342-s8-cobnar-road",
    "urls": [
-    "https://www.haushomes.co.uk/properties-for-sale/property/12797870-cobnar-road-sheffield"
+    "https://www.haushomes.co.uk/properties-for-sale/property/12797870-cobnar-road-sheffield",
+    "https://www.blundells.com/properties/20048193/sales/WDS240439"
    ],
    "sources": [
-    "haus"
+    "haus",
+    "Blundells"
    ],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-12-07",
      285000
+    ],
+    [
+     "2026-12-14",
+     275000
     ]
    ],
    "out_reason": null,
@@ -27924,7 +28395,8 @@
      }
     }
    ],
-   "retries": {}
+   "retries": {},
+   "reprice_from": null
   },
   "H0343-s8-backmoor-crescent": {
    "street": "Backmoor Crescent",
@@ -28174,13 +28646,15 @@
    "notes": "Not opened (hunters.com refused by proxy). Price from snippets; one snippet showed no price.",
    "id": "H0348-s8-cartmell-crescent",
    "urls": [
-    "https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-cartmell-crescent-woodseats-sheffield-s8-0ng-s8/34924605/"
+    "https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-cartmell-crescent-woodseats-sheffield-s8-0ng-s8/34924605/",
+    "https://www.stavesestateagents.co.uk/property-for-sale-3-bedroom-semi-in-sheffield-147"
    ],
    "sources": [
-    "Hunters"
+    "Hunters",
+    "Staves"
    ],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-14",
    "price_history": [
     [
      "2026-12-07",
@@ -28481,6 +28955,69 @@
      "anchors": {
       "Sheffield railway station": "est. 25 min by bus"
      }
+    },
+    {
+     "run": "2",
+     "date": "2026-12-14",
+     "live": null,
+     "asking": 260000,
+     "V": null,
+     "W": null,
+     "C": 3000,
+     "m2": 118,
+     "type": null,
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 5,
+     "scores": {},
+     "est": 0,
+     "verdict": "PASS",
+     "risk": "Listing could not be opened (all 7 fetches refused by the proxy) and eight searches found no Street listing, so live is null and nothing is scored; asking, beds, area and freehold come from the house record only. A Redbrik listing (2 bed, 2",
+     "v_basis": "Fewer than 3 same-street sales in the last 2 years, so V is null. Only one falls in the window: 24 Bishopscourt Road (S8 9HP), 280000, 12 Mar 2025; bed count and done-up status unconfirmed. Earlier sales are outside 2 years: 51 Bishopscourt Road 245000 (8 Nov 2024); 29/45 Bishopscourt Road 245000 (1",
+     "url": "https://my.street.co.uk/properties/26bf1a68-27b7-44b0-b7cc-73bf38872a78",
+     "anchors": {
+      "Sheffield railway station": "est. 20 min by bus; est. 50 min walk"
+     }
+    },
+    {
+     "run": "3",
+     "date": "2026-12-14",
+     "live": true,
+     "asking": 260000,
+     "V": 320000,
+     "W": 85000,
+     "C": 3000,
+     "m2": 118,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 3,
+     "scores": {
+      "1": 4,
+      "3": 2,
+      "4": 2,
+      "5": 5,
+      "6": 3,
+      "7": 4,
+      "8": 2,
+      "9": 3,
+      "10": 3,
+      "11": 2,
+      "12": 3,
+      "13": 3,
+      "14": 3,
+      "15": 3,
+      "16": 3,
+      "17": 3
+     },
+     "est": 15,
+     "verdict": "PASS",
+     "risk": "Could not open the listing, photos or floorplan (fetch refused); the only match is a Redbrik Zoopla snippet marked SSTC, not the Street listing, so layout and works are unseen.",
+     "v_basis": "est. 3 sales, condition and type unconfirmed: 52 Bishopscourt Rd 325,000 on 31 Mar 2026 (nethouseprices, not confirmed on Rightmove); 29 Bishopscourt Rd 320,000 on 20 Jun 2025 (nethouseprices); 47 Bishopscourt Rd 295,000 on 5 Aug 2025 (Rightmove; 3-bed semi, 80 m2). Median 320,000.",
+     "url": "https://www.zoopla.co.uk/for-sale/details/71298757",
+     "anchors": {
+      "Sheffield railway station": "est. 20 min bus; est. 40 min walk"
+     }
     }
    ],
    "retries": {
@@ -28488,10 +29025,10 @@
     "H0351-s8-bishopscourt-road_r3": 1
    },
    "check": {
-    "date": "2026-12-07",
+    "date": "2026-12-14",
     "status": "unknown",
     "url": null,
-    "evidence": "Saved Street link (my.street.co.uk and street.co.uk/platform variants) refused: 'failed at its site (robots_disallowed)', nothing retrieved. Rightmove 166928432 and propaideals and primelocation 56350834 and rightmove 85133497 and skestateagents 33725569: client_error, not fetched. Rightmove 9429555"
+    "evidence": "Could not open the house's own listing page. my.street.co.uk and street.co.uk/platform saved-link URLs both refused by site (robots_disallowed). primelocation.com/for-sale/details/56350834 (3 bed semi, Bishopscourt Road, Meersbrook S8) returned client_error. rightmove.co.uk/property-for-sale/propert"
    }
   },
   "H0352-s8-crawford-road": {
@@ -28948,7 +29485,8 @@
     "url": "https://www.rightmove.co.uk/properties/172407089",
     "evidence": "Rightmove page opened for Thorpe House Avenue, Norton Lees, S8 9NG (3-bed semi-detached freehold), agent Staves Estate Agents, Sheffield. Quoted: \"Guide Price £300,000 - £310,000\". No sold or under-offer label for this house. Only status phrase seen was \"Recently sold & under offer\", a heading in th"
    },
-   "parked": "Bill 2026-12-07: sold or pulled"
+   "parked": "Bill 2026-12-07: sold or pulled",
+   "reprice_from": null
   },
   "H0358-s8-warminster-road": {
    "street": "Warminster Road",
@@ -29584,7 +30122,8 @@
     "url": null,
     "evidence": "Saved Zoopla link https://www.zoopla.co.uk/for-sale/details/69089702/ (returned by WebSearch with title 'Machon Bank Road, Nether Edge S7, 3 bed semi-detached house for sale, £250,000') fetched as a search results page ('25 properties for sale near Machon Bank Road'), not a single-house listing; no "
    },
-   "parked": "gone on listing check 2026-12-07: Saved Zoopla link https://www.zoopla.co.uk/for-sale/details/69089702/ (returned by WebSearch with title 'Machon Bank Roa"
+   "parked": "gone on listing check 2026-12-07: Saved Zoopla link https://www.zoopla.co.uk/for-sale/details/69089702/ (returned by WebSearch with title 'Machon Bank Roa",
+   "reprice_from": null
   },
   "H0367-s8-bishopscourt-road": {
    "street": "Bishopscourt Road",
@@ -29840,6 +30379,2334 @@
     }
    ],
    "retries": {}
+  },
+  "H0371-s2-olive-grove-road": {
+   "street": "Olive Grove Road",
+   "area": "Heeley (unconfirmed; snippet says near city centre)",
+   "district": "S2",
+   "price": 240000,
+   "price_text": "Guide price £240,000 (listing description gives £240,000–£250,000)",
+   "property_type": "detached",
+   "beds": 3,
+   "m2": null,
+   "tenure": "unknown",
+   "condition": "unknown",
+   "flags": [],
+   "agent": "Blundells",
+   "url": "https://www.blundells.com/properties/21091172/sales/WDS250393",
+   "status": "judged",
+   "verified": false,
+   "source": "Blundells",
+   "notes": "Page not opened; type from search snippet. Check S2 district is Heeley. Separate 4-bed semi on Olive Grove at £230k seen on Blundells Heeley page but no own URL found.",
+   "id": "H0371-s2-olive-grove-road",
+   "urls": [
+    "https://www.blundells.com/properties/21091172/sales/WDS250393"
+   ],
+   "sources": [
+    "Blundells"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     240000
+    ]
+   ],
+   "out_reason": null,
+   "runs": [
+    {
+     "run": "1",
+     "date": "2026-12-14",
+     "live": null,
+     "asking": 240000,
+     "V": null,
+     "W": null,
+     "C": 3000,
+     "m2": null,
+     "type": null,
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 5,
+     "scores": {},
+     "est": 0,
+     "verdict": "PASS",
+     "risk": "Listing never opened (WebFetch was refused on every result URL tried), so price, size, layout and tenure are unverified; a Blundells Heeley search snippet describes an Olive Grove Road 3-bed as detached near city centre with a guide of £230",
+     "v_basis": "not found: no 3 done-up same-type sales on Olive Grove Road in the last 2 years. Only sale seen: 149 Olive Grove Road, March 2025, £177,000 (https://housemetric.co.uk/house-prices/Olive-Grove-Road/S2-3G, search snippet; done-up status unknown). Nearest-street fallback not checked.",
+     "url": "",
+     "anchors": {
+      "Sheffield railway station": null
+     }
+    }
+   ],
+   "retries": {
+    "H0371-s2-olive-grove-road_r1": 1
+   }
+  },
+  "H0372-s8-little-norton-avenue": {
+   "street": "Little Norton Avenue",
+   "area": "Little Norton (district not stated)",
+   "district": "S8",
+   "price": 220000,
+   "price_text": "Guide price £220,000 (listing description gives £220,000–£230,000)",
+   "property_type": "semi-detached bungalow",
+   "beds": 2,
+   "m2": null,
+   "tenure": "freehold",
+   "condition": "unknown",
+   "flags": [
+    "no chain"
+   ],
+   "agent": "Blundells (Woodseats branch)",
+   "url": "https://www.blundells.com/properties/19936308/sales/WDS240426",
+   "status": "out",
+   "verified": false,
+   "source": "Blundells",
+   "notes": "Bungalow, so may not be wanted. Ref WDS240426 suggests a 2024 listing; status unconfirmed. Page not opened.",
+   "id": "H0372-s8-little-norton-avenue",
+   "urls": [
+    "https://www.blundells.com/properties/19936308/sales/WDS240426"
+   ],
+   "sources": [
+    "Blundells"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     220000
+    ]
+   ],
+   "out_reason": "area",
+   "runs": [],
+   "retries": {}
+  },
+  "H0373-s8-backmoor-road": {
+   "street": "Backmoor Road",
+   "area": "Norton Lees area (district not named on listing)",
+   "district": "S8",
+   "price": 240000,
+   "price_text": "£240,000",
+   "property_type": "house (type not stated)",
+   "beds": 3,
+   "m2": null,
+   "tenure": "leasehold, 200 years from 1970, about 144 years left, £22 ground rent",
+   "condition": "unknown",
+   "flags": [
+    "leasehold",
+    "no chain"
+   ],
+   "agent": "Hunters (Woodseats)",
+   "url": "https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-backmoor-road-sheffield-s8-8lb-s8/34790693/",
+   "status": "judged",
+   "verified": false,
+   "source": "Hunters",
+   "notes": "Semi, detached or end-terrace not confirmed; check before use. Woodseats branch page also shows a £230k Backmoor Road entry with no URL found. Live page refused by proxy.",
+   "id": "H0373-s8-backmoor-road",
+   "urls": [
+    "https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-backmoor-road-sheffield-s8-8lb-s8/34790693/"
+   ],
+   "sources": [
+    "Hunters"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     240000
+    ]
+   ],
+   "out_reason": null,
+   "runs": [
+    {
+     "run": "1",
+     "date": "2026-12-14",
+     "live": true,
+     "asking": 240000,
+     "V": 285000,
+     "W": 100000,
+     "C": 3000,
+     "m2": null,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 4,
+     "scores": {
+      "1": 2,
+      "3": 1,
+      "4": 5,
+      "5": 3,
+      "6": 4,
+      "7": 4,
+      "8": 2,
+      "9": 3,
+      "10": 3,
+      "11": 3,
+      "12": 3,
+      "13": 2,
+      "14": 3,
+      "15": 4,
+      "16": 3,
+      "17": 3
+     },
+     "est": 16,
+     "verdict": "PASS",
+     "risk": "Finished value (est. 285000) is below asking plus works (240000 + 115000), margin about -101500; the listing page refused to open, so hall, floor area, condition and status are unconfirmed.",
+     "v_basis": "est.: 3 Backmoor Road semi sales: 8 (S8 8LD) 275000 on 18 Dec 2024; 22 (S8 8LD) 285000 on 28 May 2024; 27 (S8 8LB) 320000 on 5 Aug 2024; median 285000. Only 8 is inside 2 years; done-up status unknown; fewer than 3 in-window sales found, no nearest-street fallback found",
+     "url": "https://www.primelocation.com/for-sale/details/46055496/",
+     "anchors": {
+      "Sheffield railway station": "est. 30 min bus, 15 min drive"
+     }
+    },
+    {
+     "run": "2",
+     "date": "2026-12-14",
+     "live": true,
+     "asking": 240000,
+     "V": 275000,
+     "W": 90000,
+     "C": 3000,
+     "m2": null,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 2,
+     "scores": {
+      "1": 1,
+      "3": 2,
+      "4": 5,
+      "5": 3,
+      "6": 4,
+      "7": 4,
+      "8": 3,
+      "9": 4,
+      "10": 3,
+      "11": 2,
+      "12": 4,
+      "13": 2,
+      "14": 3,
+      "15": 4,
+      "16": 3,
+      "17": 3
+     },
+     "est": 16,
+     "verdict": "PASS",
+     "risk": "Listing could not be opened and prices conflict (240,000 on Hunters/PrimeLocation vs 260,000 on Rightmove 90552006); V rests on non-verified done-up status and two nearby streets.",
+     "v_basis": "Fewer than 3 same-street sales in 2 yrs. Only 8 Backmoor Rd (S8 8LD, 3-bed semi, 18 Dec 2024, 275,000; https://www.rightmove.co.uk/house-prices/S8-8LD.html). Nearest streets: 48 Norton Lees Crescent (3-bed semi, 14 Feb 2025, 275,000; https://housemetric.co.uk/house-prices/Norton-Lees-Crescent/S8-8S)",
+     "url": "https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-backmoor-road-sheffield-s8-8lb-s8/34790693/",
+     "anchors": {
+      "Sheffield railway station": "est. 25 min by bus; est. 50 min walk"
+     }
+    },
+    {
+     "run": "3",
+     "date": "2026-12-14",
+     "live": true,
+     "asking": 240000,
+     "V": 285000,
+     "W": 80000,
+     "C": 3000,
+     "m2": null,
+     "type": "semi",
+     "fails": [
+      "tenure"
+     ],
+     "fail_reasons": {
+      "tenure": "long leasehold, 200 years from 1970, 144 years left (listing text in run brief; Hunters snippet 'Lease Years Remaining: 144'); brief needs 150+ years"
+     },
+     "unconf": 3,
+     "scores": {
+      "1": 2,
+      "3": 1,
+      "4": 5,
+      "5": 4,
+      "6": 4,
+      "7": 4,
+      "8": 2,
+      "9": 3,
+      "10": 3,
+      "11": 3,
+      "12": 3,
+      "13": 3,
+      "14": 3,
+      "15": 3,
+      "16": 3,
+      "17": 3
+     },
+     "est": 16,
+     "verdict": "REJECT",
+     "risk": "The lease has 144 years left, under the brief's 150-year minimum, so the tenure gate fails; the listing page could not be opened, so floor area, layout and condition are unverified.",
+     "v_basis": "3 sales: 22 Backmoor Road, 28 May 2024, 285000; 8 Backmoor Road, 18 Dec 2024, 275000; 27 Backmoor Road, 5 Aug 2024, 320000; median 285000. Only 8 Backmoor Road falls inside 2 years, so this is a same-street semi median; done-up status not confirmed; est.",
+     "url": "https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-backmoor-road-sheffield-s8-8lb-s8/34790693/",
+     "anchors": {
+      "Sheffield railway station": "30 min by bus (est.)"
+     }
+    }
+   ],
+   "retries": {},
+   "check": {
+    "date": "2026-12-14",
+    "status": "live",
+    "url": "https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-backmoor-road-sheffield-s8-8lb-s8/34790693/",
+    "evidence": "Hunters page (single-house listing, ID 34790693, Backmoor Road, Sheffield S8 8LB) opened. Status words quoted: \"£240,000 | Available\" and \"3 bedroom House For Sale\". No Sold STC, SSTC, Sale agreed, Under offer, Reserved or Sold wording on this page. Secondary: Rightmove listing 90552006 (stored copy"
+   }
+  },
+  "H0374-s8-abbey-view-road": {
+   "street": "Abbey View Road",
+   "area": "not stated (postcode S8 8RE)",
+   "district": "S8",
+   "price": 250000,
+   "price_text": "£250,000",
+   "property_type": "semi-detached (extended)",
+   "beds": 2,
+   "m2": null,
+   "tenure": "leasehold, 800 years from 1933, 708 years remaining, peppercorn ground rent",
+   "condition": "unknown",
+   "flags": [
+    "leasehold",
+    "no chain"
+   ],
+   "agent": "Hunters (Woodseats)",
+   "url": "https://www.hunters.com/properties-for-sale/2-bedrooms-house-in-abbey-view-road-sheffield-s8-8re-s8/33312498/",
+   "status": "out",
+   "verified": false,
+   "source": "Hunters",
+   "notes": "Two double bedrooms. District not named; confirm it falls in Norton Lees or Woodseats. Live page refused by proxy; snippet is about 73 days old.",
+   "id": "H0374-s8-abbey-view-road",
+   "urls": [
+    "https://www.hunters.com/properties-for-sale/2-bedrooms-house-in-abbey-view-road-sheffield-s8-8re-s8/33312498/"
+   ],
+   "sources": [
+    "Hunters"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     250000
+    ]
+   ],
+   "out_reason": "area",
+   "runs": [],
+   "retries": {}
+  },
+  "H0375-s8-nettleham-road-no-75": {
+   "street": "Nettleham Road (no. 75)",
+   "area": "Woodseats",
+   "district": "S8",
+   "price": 200000,
+   "price_text": "£200,000",
+   "property_type": "house (type not stated)",
+   "beds": 2,
+   "m2": null,
+   "tenure": "long leasehold, 800 years from 1904, low ground rent (figures differ between sections)",
+   "condition": "unknown",
+   "flags": [
+    "leasehold"
+   ],
+   "agent": "Hunters (Woodseats)",
+   "url": "https://www.hunters.com/properties-for-sale/2-bedrooms-house-in-nettleham-road-woodseats-sheffield-s8-8sw-s8/34973754/",
+   "status": "judged",
+   "verified": false,
+   "source": "Hunters",
+   "notes": "Semi, detached or end-terrace not confirmed (garden described as terraced). Loft room is an extra room, not a third bedroom. Live page refused by proxy.",
+   "id": "H0375-s8-nettleham-road-no-75",
+   "urls": [
+    "https://www.hunters.com/properties-for-sale/2-bedrooms-house-in-nettleham-road-woodseats-sheffield-s8-8sw-s8/34973754/"
+   ],
+   "sources": [
+    "Hunters"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     200000
+    ]
+   ],
+   "out_reason": null,
+   "runs": [
+    {
+     "run": "1",
+     "date": "2026-12-14",
+     "live": null,
+     "asking": 200000,
+     "V": 210000,
+     "W": 150000,
+     "C": 3000,
+     "m2": null,
+     "type": "terrace",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 3,
+     "scores": {},
+     "est": 0,
+     "verdict": "PASS",
+     "risk": "Listing never opened and no. 75 not matched to any result; est. buy-test margin about -£186,500 (0.9×£210k V − 1.15×£150k W − £3k C − £200k asking), so the economics fail even though the gates pass on what is known.",
+     "v_basis": "est.: fewer than 3 done-up sales found, so the nearest-street fallback is needed but was not completed. Registered sales in last 2 yrs: 71 Nettleham Rd, 21 Feb 2025, £186,000, 64 m², leasehold terrace, condition not stated (https://housemetric.co.uk/30447361/S8-8SW/71+Nettleham+Road; https://domovit",
+     "url": "",
+     "anchors": {
+      "Sheffield railway station": "est. 50 min walk; est. 20-25 min bus"
+     }
+    }
+   ],
+   "retries": {
+    "H0375-s8-nettleham-road-no-75_r1": 1
+   }
+  },
+  "H0376-s8-abbey-view-road": {
+   "street": "Abbey View Road",
+   "area": "Norton Lees",
+   "district": "S8",
+   "price": 275000,
+   "price_text": "£275,000 (offers in excess of)",
+   "property_type": "semi-detached",
+   "beds": 3,
+   "m2": null,
+   "tenure": "freehold",
+   "condition": "unknown",
+   "flags": [],
+   "agent": "Purplebricks",
+   "url": "https://www.purplebricks.co.uk/property-for-sale/3-bedroom-semi-detached-house-sheffield-1009389",
+   "status": "judged",
+   "verified": false,
+   "source": "Online and hybrid agents",
+   "notes": "Listing page not opened (WebFetch refused by proxy); search snippet only. Viewing dates given as 16 and 18 April with no year, so may be stale. Confirm live.",
+   "id": "H0376-s8-abbey-view-road",
+   "urls": [
+    "https://www.purplebricks.co.uk/property-for-sale/3-bedroom-semi-detached-house-sheffield-1009389"
+   ],
+   "sources": [
+    "Online and hybrid agents"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     275000
+    ]
+   ],
+   "out_reason": null,
+   "runs": [
+    {
+     "run": "1",
+     "date": "2026-12-14",
+     "live": true,
+     "asking": 275000,
+     "V": null,
+     "W": null,
+     "C": 3000,
+     "m2": null,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 5,
+     "scores": {
+      "1": 2,
+      "3": 4,
+      "4": 4,
+      "5": 3,
+      "6": 4,
+      "7": 4,
+      "8": 2,
+      "9": 4,
+      "10": 3,
+      "11": 3,
+      "12": 4,
+      "13": 3,
+      "14": 2,
+      "15": 4,
+      "16": 4,
+      "17": 3
+     },
+     "est": 16,
+     "verdict": "PASS",
+     "risk": "Listing page refused on every fetch, so status (April viewing slots with no year suggest it may be stale), tenure, front-door position, floor area and condition are unverified, and no in-window sales were found, so V and W are null.",
+     "v_basis": "no 3 done-up same-type sales in the last 2 years found; the sold prices seen are all older than 2 years: 36 Abbey View Road S8 8RF £550,000 on 28 Nov 2024; 53 Abbey View Road S8 8RE £145,000 on 9 Dec 2024; 106 Abbey View Road S8 8RH £302,000 on 24 Nov 2023; types and condition unknown; no similar st",
+     "url": "https://www.purplebricks.co.uk/property-for-sale/3-bedroom-semi-detached-house-sheffield-1009389",
+     "anchors": {
+      "Sheffield railway station": "est. 25 min by bus; est. 70 min on foot"
+     }
+    },
+    {
+     "run": "2",
+     "date": "2026-12-14",
+     "live": null,
+     "asking": 275000,
+     "V": 312750,
+     "W": null,
+     "C": 3000,
+     "m2": null,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 5,
+     "scores": {},
+     "est": 0,
+     "verdict": "PASS",
+     "risk": "Purplebricks listing not found in eight searches and three fetches (Zoopla, Rightmove, OnTheMarket) were refused by the proxy, so nothing is verified and nothing is scored; PASS means only that no gate failed on evidence, and the closest ca",
+     "v_basis": "est. fewer than 3 same-street sales in 2 yrs. Same street: 89 Abbey View Rd (S8 8RG), semi 3-bed, Feb 2025, £312,750 (https://housemetric.co.uk/house-prices/Abbey-View-Road/S8-8RG). Nearest-street fallback: 66b Norton Lees Lane (S8 9BE), semi 3-bed, Mar 2025, £285,000; 80 Hollythorpe Rd (S8 9NF), se",
+     "url": "",
+     "anchors": {
+      "Sheffield railway station": "est. 30 min by bus (route not checked)"
+     }
+    },
+    {
+     "run": "3",
+     "date": "2026-12-14",
+     "live": null,
+     "asking": 275000,
+     "V": null,
+     "W": null,
+     "C": 3000,
+     "m2": null,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 5,
+     "scores": {},
+     "est": 0,
+     "verdict": "PASS",
+     "risk": "Status unknown and nothing could be opened: the snippet says the viewing days in April have passed, and the floorplan, tenure and hall position are unverified.",
+     "v_basis": "null: fewer than 3 in-window sales. In-window semi sales on the street: No. 89 (26 Feb 2025, 312750, 139 m2, housemetric) and No. 132 (12 Mar 2026, 252000, domovita; the domovita date conflicts with its own coverage note). Neither is confirmed done-up. Nearest-street fallback not run.",
+     "url": "https://www.purplebricks.co.uk/property-for-sale/3-bedroom-semi-detached-house-sheffield-1009389",
+     "anchors": {
+      "Sheffield railway station": "est. 30 min by bus; est. 75 min walk"
+     }
+    }
+   ],
+   "retries": {
+    "H0376-s8-abbey-view-road_r2": 1,
+    "H0376-s8-abbey-view-road_r3": 1
+   },
+   "check": {
+    "date": "2026-12-14",
+    "status": "sold",
+    "url": null,
+    "evidence": "Page opened as the house's own Purplebricks listing for Abbey View Road, Sheffield, S8 8RH (3 bedroom semi-detached). Status word 'Sold' appears twice: above the heading and in the Price field. Agent not shown on the page. Page content was read via a summary of the fetched page, not the raw HTML, so"
+   },
+   "parked": "sold on listing check 2026-12-14: Page opened as the house's own Purplebricks listing for Abbey View Road, Sheffield, S8 8RH (3 bedroom semi-detached). St"
+  },
+  "H0377-s2-hangthwaite-close": {
+   "street": "Hangthwaite Close",
+   "area": "S2 (Heeley or Heeley Green to confirm)",
+   "district": "S2",
+   "price": 280000,
+   "price_text": "Guide £280,000–£290,000",
+   "property_type": "semi-detached",
+   "beds": 3,
+   "m2": null,
+   "tenure": "unknown",
+   "condition": "unknown",
+   "flags": [
+    "no chain"
+   ],
+   "agent": "Yopa",
+   "url": "https://www.yopa.co.uk/properties/details/477746",
+   "status": "judged",
+   "verified": false,
+   "source": "Online and hybrid agents",
+   "notes": "Listing page not opened; snippet only. S2 neighbourhood not confirmed against Heeley / Heeley Green. A £245k OIRO figure on the same page is unexplained.",
+   "id": "H0377-s2-hangthwaite-close",
+   "urls": [
+    "https://www.yopa.co.uk/properties/details/477746"
+   ],
+   "sources": [
+    "Online and hybrid agents"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     280000
+    ]
+   ],
+   "out_reason": null,
+   "runs": [
+    {
+     "run": "1",
+     "date": "2026-12-14",
+     "live": true,
+     "asking": 280000,
+     "V": 300000,
+     "W": 90000,
+     "C": 3000,
+     "m2": null,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 4,
+     "scores": {
+      "1": 1,
+      "3": 1,
+      "4": 4,
+      "5": 3,
+      "6": 4,
+      "7": 3,
+      "8": 3,
+      "9": 3,
+      "10": 3,
+      "11": 3,
+      "12": 4,
+      "13": 5,
+      "14": 3,
+      "15": 3,
+      "16": 3,
+      "17": 3
+     },
+     "est": 15,
+     "verdict": "PASS",
+     "risk": "Asking is est. 93% of done-up value, so the buy test 0.9V - 1.15W - C is about -116500 (est.); listing status, floor area and layout are unverified (fetches refused); and 2019 sales on the close were mostly new-builds, so the dated-interior",
+     "v_basis": "est.: no done-up sale on Hangthwaite Close in the last 2 years was found, so no 3-sale median. Recorded sales: 20 Oct 2023 GBP 228500 (https://www.streetcheck.co.uk/houseprices/s21bh; Resi attributes it to another number, https://resi.co.uk/house-prices/s2?page=16); 2021 GBP 183400 and GBP 182000 (s",
+     "url": "https://www.zoopla.co.uk/for-sale/details/72170836",
+     "anchors": {
+      "Sheffield railway station": "est. 30 min by bus"
+     }
+    }
+   ],
+   "retries": {},
+   "check": {
+    "date": "2026-12-14",
+    "status": "gone",
+    "url": null,
+    "evidence": "Yopa single-house page opened (3-bed semi-detached, Hangthwaite Close, Sheffield S2). Status text shown: \"This property is not currently available\". No Sold STC, SSTC, Sale agreed, Under offer, Reserved or Sold label seen. Read as no longer on the market, so gone; the wording is not an explicit sold"
+   },
+   "parked": "gone on listing check 2026-12-14: Yopa single-house page opened (3-bed semi-detached, Hangthwaite Close, Sheffield S2). Status text shown: \"This property "
+  },
+  "H0378-s7-194-carter-knowle-road-corne": {
+   "street": "194 Carter Knowle Road ('Corner Cottage')",
+   "area": "Carterknowle",
+   "district": "S7",
+   "price": 325000,
+   "price_text": "Guide £325,000–£350,000",
+   "property_type": "end-terrace",
+   "beds": 2,
+   "m2": null,
+   "tenure": null,
+   "condition": "unknown",
+   "flags": [],
+   "agent": null,
+   "url": "https://www.onthemarket.com/details/15093105/",
+   "status": "judged",
+   "verified": false,
+   "source": "OnTheMarket",
+   "notes": "Not verified: OnTheMarket page would not open (proxy refused connection); details from search snippet only; status not seen.",
+   "id": "H0378-s7-194-carter-knowle-road-corne",
+   "urls": [
+    "https://www.onthemarket.com/details/15093105/"
+   ],
+   "sources": [
+    "OnTheMarket"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     325000
+    ]
+   ],
+   "out_reason": null,
+   "runs": [
+    {
+     "run": "1",
+     "date": "2026-12-14",
+     "live": false,
+     "asking": 325000,
+     "V": null,
+     "W": null,
+     "C": 4250,
+     "m2": null,
+     "type": "end-terrace",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 0,
+     "scores": {},
+     "est": 0,
+     "verdict": "REJECT",
+     "risk": "Not live: the OTM listing shows 'No longer on the market' and the Land Registry records a 294000 sale on 07 Nov 2025, against 325000 asking. A relist after that sale is not ruled out. No listing page could be opened (WebFetch refused by the",
+     "v_basis": "not computed: stopped at step 1. Only sale found at this address: 07 Nov 2025 for 294000 (freehold terraced; condition unknown, so not a done-up comparable). No 3-sale median found.",
+     "url": "https://www.onthemarket.com/details/15093105",
+     "anchors": {
+      "Sheffield railway station": null
+     }
+    }
+   ],
+   "retries": {}
+  },
+  "H0379-s2-alexandra-road": {
+   "street": "Alexandra Road",
+   "area": "Heeley",
+   "district": "S2",
+   "price": 200000,
+   "price_text": "£200,000",
+   "property_type": "semi-detached",
+   "beds": 3,
+   "m2": null,
+   "tenure": null,
+   "condition": "unknown",
+   "flags": [],
+   "agent": null,
+   "url": "https://www.onthemarket.com/details/7329754/",
+   "status": "judged",
+   "verified": false,
+   "source": "OnTheMarket",
+   "notes": "Not verified: page would not open; snippet only. Same postcode as known Alexandra Road listings at £240k and £225k, so may be a duplicate; check.",
+   "id": "H0379-s2-alexandra-road",
+   "urls": [
+    "https://www.onthemarket.com/details/7329754/"
+   ],
+   "sources": [
+    "OnTheMarket"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     200000
+    ]
+   ],
+   "out_reason": null,
+   "runs": [
+    {
+     "run": "1",
+     "date": "2026-12-14",
+     "live": false,
+     "asking": 200000,
+     "V": null,
+     "W": null,
+     "C": 3000,
+     "m2": null,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 4,
+     "scores": {},
+     "est": 0,
+     "verdict": "REJECT",
+     "risk": "Not buyable: the search summary of OnTheMarket 7329754 says Sold STC and removed from sale, but the page could not be opened (proxy refused the fetch), so this status is unverified.",
+     "v_basis": "not computed: listing not live",
+     "url": "https://www.onthemarket.com/details/7329754/",
+     "anchors": {
+      "Sheffield railway station": null
+     }
+    }
+   ],
+   "retries": {}
+  },
+  "H0380-s11-sandbeck-place": {
+   "street": "Sandbeck Place",
+   "area": "Sharrow Vale",
+   "district": "S11",
+   "price": 250000,
+   "price_text": "Guide £250,000",
+   "property_type": "end-terrace",
+   "beds": 3,
+   "m2": 87,
+   "tenure": null,
+   "condition": "needs full refurb",
+   "flags": [
+    "no chain"
+   ],
+   "agent": "Hunters (Hunters Bar office)",
+   "url": "https://www.onthemarket.com/details/13327322/",
+   "status": "judged",
+   "verified": false,
+   "source": "OnTheMarket",
+   "notes": "Not verified: page would not open; details from search snippet (listing text). Status and listing date not seen.",
+   "id": "H0380-s11-sandbeck-place",
+   "urls": [
+    "https://www.onthemarket.com/details/13327322/"
+   ],
+   "sources": [
+    "OnTheMarket"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     250000
+    ]
+   ],
+   "out_reason": null,
+   "runs": [
+    {
+     "run": "1",
+     "date": "2026-12-14",
+     "live": false,
+     "asking": 250000,
+     "V": null,
+     "W": null,
+     "C": 3000,
+     "m2": 87,
+     "type": null,
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 5,
+     "scores": {
+      "5": 3
+     },
+     "est": 1,
+     "verdict": "REJECT",
+     "risk": "Listing no longer on the market (search result title says so), so it cannot be bought; page fetches were refused, and floor area and asking come from the run input only.",
+     "v_basis": "not computed: listing gone and page fetches refused. Partial, not done-up, sales seen in search: 3 Sandbeck Place 2024-02 £255000; 5 Sandbeck Place 2023-03 £341000",
+     "url": "https://www.onthemarket.com/details/13327322",
+     "anchors": {
+      "Sheffield railway station": "est. 35 min walk (not measured)"
+     }
+    }
+   ],
+   "retries": {
+    "H0380-s11-sandbeck-place_r1": 1
+   }
+  },
+  "H0381-s7-archibald-road": {
+   "street": "Archibald Road",
+   "area": "Nether Edge",
+   "district": "S7",
+   "price": 325000,
+   "price_text": "Guide £325,000 (description range up to £350,000)",
+   "property_type": "semi-detached",
+   "beds": 3,
+   "m2": null,
+   "tenure": "leasehold",
+   "condition": "unknown",
+   "flags": [
+    "no chain",
+    "leasehold"
+   ],
+   "agent": "Whitehornes",
+   "url": "https://whitehornes.co.uk/property-for-sale/archibald-road-nether-edge-s7/",
+   "status": "judged",
+   "verified": false,
+   "source": "Probate and executor sales",
+   "notes": "WebFetch refused; details from a search snippet only. Vacant possession and live status not confirmed. Price is at the top of the band.",
+   "id": "H0381-s7-archibald-road",
+   "urls": [
+    "https://whitehornes.co.uk/property-for-sale/archibald-road-nether-edge-s7/"
+   ],
+   "sources": [
+    "Probate and executor sales"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     325000
+    ]
+   ],
+   "out_reason": null,
+   "runs": [
+    {
+     "run": "1",
+     "date": "2026-12-14",
+     "live": true,
+     "asking": 325000,
+     "V": 340750,
+     "W": 115000,
+     "C": 4250,
+     "m2": 77,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 5,
+     "scores": {
+      "1": 1,
+      "3": 2,
+      "4": 5,
+      "5": 2,
+      "6": 4,
+      "7": 3,
+      "8": 2,
+      "9": 2,
+      "10": 3,
+      "11": 3,
+      "12": 4,
+      "13": 3,
+      "14": 3,
+      "15": 3,
+      "16": 3,
+      "17": 3
+     },
+     "est": 15,
+     "verdict": "PASS",
+     "risk": "Does not pay on est. numbers: V £341k vs £325k asking plus est. £115k works and costs leaves a margin of about minus £155k (est.), and the budget gate would fail (about £461k vs £425k cap) once works are priced. The Rightmove snippet shows ",
+     "v_basis": "Only 2 same-street sales in the last 2 years, not 3: 8 Archibald Rd £347,500 (17 Dec 2024); 7 Archibald Rd £334,000 (18 Aug 2025). Median of 2 = £340,750 (est.). Neither is confirmed done-up or same type. 3 Archibald Rd £307,000 (Jun 2023) is outside 2 years. Nearest-street sales found (Carter Knowl",
+     "url": "https://www.rightmove.co.uk/properties/166607927",
+     "anchors": {
+      "Sheffield railway station": "est. 25 min by bus; est. 55 min walk"
+     }
+    }
+   ],
+   "retries": {}
+  },
+  "H0382-s2-odom-court": {
+   "street": "Odom Court",
+   "area": "Heeley",
+   "district": "S2",
+   "price": 220000,
+   "price_text": "Guide £220,000",
+   "property_type": "end-terrace",
+   "beds": 3,
+   "m2": null,
+   "tenure": "conflicting (freehold in listing text, leasehold in features)",
+   "condition": "unknown",
+   "flags": [
+    "no chain"
+   ],
+   "agent": "Whitehornes",
+   "url": "https://www.rightmove.co.uk/properties/166354400",
+   "status": "judged",
+   "verified": false,
+   "source": "Probate and executor sales",
+   "notes": "WebFetch refused; details from a search snippet only. Vacant possession not mentioned. Tenure conflicts. Separate Odom Court semi is Sold STC, so excluded.",
+   "id": "H0382-s2-odom-court",
+   "urls": [
+    "https://whitehornes.co.uk/property-for-sale/odom-court-heeley-s2/",
+    "https://www.rightmove.co.uk/properties/166354400"
+   ],
+   "sources": [
+    "Probate and executor sales",
+    "Rightmove",
+    "Whitehornes"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     220000
+    ]
+   ],
+   "out_reason": null,
+   "runs": [
+    {
+     "run": "1",
+     "date": "2026-12-14",
+     "live": true,
+     "asking": 220000,
+     "V": 215000,
+     "W": 60000,
+     "C": 3000,
+     "m2": null,
+     "type": "end-terrace",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 4,
+     "scores": {
+      "1": 1,
+      "3": 3,
+      "4": 4,
+      "5": 2,
+      "6": 4,
+      "7": 4,
+      "8": 2,
+      "9": 3,
+      "10": 3,
+      "11": 3,
+      "12": 4,
+      "13": 3,
+      "14": 3,
+      "15": 4,
+      "16": 3,
+      "17": 3
+     },
+     "est": 15,
+     "verdict": "PASS",
+     "risk": "Could not open any listing, floorplan or sold-price page (WebFetch refused every URL), so all facts are search snippets: status, tenure, hall, layout and condition unverified. Buy test negative on estimates (0.9V - 1.15W - C - asking about ",
+     "v_basis": "est. Only same-street sale found: 6 Odom Court, semi, 76 m2, 235789 on 2025-12-12 (different type, condition unknown). Fewer than 3 same-type sales, so nearest similar street, terraces, none confirmed done-up: 44 Myrtle Drive S2 3HG 225000 on 2025-12-18; 98 Heeley Bank Road S2 3GJ 215000 on 2025-11-",
+     "url": "https://street.co.uk/platform/properties/2fbd719c-5220-4a19-801c-050031529bb9",
+     "anchors": {
+      "Sheffield railway station": "est. 40 min walk or 20 min bus"
+     }
+    }
+   ],
+   "retries": {},
+   "check": {
+    "date": "2026-12-14",
+    "status": "live",
+    "url": "https://www.rightmove.co.uk/properties/166354400",
+    "evidence": "Rightmove listing page for 3-bedroom end-of-terrace house, Odom Court, Heeley, S2 opened. No sold or under-offer label on the listing. The only status-like text, 'Recently sold & under offer', appears in the similar-properties section and was ignored. Note: the fetch returned a stored copy with unkn"
+   }
+  },
+  "H0383-s8-greenhill-avenue": {
+   "street": "Greenhill Avenue",
+   "area": "Greenhill (S8)",
+   "district": "S8",
+   "price": 300000,
+   "price_text": "Guide £300,000 (offers over), online auction",
+   "property_type": "detached bungalow",
+   "beds": 3,
+   "m2": null,
+   "tenure": "freehold",
+   "condition": "dated / cosmetic",
+   "flags": [
+    "auction"
+   ],
+   "agent": "Reeds Rains",
+   "url": "https://www.reedsrains.co.uk/property/detached-bungalow-for-sale-greenhill-avenue-sheffield-s8-id-woo240232",
+   "status": "out",
+   "verified": false,
+   "source": "Reeds Rains",
+   "notes": "Not opened: WebFetch refused. Search metadata dates listing about two years old, so may be stale or sold. Agent district 'Greenhill' is not on brief's S8 list: check. Bungalow counted as detached.",
+   "id": "H0383-s8-greenhill-avenue",
+   "urls": [
+    "https://www.reedsrains.co.uk/property/detached-bungalow-for-sale-greenhill-avenue-sheffield-s8-id-woo240232"
+   ],
+   "sources": [
+    "Reeds Rains"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     300000
+    ]
+   ],
+   "out_reason": "area",
+   "runs": [],
+   "retries": {}
+  },
+  "H0384-s11-osberton-place": {
+   "street": "Osberton Place",
+   "area": "S11 (district not stated)",
+   "district": "S11",
+   "price": 265000,
+   "price_text": "Offers over £265,000; Modern Method of Auction, opening bid £265,000",
+   "property_type": "semi-detached",
+   "beds": 3,
+   "m2": null,
+   "tenure": "leasehold, 734 years",
+   "condition": "dated / cosmetic",
+   "flags": [
+    "auction",
+    "leasehold"
+   ],
+   "agent": "Reeds Rains",
+   "url": "https://www.reedsrains.co.uk/property/semi-detached-house-for-sale-osberton-place-sheffield-s11-id-sci250231",
+   "status": "out",
+   "verified": false,
+   "source": "Reeds Rains",
+   "notes": "Not opened: WebFetch refused. Auction with 77-day reservation; auction date not confirmed. District not in snippet: check it is on brief's S11 list.",
+   "id": "H0384-s11-osberton-place",
+   "urls": [
+    "https://www.reedsrains.co.uk/property/semi-detached-house-for-sale-osberton-place-sheffield-s11-id-sci250231"
+   ],
+   "sources": [
+    "Reeds Rains"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     265000
+    ]
+   ],
+   "out_reason": "area",
+   "runs": [],
+   "retries": {}
+  },
+  "H0385-s8-crawford-road": {
+   "street": "Crawford Road",
+   "area": "Norton Lees",
+   "district": "S8",
+   "price": 325000,
+   "price_text": "Offers over £325,000",
+   "property_type": "semi-detached",
+   "beds": 3,
+   "m2": null,
+   "tenure": null,
+   "condition": "unknown",
+   "flags": [],
+   "agent": "Staves (Woodseats)",
+   "url": "https://www.rightmove.co.uk/properties/172514165",
+   "status": "judged",
+   "verified": false,
+   "source": "Rightmove",
+   "notes": "OTM and Zoopla show Staves S8 9BU at offers over £325k; OTM has an unitless '785' (could be sq ft, ~73 m², under 75); another Staves Crawford Rd listing is SSTC.",
+   "id": "H0385-s8-crawford-road",
+   "urls": [
+    "https://www.rightmove.co.uk/properties/172514165"
+   ],
+   "sources": [
+    "Rightmove"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     325000
+    ]
+   ],
+   "out_reason": null,
+   "runs": [
+    {
+     "run": "1",
+     "date": "2026-12-14",
+     "live": false,
+     "asking": 325000,
+     "V": null,
+     "W": null,
+     "C": 4250,
+     "m2": 73,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 4,
+     "scores": {},
+     "est": 0,
+     "verdict": "REJECT",
+     "risk": "Sold subject to contract per search snippets, so not buyable; the snippets conflict on status and the listing pages were refused on fetch.",
+     "v_basis": "not computed: listing sold subject to contract, run stopped at step 1",
+     "url": "https://www.rightmove.co.uk/properties/172514165",
+     "anchors": {
+      "Sheffield railway station": null
+     }
+    }
+   ],
+   "retries": {
+    "H0385-s8-crawford-road_r1": 1
+   }
+  },
+  "H0386-s7-84-carter-knowle-road": {
+   "street": "84 Carter Knowle Road",
+   "area": "Carterknowle",
+   "district": "S7",
+   "price": 280000,
+   "price_text": "Offers around £280,000 (Saxton Mee); £320,000 (brochure)",
+   "property_type": "semi-detached",
+   "beds": 3,
+   "m2": null,
+   "tenure": null,
+   "condition": "unknown",
+   "flags": [],
+   "agent": "Saxton Mee",
+   "url": "https://www.rightmove.co.uk/properties/169526318",
+   "status": "judged",
+   "verified": false,
+   "source": "Rightmove",
+   "notes": "Prices conflict; a 10 Dec 2025 auction at £280k has passed; may duplicate known Carter Knowle Rd spencers 33798265 (£320k).",
+   "id": "H0386-s7-84-carter-knowle-road",
+   "urls": [
+    "https://www.rightmove.co.uk/properties/169526318"
+   ],
+   "sources": [
+    "Rightmove"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     280000
+    ]
+   ],
+   "out_reason": null,
+   "runs": [
+    {
+     "run": "1",
+     "date": "2026-12-14",
+     "live": false,
+     "asking": 280000,
+     "V": null,
+     "W": null,
+     "C": 3000,
+     "m2": 82,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 6,
+     "scores": {},
+     "est": 0,
+     "verdict": "REJECT",
+     "risk": "Probably no longer for sale: Land Registry data (via Housemetric) shows 84 Carter Knowle Road sold 30 Jan 2026 for £263,000, after the £280k online auction ended 10 Dec 2025; the £320k brochure and Spencers listing are undated, and I could ",
+     "v_basis": "not computed: no 3 done-up semi sales on Carter Knowle Road found. 84 itself sold 30 Jan 2026 for £263,000 with a Land Registry 'B' marker (non-standard sale). Other Carter Knowle Road semis sold £380k-£545k in 2024-25, condition unknown (est.)",
+     "url": "https://www.saxtonmee.co.uk/properties-for-sale/property/11405-carter-knowle-road-carterknowle-sheffield",
+     "anchors": {
+      "Sheffield railway station": "est. 25 min by bus (est., not checked)"
+     }
+    }
+   ],
+   "retries": {
+    "H0386-s7-84-carter-knowle-road_r1": 1
+   }
+  },
+  "H0387-s7-thorne-road": {
+   "street": "Thorne Road",
+   "area": "unconfirmed (S7 1RG)",
+   "district": "S7",
+   "price": 290000,
+   "price_text": "Offers over £290,000",
+   "property_type": "semi-detached",
+   "beds": 3,
+   "m2": null,
+   "tenure": "leasehold",
+   "condition": "unknown",
+   "flags": [
+    "leasehold"
+   ],
+   "agent": null,
+   "url": "https://www.rightmove.co.uk/properties/173886554",
+   "status": "out",
+   "verified": false,
+   "source": "Rightmove",
+   "notes": "Search snippet only; check the district (Nether Edge or Sharrow) fits the S7 list.",
+   "id": "H0387-s7-thorne-road",
+   "urls": [
+    "https://www.rightmove.co.uk/properties/173886554"
+   ],
+   "sources": [
+    "Rightmove"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     290000
+    ]
+   ],
+   "out_reason": "area",
+   "runs": [],
+   "retries": {}
+  },
+  "H0388-s2-hartopp-road": {
+   "street": "Hartopp Road",
+   "area": "Heeley (per search; unconfirmed)",
+   "district": "S2",
+   "price": 150000,
+   "price_text": "Guide £150,000",
+   "property_type": "end-terrace",
+   "beds": 3,
+   "m2": null,
+   "tenure": "freehold",
+   "condition": "unknown",
+   "flags": [
+    "no chain"
+   ],
+   "agent": null,
+   "url": "https://www.rightmove.co.uk/properties/162245270",
+   "status": "judged",
+   "verified": false,
+   "source": "Rightmove",
+   "notes": "Tagged end-terrace but description says semi-detached; search snippet only; bottom of price band.",
+   "id": "H0388-s2-hartopp-road",
+   "urls": [
+    "https://www.rightmove.co.uk/properties/162245270"
+   ],
+   "sources": [
+    "Rightmove"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     150000
+    ]
+   ],
+   "out_reason": null,
+   "runs": [
+    {
+     "run": "1",
+     "date": "2026-12-14",
+     "live": true,
+     "asking": 150000,
+     "V": 166000,
+     "W": 75000,
+     "C": 3000,
+     "m2": null,
+     "type": "end-terrace",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 4,
+     "scores": {
+      "1": 1,
+      "3": 1,
+      "4": 2,
+      "5": 3,
+      "6": 4,
+      "7": 4,
+      "8": 2,
+      "9": 3,
+      "10": 3,
+      "11": 3,
+      "12": 3,
+      "13": 3,
+      "14": 3,
+      "15": 2,
+      "16": 3,
+      "17": 2
+     },
+     "est": 16,
+     "verdict": "PASS",
+     "risk": "Listing not opened (fetch refused): snippet reports 572 days of listing age, so it may be stale; hall door, layout, condition and floor area unknown; V rests on 2 unrenovated sales, so finished value is likely understated.",
+     "v_basis": "2 sales in last 2 years (fewer than 3 on Hartopp Road, so nearest similar streets): 19 Hartopp Road S2 3LG, 20 Oct 2025, 157000, from search snippet (https://nethouseprices.com/house-prices/hartopp%20road,%20sheffield,%20s2); 16 Hartopp Close S2 3LJ, 12 Sep 2025, 175000 (https://housemetric.co.uk/ho",
+     "url": "https://www.rightmove.co.uk/properties/162245270",
+     "anchors": {
+      "Sheffield railway station": "30 min by bus (est.)"
+     }
+    }
+   ],
+   "retries": {
+    "H0388-s2-hartopp-road_r1": 1
+   }
+  },
+  "H0389-s8-28-fraser-drive": {
+   "street": "28 Fraser Drive",
+   "area": "",
+   "district": "S8",
+   "price": 199950,
+   "price_text": "£199,950",
+   "property_type": "end terrace",
+   "beds": 3,
+   "m2": null,
+   "tenure": null,
+   "condition": "unknown",
+   "flags": [
+    "no chain"
+   ],
+   "agent": "Staves",
+   "url": "https://www.stavesestateagents.co.uk/property-for-sale-3-bedroom-end-terrace-in-sheffield-13",
+   "status": "judged",
+   "verified": false,
+   "source": "Staves",
+   "notes": "address conflict: body says 28 Fraser Drive, page title says 42 Ormond Drive; district not confirmed",
+   "id": "H0389-s8-28-fraser-drive",
+   "urls": [
+    "https://www.stavesestateagents.co.uk/property-for-sale-3-bedroom-end-terrace-in-sheffield-13"
+   ],
+   "sources": [
+    "Staves"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     199950
+    ]
+   ],
+   "out_reason": null,
+   "runs": [
+    {
+     "run": "1",
+     "date": "2026-12-14",
+     "live": null,
+     "asking": 199950,
+     "V": 255000,
+     "W": 130000,
+     "C": 3000,
+     "m2": null,
+     "type": "end-terrace",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 4,
+     "scores": {},
+     "est": 0,
+     "verdict": "PASS",
+     "risk": "Listing not opened (every fetch refused). OnTheMarket search summary says sold subject to contract, so it may be off the market. On est. numbers most-to-offer (0.9V − 1.15W − C) is about 77000, well under the 199950 asking, so the buy test ",
+     "v_basis": "est. Fewer than 3 same-street sales in last 2 years found. Only one: 5 Fraser Drive, 20 Jan 2026, £222500, terraced freehold (https://domovita.co.uk/sold-prices/street/s8/fraser-drive), not known to be done-up. Older, outside 2 years, not known to be done-up: 30 Fraser Drive, 1 Jul 2024, £220000; 14",
+     "url": "https://www.stavesestateagents.co.uk/property-for-sale-3-bedroom-end-terrace-in-sheffield-13",
+     "anchors": {
+      "Sheffield railway station": "est. 50 min walk or about 25 min bus (roughly 4 km; not checked on a map)"
+     }
+    }
+   ],
+   "retries": {
+    "H0389-s8-28-fraser-drive_r1": 1
+   }
+  },
+  "H0390-s8-71-thorpe-house-avenue": {
+   "street": "71 Thorpe House Avenue",
+   "area": "Norton Lees",
+   "district": "S8",
+   "price": 240000,
+   "price_text": "Guide £240,000 - £250,000 (other snapshot £250,000 - £260,000)",
+   "property_type": "semi-detached",
+   "beds": 3,
+   "m2": null,
+   "tenure": null,
+   "condition": "unknown",
+   "flags": [],
+   "agent": "Staves",
+   "url": "https://www.stavesestateagents.co.uk/property-for-sale-3-bedroom-semi-in-sheffield-136",
+   "status": "judged",
+   "verified": false,
+   "source": "Staves",
+   "notes": "two snapshots give different guide prices; area inferred from estate name",
+   "id": "H0390-s8-71-thorpe-house-avenue",
+   "urls": [
+    "https://www.stavesestateagents.co.uk/property-for-sale-3-bedroom-semi-in-sheffield-136"
+   ],
+   "sources": [
+    "Staves"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     240000
+    ]
+   ],
+   "out_reason": null,
+   "runs": [
+    {
+     "run": "1",
+     "date": "2026-12-14",
+     "live": null,
+     "asking": 240000,
+     "V": 285000,
+     "W": 110000,
+     "C": 3000,
+     "m2": 67,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 5,
+     "scores": {},
+     "est": 16,
+     "verdict": "PASS",
+     "risk": "Listing not found or opened (every WebFetch was refused), so asking 240000 is unverified; no. 71 last sold 19 Sep 2025 for 249000, above asking; at est. W 110000 the buy test margin is about -113000 (est.)",
+     "v_basis": "3 semi-detached sales on Thorpe House Avenue in last 2 years: 71 on 19 Sep 2025 at 249000 (67 m2); 73 on 25 Sep 2025 at 285000 (67 m2); 59 on 21 Jul 2025 at 295000 (4-bed, 102 m2). Median 285000. Done-up status not verified. Excluded 64 (11 Oct 2024, 270000): outside 2 years",
+     "url": "",
+     "anchors": {
+      "Sheffield railway station": "est. 20 min bus, about 50 min walk"
+     }
+    }
+   ],
+   "retries": {
+    "H0390-s8-71-thorpe-house-avenue_r1": 1
+   }
+  },
+  "H0391-s8-34-brocklehurst-avenue": {
+   "street": "34 Brocklehurst Avenue",
+   "area": "",
+   "district": "S8",
+   "price": 295000,
+   "price_text": "£295,000",
+   "property_type": "semi-detached",
+   "beds": 3,
+   "m2": null,
+   "tenure": "freehold",
+   "condition": "needs full refurb",
+   "flags": [
+    "no chain"
+   ],
+   "agent": "Staves",
+   "url": "https://www.stavesestateagents.co.uk/property-for-sale-3-bedroom-semi-in-sheffield-92",
+   "status": "judged",
+   "verified": false,
+   "source": "Staves",
+   "notes": "district not stated in snippet; confirm it is an allowed S8 area",
+   "id": "H0391-s8-34-brocklehurst-avenue",
+   "urls": [
+    "https://www.stavesestateagents.co.uk/property-for-sale-3-bedroom-semi-in-sheffield-92"
+   ],
+   "sources": [
+    "Staves"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     295000
+    ]
+   ],
+   "out_reason": null,
+   "runs": [
+    {
+     "run": "1",
+     "date": "2026-12-14",
+     "live": true,
+     "asking": 295000,
+     "V": 337000,
+     "W": 80000,
+     "C": 3000,
+     "m2": null,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 3,
+     "scores": {
+      "1": 1,
+      "3": 4,
+      "4": 4,
+      "5": 3,
+      "6": 4,
+      "7": 4,
+      "8": 4,
+      "9": 3,
+      "10": 3,
+      "11": 3,
+      "12": 4,
+      "13": 3,
+      "14": 3,
+      "15": 4,
+      "16": 3,
+      "17": 3
+     },
+     "est": 15,
+     "verdict": "PASS",
+     "risk": "Cost basis est. 390000 (asking, works, fees) is above the 2025 street sales found (332000-377000, unrenovated), so the refurb may not pay back; the listing and sales pages could not be opened (proxy refused), and another Staves page reporte",
+     "v_basis": "est.: no 3 done-up same-type sales on the street in the last 2 years found. Median of the 3 sales found, none confirmed done-up: 49 Brocklehurst Avenue semi freehold 25 Mar 2025 332000 (nethouseprices); 21 Brocklehurst Avenue Feb 2025 337000 (doogal, terraced there, 1950s semi per Hunters); 29 Brock",
+     "url": "https://www.stavesestateagents.co.uk/property-for-sale-3-bedroom-semi-in-sheffield-92",
+     "anchors": {
+      "Sheffield railway station": "est. 30 min by bus"
+     }
+    },
+    {
+     "run": "2",
+     "date": "2026-12-14",
+     "live": true,
+     "asking": 295000,
+     "V": 337000,
+     "W": 95000,
+     "C": 3000,
+     "m2": null,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 2,
+     "scores": {
+      "1": 1,
+      "3": 4,
+      "4": 4,
+      "5": 3,
+      "6": 4,
+      "7": 4,
+      "8": 3,
+      "9": 3,
+      "10": 3,
+      "11": 3,
+      "12": 4,
+      "13": 2,
+      "14": 3,
+      "15": 4,
+      "16": 3,
+      "17": 3
+     },
+     "est": 16,
+     "verdict": "PASS",
+     "risk": "Asking is about 88% of an unverified V, and the listing page could not be opened (fetch refused), so works (95000) and floor area are est. with no floorplan or survey.",
+     "v_basis": "est. median of 3 sales in last 2 yrs, done-up status not confirmed: 21 Brocklehurst Avenue, 21 Feb 2025, 337000 (sold list shows type Terraced); 49 Brocklehurst Avenue, semi freehold, 25 Mar 2025, 332000; 29 Brocklehurst Avenue, 20 Oct 2025, 377000 (sold list shows Terraced, listing says semi). Type",
+     "url": "https://www.stavesestateagents.co.uk/property-for-sale-3-bedroom-semi-in-sheffield-92",
+     "anchors": {
+      "Sheffield railway station": "est. 25 min by bus, 15 min by car (not measured)"
+     }
+    },
+    {
+     "run": "3",
+     "date": "2026-12-14",
+     "live": null,
+     "asking": 295000,
+     "V": null,
+     "W": null,
+     "C": 3000,
+     "m2": null,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 4,
+     "scores": {},
+     "est": 0,
+     "verdict": "PASS",
+     "risk": "Listing never opened (every fetch refused by the proxy) and live status unknown; a sale-record summary shows 34 sold Aug 2026 for 274140 as leasehold, which conflicts with the freehold listing, so the house may be gone or mis-recorded. Verd",
+     "v_basis": "Not computed: no 3 done-up same-street sales in the last 2 years found. Older sales only: 32 at 470000 (Aug 2022), 17 at 415000 (Jul 2022), 30 at 327000 (Dec 2020); none confirmed done-up. Nearest-street fallback not done.",
+     "url": "https://www.stavesestateagents.co.uk/property-for-sale-3-bedroom-semi-in-sheffield-92",
+     "anchors": {
+      "Sheffield railway station": "est. 30-40 min by bus; not checked"
+     }
+    }
+   ],
+   "retries": {
+    "H0391-s8-34-brocklehurst-avenue_r2": 1,
+    "H0391-s8-34-brocklehurst-avenue_r3": 1
+   },
+   "check": {
+    "date": "2026-12-14",
+    "status": "sstc",
+    "url": null,
+    "evidence": "\"SALE AGREED\" (as summarised by the page fetch, not verbatim; the only status word shown for this house). Page opened and matches 34 Brocklehurst Avenue, S8."
+   },
+   "parked": "sstc on listing check 2026-12-14: \"SALE AGREED\" (as summarised by the page fetch, not verbatim; the only status word shown for this house). Page opened an"
+  },
+  "H0392-s7-wath-road": {
+   "street": "Wath Road",
+   "area": "Nether Edge",
+   "district": "S7",
+   "price": 325000,
+   "price_text": "Guide £325,000 (description £325,000–£350,000)",
+   "property_type": "terraced (end/mid not stated)",
+   "beds": 3,
+   "m2": 122.2,
+   "tenure": "leasehold",
+   "condition": "unknown",
+   "flags": [
+    "leasehold"
+   ],
+   "agent": "Whitehorne Independent",
+   "url": "https://whitehornes.co.uk/property-for-sale/wath-road-nether-edge-s7-2/",
+   "status": "judged",
+   "verified": false,
+   "source": "Whitehornes",
+   "notes": "1,315 sq ft; guide at top of band; no Sold label seen in snippet.",
+   "id": "H0392-s7-wath-road",
+   "urls": [
+    "https://whitehornes.co.uk/property-for-sale/wath-road-nether-edge-s7-2/"
+   ],
+   "sources": [
+    "Whitehornes"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     325000
+    ]
+   ],
+   "out_reason": null,
+   "runs": [
+    {
+     "run": "1",
+     "date": "2026-12-14",
+     "live": false,
+     "asking": 325000,
+     "V": null,
+     "W": null,
+     "C": null,
+     "m2": 122,
+     "type": "terrace",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 0,
+     "scores": {},
+     "est": 0,
+     "verdict": "REJECT",
+     "risk": "Listing shows sold subject to contract, taken from search snippets only: all 8 WebFetch attempts were refused by the proxy, so the page itself was not opened. Not buyable as listed.",
+     "v_basis": "not computed: stopped at step 1 (listing sold STC). Only same-street sale in the 2-year window found: 73 Wath Road, 20 May 2025, 305000, 86 m2 (done-up status not checked)",
+     "url": "https://street.co.uk/platform/properties/5b35cc84-5150-44d3-8e5a-ffeb2e0e4f34",
+     "anchors": {
+      "Sheffield railway station": null
+     }
+    }
+   ],
+   "retries": {
+    "H0392-s7-wath-road_r1": 1
+   }
+  },
+  "H0393-s7-empire-road": {
+   "street": "Empire Road",
+   "area": "Nether Edge",
+   "district": "S7",
+   "price": 210000,
+   "price_text": "Guide £210,000",
+   "property_type": "terraced (end/mid not stated)",
+   "beds": 3,
+   "m2": 91.0,
+   "tenure": "leasehold",
+   "condition": "unknown",
+   "flags": [
+    "leasehold"
+   ],
+   "agent": "Whitehorne Independent",
+   "url": "https://whitehornes.co.uk/property-for-sale/empire-road-nether-edge-s7/",
+   "status": "judged",
+   "verified": false,
+   "source": "Whitehornes",
+   "notes": "979 sq ft; terrace position not stated; no Sold label seen in snippet.",
+   "id": "H0393-s7-empire-road",
+   "urls": [
+    "https://whitehornes.co.uk/property-for-sale/empire-road-nether-edge-s7/"
+   ],
+   "sources": [
+    "Whitehornes"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     210000
+    ]
+   ],
+   "out_reason": null,
+   "runs": [
+    {
+     "run": "1",
+     "date": "2026-12-14",
+     "live": false,
+     "asking": 210000,
+     "V": null,
+     "W": null,
+     "C": 3000,
+     "m2": 91,
+     "type": "terrace",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 4,
+     "scores": {},
+     "est": 0,
+     "verdict": "REJECT",
+     "risk": "Snippets say Sold STC, so probably not buyable; no page could be opened (WebFetch refused), so status, price (210k guide vs 230k on Zoopla) and EPC (C vs D) are unverified.",
+     "v_basis": "not found: no 3 done-up same-street sales; 27 Empire Road (S7 1GJ) sold 207500 in May 2026 as leasehold, condition unknown (search snippet, source not confirmed)",
+     "url": "https://whitehornes.co.uk/property-for-sale/empire-road-nether-edge-s7/",
+     "anchors": {
+      "Sheffield railway station": "est. 40 min walk; est. 15 min bus"
+     }
+    }
+   ],
+   "retries": {}
+  },
+  "H0394-s7-south-view-road": {
+   "street": "South View Road",
+   "area": "Nether Edge",
+   "district": "S7",
+   "price": 250000,
+   "price_text": "Guide £250,000 (description £250,000–£260,000)",
+   "property_type": "terraced (Victorian villa; end/mid not stated)",
+   "beds": 3,
+   "m2": 129.0,
+   "tenure": "freehold",
+   "condition": "unknown",
+   "flags": [],
+   "agent": "Whitehorne Independent",
+   "url": "https://whitehornes.co.uk/property-for-sale/south-view-road-nether-edge-s7/",
+   "status": "judged",
+   "verified": false,
+   "source": "Whitehornes",
+   "notes": "1,389 sq ft; terrace position not stated; no Sold label seen in snippet.",
+   "id": "H0394-s7-south-view-road",
+   "urls": [
+    "https://whitehornes.co.uk/property-for-sale/south-view-road-nether-edge-s7/"
+   ],
+   "sources": [
+    "Whitehornes"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     250000
+    ]
+   ],
+   "out_reason": null,
+   "runs": [
+    {
+     "run": "1",
+     "date": "2026-12-14",
+     "live": null,
+     "asking": 250000,
+     "V": null,
+     "W": null,
+     "C": 3000,
+     "m2": 129,
+     "type": "end-terrace",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 5,
+     "scores": {},
+     "est": 0,
+     "verdict": "PASS",
+     "risk": "Listing could not be opened (WebFetch refused on every host tried), so price, condition, hall position and live status are unverified; a search snippet for Whitehornes Rightmove listing 87342213 says 'finished internally to a really high st",
+     "v_basis": "Not set: only 2 sales in the last 2 years found on South View Road: 66 S7 1DD, 31 Jan 2025, 257000; 193 S7 1DE, 20 Feb 2025, 281000. Condition unknown, so neither is confirmed done-up. 97 S7 1DB, 17 May 2024, 253500 is outside 2 years. Nearest-street fallback not run.",
+     "url": "https://whitehornes.co.uk/property-for-sale/south-view-road-nether-edge-s7/",
+     "anchors": {
+      "Sheffield railway station": "est. 20 min by bus (not checked)"
+     }
+    }
+   ],
+   "retries": {
+    "H0394-s7-south-view-road_r1": 1
+   }
+  },
+  "H0395-s7-tavistock-road": {
+   "street": "Tavistock Road",
+   "area": "Nether Edge",
+   "district": "S7",
+   "price": 200000,
+   "price_text": "Guide £200,000–£210,000",
+   "property_type": "terraced (end/mid not stated)",
+   "beds": 2,
+   "m2": 81.8,
+   "tenure": "freehold",
+   "condition": "unknown",
+   "flags": [],
+   "agent": "Whitehorne Independent",
+   "url": "https://whitehornes.co.uk/property-for-sale/tavistock-road-nether-edge-s7-2/",
+   "status": "judged",
+   "verified": false,
+   "source": "Whitehornes",
+   "notes": "2-bed; 881 sq ft across two floors; terrace position not stated; no Sold label seen in snippet.",
+   "id": "H0395-s7-tavistock-road",
+   "urls": [
+    "https://whitehornes.co.uk/property-for-sale/tavistock-road-nether-edge-s7-2/"
+   ],
+   "sources": [
+    "Whitehornes"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     200000
+    ]
+   ],
+   "out_reason": null,
+   "runs": [
+    {
+     "run": "1",
+     "date": "2026-12-14",
+     "live": false,
+     "asking": 200000,
+     "V": 257000,
+     "W": null,
+     "C": 3000,
+     "m2": 82,
+     "type": "terrace",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 4,
+     "scores": {},
+     "est": 0,
+     "verdict": "REJECT",
+     "risk": "Rightmove shows 'Recently sold & under offer' while Whitehornes' Street page still says For Sale, so it may not be buyable; no page could be opened, so all facts come from search snippets.",
+     "v_basis": "3 terrace sales on Tavistock Road S7, last 2 years: 33 (8 Dec 2025, £222,000, freehold), 59 (2 Dec 2025, £257,000, freehold), 83 (5 Dec 2025, £295,000, leasehold); median £257,000; done-up status not verified; est.",
+     "url": "https://www.rightmove.co.uk/properties/164837996",
+     "anchors": {
+      "Sheffield railway station": "est. 35 min walk"
+     }
+    }
+   ],
+   "retries": {
+    "H0395-s7-tavistock-road_r1": 1
+   }
+  },
+  "H0396-s7-wake-road": {
+   "street": "Wake Road",
+   "area": "Nether Edge",
+   "district": "S7",
+   "price": 325000,
+   "price_text": "Guide £325,000–£350,000",
+   "property_type": "terraced (end/mid not stated)",
+   "beds": 4,
+   "m2": 171.5,
+   "tenure": "leasehold",
+   "condition": "unknown",
+   "flags": [
+    "leasehold"
+   ],
+   "agent": "Whitehorne Independent",
+   "url": "https://whitehornes.co.uk/property-for-sale/wake-road-nether-edge-s7-3/",
+   "status": "judged",
+   "verified": false,
+   "source": "Whitehornes",
+   "notes": "1,846 sq ft; guide at top of band; no Sold label seen in snippet.",
+   "id": "H0396-s7-wake-road",
+   "urls": [
+    "https://whitehornes.co.uk/property-for-sale/wake-road-nether-edge-s7-3/"
+   ],
+   "sources": [
+    "Whitehornes"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     325000
+    ]
+   ],
+   "out_reason": null,
+   "runs": [
+    {
+     "run": "1",
+     "date": "2026-12-14",
+     "live": false,
+     "asking": 325000,
+     "V": null,
+     "W": null,
+     "C": 4250,
+     "m2": 172,
+     "type": "terrace",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 0,
+     "scores": {},
+     "est": 0,
+     "verdict": "REJECT",
+     "risk": "Listing tagged Sold STC in search results, so it is not available to buy; the listing page refused to open, so this is unverified",
+     "v_basis": "not searched: stopped at listing status (sold STC)",
+     "url": "https://whitehornes.co.uk/property-for-sale/wake-road-nether-edge-s7-3/",
+     "anchors": {
+      "Sheffield railway station": null
+     }
+    }
+   ],
+   "retries": {
+    "H0396-s7-wake-road_r1": 1
+   }
+  },
+  "H0397-s8-chesterfield-road-south": {
+   "street": "Chesterfield Road South",
+   "area": "Chesterfield Road South (S8 neighbourhood not confirmed)",
+   "district": "S8",
+   "price": 250000,
+   "price_text": "Guide £250,000–£265,000",
+   "property_type": "semi-detached",
+   "beds": 3,
+   "m2": 96.3,
+   "tenure": "freehold",
+   "condition": "good / done",
+   "flags": [
+    "no chain",
+    "price reduced"
+   ],
+   "agent": null,
+   "url": "https://www.zoopla.co.uk/for-sale/details/60293649/",
+   "status": "out",
+   "verified": false,
+   "source": "Zoopla",
+   "notes": "Live page refused by proxy; URL taken from search title; S8 neighbourhood and live status unconfirmed.",
+   "id": "H0397-s8-chesterfield-road-south",
+   "urls": [
+    "https://www.zoopla.co.uk/for-sale/details/60293649/"
+   ],
+   "sources": [
+    "Zoopla"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     250000
+    ]
+   ],
+   "out_reason": "area",
+   "runs": [],
+   "retries": {}
+  },
+  "H0398-s7-dalmore-road": {
+   "street": "Dalmore Road",
+   "area": "Carterknowle",
+   "district": "S7",
+   "price": 274950,
+   "price_text": "£274,950 (guide £275,000–£280,000)",
+   "property_type": "semi-detached",
+   "beds": 3,
+   "m2": null,
+   "tenure": null,
+   "condition": "unknown",
+   "flags": [],
+   "agent": "Whitehorne Independent Estate Agents",
+   "url": "https://www.zoopla.co.uk/for-sale/details/51500294",
+   "status": "judged",
+   "verified": false,
+   "source": "Zoopla",
+   "notes": "Live page refused by proxy; Zoopla price history shows first listed May 2019, so probably stale; size and tenure not seen.",
+   "id": "H0398-s7-dalmore-road",
+   "urls": [
+    "https://www.zoopla.co.uk/for-sale/details/51500294"
+   ],
+   "sources": [
+    "Zoopla"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     274950
+    ]
+   ],
+   "out_reason": null,
+   "runs": [
+    {
+     "run": "1",
+     "date": "2026-12-14",
+     "live": true,
+     "asking": 274950,
+     "V": 335000,
+     "W": 100000,
+     "C": 3000,
+     "m2": 81,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 5,
+     "scores": {
+      "1": 2,
+      "3": 2,
+      "4": 5,
+      "5": 3,
+      "6": 4,
+      "7": 4,
+      "8": 3,
+      "9": 2,
+      "10": 3,
+      "11": 3,
+      "12": 4,
+      "13": 3,
+      "14": 3,
+      "15": 4,
+      "16": 3,
+      "17": 3
+     },
+     "est": 15,
+     "verdict": "PASS",
+     "risk": "Buy test fails on est. figures: 0.9 x 335000 = 301500 against asking + 1.15W + C = 392950, so the works eat the uplift; the listing page was refused, so tenure, hall and floorplan are unverified.",
+     "v_basis": "3 sales: 9 Dalmore Road, 10 Apr 2026, 335000 (domovita); 84 Carter Knowle Road, 30 Jan 2026, 263000 (nethouseprices); 3 Carter Knowle Road, Feb 2025, 545000 (primelocation). Only one same-street sale in 2 years, so nearest street used; all three are semis; done-up status unverified (est.)",
+     "url": "https://www.zoopla.co.uk/for-sale/details/51500294",
+     "anchors": {
+      "Sheffield railway station": "est. 20 min by bus; est. 50 min walk (about 4 km, not measured)"
+     }
+    },
+    {
+     "run": "2",
+     "date": "2026-12-14",
+     "live": true,
+     "asking": 274950,
+     "V": 350000,
+     "W": 100000,
+     "C": 3000,
+     "m2": 81,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 4,
+     "scores": {
+      "1": 2,
+      "3": 2,
+      "4": 5,
+      "5": 3,
+      "6": 4,
+      "7": 4,
+      "8": 3,
+      "9": 2,
+      "10": 3,
+      "11": 3,
+      "12": 4,
+      "13": 3,
+      "14": 3,
+      "15": 3,
+      "16": 3,
+      "17": 3
+     },
+     "est": 15,
+     "verdict": "PASS",
+     "risk": "Buy test is negative (est. -78000: 0.9 x 350000 - 115000 - 3000 - 274950), and the listing page would not open, so status, hall, tenure and floorplan are unchecked.",
+     "v_basis": "est. Fewer than 3 done-up same-street sales in 2 years found. Median of 3 est.: 335000 (9 Dalmore Road, semi, leasehold, sold 10 Apr 2026, state unknown; probably the same house as the haus listing sold STC at 335000), 350000 (28 Dalmore Road, 3-bed house, Sep 2025, unconfirmed by a second search), ",
+     "url": "https://www.zoopla.co.uk/for-sale/details/51500294",
+     "anchors": {
+      "Sheffield railway station": "30 min bus (est.)"
+     }
+    },
+    {
+     "run": "3",
+     "date": "2026-12-14",
+     "live": null,
+     "asking": 274950,
+     "V": null,
+     "W": null,
+     "C": 3000,
+     "m2": 81,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 5,
+     "scores": {},
+     "est": 0,
+     "verdict": "PASS",
+     "risk": "Listing page, photos and floorplan could not be opened, so live status, tenure, hall position, works cost and done-up comps are all unverified.",
+     "v_basis": "fewer than 3 done-up same-street sales found in 2 years; 9 Dalmore Rd semi 335,000 on 10 Apr 2026 (condition unknown); 7 Dalmore Rd semi 390,000 in Nov 2023 (outside 2 years, condition unknown); no nearby-street fallback used; V not set",
+     "url": "https://www.zoopla.co.uk/for-sale/details/51500294",
+     "anchors": {
+      "Sheffield railway station": "est. 25 min by bus; est. 60 min on foot"
+     }
+    }
+   ],
+   "retries": {
+    "H0398-s7-dalmore-road_r3": 1
+   },
+   "check": {
+    "date": "2026-12-14",
+    "status": "unknown",
+    "url": null,
+    "evidence": "No listing page for this house (Whitehorne, asking £274,950) was found. Saved Zoopla link https://www.zoopla.co.uk/for-sale/details/51500294 opened as a search-results page: 'We couldn't find any homes in your exact search area, but we've found others just outside and sorted them by nearest first.' "
+   }
+  },
+  "H0399-s8-woodseats-road": {
+   "street": "Woodseats Road",
+   "area": "Woodseats",
+   "district": "S8",
+   "price": 240000,
+   "price_text": "£240,000",
+   "property_type": "semi-detached",
+   "beds": 3,
+   "m2": null,
+   "tenure": null,
+   "condition": "unknown",
+   "flags": [],
+   "agent": null,
+   "url": "https://www.zoopla.co.uk/for-sale/details/71022323/",
+   "status": "judged",
+   "verified": false,
+   "source": "Zoopla",
+   "notes": "Live page refused by proxy; snippet says tenure tbc; agent, size and status not seen.",
+   "id": "H0399-s8-woodseats-road",
+   "urls": [
+    "https://www.zoopla.co.uk/for-sale/details/71022323/"
+   ],
+   "sources": [
+    "Zoopla"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     240000
+    ]
+   ],
+   "out_reason": null,
+   "runs": [
+    {
+     "run": "1",
+     "date": "2026-12-14",
+     "live": true,
+     "asking": 240000,
+     "V": 195000,
+     "W": 75000,
+     "C": 3000,
+     "m2": null,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 4,
+     "scores": {
+      "1": 1,
+      "3": 3,
+      "4": 5,
+      "5": 3,
+      "6": 4,
+      "7": 4,
+      "8": 3,
+      "9": 3,
+      "10": 3,
+      "11": 3,
+      "12": 2,
+      "13": 3,
+      "14": 4,
+      "15": 4,
+      "16": 3,
+      "17": 3
+     },
+     "est": 16,
+     "verdict": "PASS",
+     "risk": "Asking 240000 is about 23% above the 2025 semi sales (V est. 195000), so the buy test is deeply negative; I could not open the listing, photos or floorplan, so hall, tenure, floor area and works are unverified.",
+     "v_basis": "3 semi-detached sales on Woodseats Road: 142 (28 Feb 2025, 195000, 2-bed); 198 (3 Apr 2025, 210000, 2-bed); 150 (10 Nov 2025, 178000). Median 195000. Done-up status of these sales not checked, so est.",
+     "url": "https://www.zoopla.co.uk/for-sale/details/71022323",
+     "anchors": {
+      "Sheffield railway station": "est. 25 min by bus along the Woodseats Road 75/76 corridor; est. 60 min walk"
+     }
+    }
+   ],
+   "retries": {},
+   "check": {
+    "date": "2026-12-14",
+    "status": "unknown",
+    "url": null,
+    "evidence": "Saved Zoopla link https://www.zoopla.co.uk/for-sale/details/71022323/ (search-returned) opened as a results list titled 'Properties for sale in Woodseats Road, Sheffield S8' showing '1 results' and '24 close matches'. Its only card: price '£170,000', '2 beds, 1 bath, 1 reception', 'Staves Estate Age"
+   }
+  },
+  "H0400-s2-daresbury-road": {
+   "street": "Daresbury Road",
+   "area": "Heeley (inferred from S2 3LN neighbouring addresses)",
+   "district": "S2",
+   "price": 210000,
+   "price_text": "Offers over £210,000",
+   "property_type": "semi-detached",
+   "beds": 4,
+   "m2": null,
+   "tenure": "freehold",
+   "condition": "unknown",
+   "flags": [
+    "no chain",
+    "price reduced"
+   ],
+   "agent": null,
+   "url": "https://www.primelocation.com/for-sale/details/71681751/",
+   "status": "judged",
+   "verified": false,
+   "source": "Zoopla",
+   "notes": "PrimeLocation listing (shares Zoopla stock); live page refused by proxy. Listing date conflicts (22 Jul 2026 vs 29 Oct 2025 in other snippets). A £220k Daresbury Road 4-bed also appears, may be same house or another.",
+   "id": "H0400-s2-daresbury-road",
+   "urls": [
+    "https://www.primelocation.com/for-sale/details/71681751/"
+   ],
+   "sources": [
+    "Zoopla"
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    [
+     "2026-12-14",
+     210000
+    ]
+   ],
+   "out_reason": null,
+   "runs": [
+    {
+     "run": "1",
+     "date": "2026-12-14",
+     "live": true,
+     "asking": 210000,
+     "V": 260000,
+     "W": 60000,
+     "C": 3000,
+     "m2": null,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 3,
+     "scores": {
+      "1": 2,
+      "3": 1,
+      "4": 4,
+      "5": 4,
+      "6": 4,
+      "7": 4,
+      "8": 3,
+      "9": 4,
+      "10": 3,
+      "11": 3,
+      "12": 3,
+      "13": 3,
+      "14": 3,
+      "15": 4,
+      "16": 3,
+      "17": 3
+     },
+     "est": 15,
+     "verdict": "PASS",
+     "risk": "Price: on est. V 260000 and W 60000 the most you could pay is about 162000 against 210000 asking; listing pages refused (last reduction dated 22/06/2026), so live status, floor area and layout are unverified.",
+     "v_basis": "est. Only in-window street sale found: 49 Daresbury Road, freehold semi, 190000 on 21 Mar 2025 (size and condition unknown). No 3-sale done-up median and no nearest-street done-up sales found. est. done-up value about a quarter above 210000 asking.",
+     "url": "https://www.primelocation.com/for-sale/details/71681751/",
+     "anchors": {
+      "Sheffield railway station": "est. 30 min by bus; not checked"
+     }
+    },
+    {
+     "run": "2",
+     "date": "2026-12-14",
+     "live": true,
+     "asking": 220000,
+     "V": 190000,
+     "W": 85000,
+     "C": 3000,
+     "m2": null,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 4,
+     "scores": {
+      "1": 2,
+      "3": 2,
+      "4": 4,
+      "5": 4,
+      "6": 4,
+      "7": 3,
+      "8": 3,
+      "9": 4,
+      "10": 3,
+      "11": 2,
+      "12": 3,
+      "13": 3,
+      "14": 3,
+      "15": 4,
+      "16": 3,
+      "17": 3
+     },
+     "est": 16,
+     "verdict": "PASS",
+     "risk": "Asking £220k is £30k above the only recent street sale, so the buy margin is negative (est. -£150k); 'back to market' suggests a failed sale; listing, floorplan and photos not opened.",
+     "v_basis": "est. Only 1 sale on the street in 2 years, so fewer than 3: 49 Daresbury Rd, 21 Mar 2025, £190,000, semi, freehold, done-up status unknown. 47 Daresbury Rd, 27 Oct 2023, £170,000, is outside 2 years. No nearest-street done-up set found.",
+     "url": "https://www.primelocation.com/for-sale/details/71681751/",
+     "anchors": {
+      "Sheffield railway station": "est. 20 min by bus (about 60 min on foot)"
+     }
+    },
+    {
+     "run": "3",
+     "date": "2026-12-14",
+     "live": true,
+     "asking": 220000,
+     "V": 225000,
+     "W": 90000,
+     "C": 3000,
+     "m2": null,
+     "type": "semi",
+     "fails": [],
+     "fail_reasons": {},
+     "unconf": 4,
+     "scores": {
+      "1": 1,
+      "3": 1,
+      "4": 3,
+      "5": 4,
+      "6": 4,
+      "7": 4,
+      "8": 3,
+      "9": 3,
+      "10": 3,
+      "11": 2,
+      "12": 3,
+      "13": 2,
+      "14": 3,
+      "15": 4,
+      "16": 3,
+      "17": 3
+     },
+     "est": 16,
+     "verdict": "PASS",
+     "risk": "Listing not opened (proxy refused every fetch): live status is from a search snippet tagged 'Back to market' with no date; layout, floor area and condition are unknown, and V and W are est.",
+     "v_basis": "est. only 1 same-street sale in the last 2 years: 49 Daresbury Road, semi, 3 bed, 21 Mar 2025, 190000 (not known to be done-up); fewer than 3 found, so est. from it plus uplift for a 4-bed extended semi with garage and drive; nearest similar street 30 Daresbury Place, 3-bed terrace, 29 Aug 2025, 135",
+     "url": "https://www.primelocation.com/for-sale/details/71681751/",
+     "anchors": {
+      "Sheffield railway station": "est. 25 min by bus; no walk or transit time found"
+     }
+    }
+   ],
+   "retries": {
+    "H0400-s2-daresbury-road_r1": 1,
+    "H0400-s2-daresbury-road_r3": 1
+   },
+   "check": {
+    "date": "2026-12-14",
+    "status": "sstc",
+    "url": null,
+    "evidence": "PrimeLocation (saved link, opened via search result): \"Sold STC\" (also \"Chain free\", \"Reduced on 22/06/2026\"). OnTheMarket single-house page https://www.onthemarket.com/details/18098117/ (opened): \"Sold STC\" is the only status word, price \"Offers in excess of £210,000\", agent 2roost - Swallownest. R"
+   },
+   "parked": "sstc on listing check 2026-12-14: PrimeLocation (saved link, opened via search result): \"Sold STC\" (also \"Chain free\", \"Reduced on 22/06/2026\"). OnTheMark"
   }
  }
 }

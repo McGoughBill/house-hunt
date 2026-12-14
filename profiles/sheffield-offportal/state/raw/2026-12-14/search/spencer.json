@@ -1,0 +1,27 @@
+[
+  {
+    "street": "Alexandra Road",
+    "area": "Heeley",
+    "postcode_district": "S2",
+    "price_gbp": 225000,
+    "price_text": "£225,000 (Offers Around)",
+    "property_type": "end-terrace",
+    "beds": 3,
+    "baths": 1,
+    "receptions": 1,
+    "floor_area_m2": null,
+    "floor_area_source": null,
+    "tenure": "freehold",
+    "condition": "unknown",
+    "features": "three double bedrooms; front bedroom with extra internal room; cellar with potential; larger-than-average private rear garden; contemporary kitchen diner; Council Tax A; EPC E",
+    "flags": ["no chain"],
+    "agent": "Spencer Estate Agents",
+    "url": "https://www.spencersestateagents.co.uk/properties/34228003/",
+    "date_listed": null,
+    "status": "unconfirmed (listing snippet shows no sold label)",
+    "verified": false,
+    "known": false,
+    "source": "Spencer",
+    "notes": "Page refused by proxy; snippet only. Possible duplicate of known Rightmove 168022958 (same street, £225k). Another snapshot shows Sold (STC) at £220k: verify before use."
+  }
+]

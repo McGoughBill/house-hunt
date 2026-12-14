@@ -1,0 +1,50 @@
+{
+  "id": "H0394-s7-south-view-road",
+  "run": "1",
+  "live": null,
+  "listing_url": "https://whitehornes.co.uk/property-for-sale/south-view-road-nether-edge-s7/",
+  "asking": 250000,
+  "floor_area_m2": 129,
+  "house_type": "terrace",
+  "gates": {
+    "area": {"pass": true, "reason": "Nether Edge S7 is named in the brief as fine and neighbours Meersbrook and Endcliffe Park. Listing not opened."},
+    "budget": {"pass": true, "reason": "unconfirmed: asking 250000 is within 325000, but W is not priced, so asking + 1.15W + C <= 425000 cannot be checked. C is 3000."},
+    "tenure": {"pass": true, "reason": "Freehold per the Whitehornes listing summary in search results; the page itself was not opened."},
+    "structure": {"pass": true, "reason": "unconfirmed: listing and floorplan not read; no movement, subsidence, knotweed or spray foam evidence found."},
+    "vacant": {"pass": true, "reason": "unconfirmed: occupancy not stated in anything read."},
+    "hall": {"pass": true, "reason": "unconfirmed: listing text and floorplan not read, so where the front door opens is unknown."}
+  },
+  "V": 278000,
+  "v_basis": "est. median of 3 sales on South View Road in the last 2 years, not confirmed done-up: 193 (S7 1DE) 20 Feb 2025 £281,000 (leasehold); 64 (S7 1DD) Jul 2025 £278,000 (type and tenure unconfirmed); 66 (S7 1DD) 31 Jan 2025 £257,000 (leasehold). Street max 281000. Tenure and type mixed.",
+  "W": null,
+  "w_basis": "not priced: listing photos and floorplan could not be opened, so no works estimate.",
+  "C": 3000,
+  "scores": [
+    {"n": 1, "score": null, "est": null, "evidence": "not scored: listing not opened"},
+    {"n": 3, "score": null, "est": null, "evidence": "not scored: listing not opened"},
+    {"n": 4, "score": null, "est": null, "evidence": "not scored: listing not opened"},
+    {"n": 5, "score": null, "est": null, "evidence": "not scored: listing not opened"},
+    {"n": 6, "score": null, "est": null, "evidence": "not scored: listing not opened"},
+    {"n": 7, "score": null, "est": null, "evidence": "not scored: listing not opened"},
+    {"n": 8, "score": null, "est": null, "evidence": "not scored: listing not opened"},
+    {"n": 9, "score": null, "est": null, "evidence": "not scored: listing not opened"},
+    {"n": 10, "score": null, "est": null, "evidence": "not scored: listing not opened"},
+    {"n": 11, "score": null, "est": null, "evidence": "not scored: listing not opened"},
+    {"n": 12, "score": null, "est": null, "evidence": "not scored: listing not opened"},
+    {"n": 13, "score": null, "est": null, "evidence": "not scored: listing not opened"},
+    {"n": 14, "score": null, "est": null, "evidence": "not scored: listing not opened"},
+    {"n": 15, "score": null, "est": null, "evidence": "not scored: listing not opened"},
+    {"n": 16, "score": null, "est": null, "evidence": "not scored: listing not opened"},
+    {"n": 17, "score": null, "est": null, "evidence": "not scored: listing not opened"}
+  ],
+  "anchors": {"Sheffield railway station": "est. 35-40 min walk (est. ~3 km); est. 15-20 min bus"},
+  "verdict": "PASS",
+  "biggest_risk": "Listing not opened (every fetch refused by the proxy); status conflicts (a search summary says Sold STC, another shows £250,000 with no tag); condition, layout, hall and works cost all unknown.",
+  "sources": [
+    "https://whitehornes.co.uk/property-for-sale/south-view-road-nether-edge-s7/",
+    "https://whitehornes.co.uk/properties/for-sale/in-s7/",
+    "https://domovita.co.uk/sold-prices/street/s7/south-view-road",
+    "https://www.rightmove.co.uk/house-prices/s7-1dd.html",
+    "https://www.rightmove.co.uk/house-prices/s7-1de.html"
+  ]
+}

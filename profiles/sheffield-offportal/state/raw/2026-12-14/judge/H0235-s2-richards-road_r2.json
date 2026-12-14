@@ -1,0 +1,40 @@
+{"id": "H0235-s2-richards-road", "run": "2", "live": null, "listing_url": "https://street.co.uk/platform/properties/76ead99f-ee15-479d-9dbc-917a6801dd4f", "asking": 220000, "floor_area_m2": 109,
+ "house_type": "end-terrace",
+ "gates": {
+  "area": {"pass": true, "reason": "Heeley S2 is named as fine in the brief (/home/claude/house-hunt/profiles/sheffield-offportal/brief.md); the search results list the Street page as Richards Road, Heeley, S2"},
+  "budget": {"pass": true, "reason": "unconfirmed: asking £220,000 is under £325k; 1.15W + C not checked because W is unpriced (no floorplan or photos reached); the gate fails if W is above about £175,650"},
+  "tenure": {"pass": true, "reason": "unconfirmed: search snippet says leasehold (Offers In Region of £220,000 Leasehold); lease length and any covenant dispute not seen"},
+  "structure": {"pass": true, "reason": "unconfirmed: listing text not reached; no structural issue seen in the snippets"},
+  "vacant": {"pass": true, "reason": "unconfirmed: vacant possession not stated in any snippet seen"},
+  "hall": {"pass": true, "reason": "unconfirmed: no description or floorplan seen showing where the front door opens"}
+ },
+ "V": null, "v_basis": "Not met, so null. Only one same-street sale in the last 2 years: 185 Richards Road S2 3DW, terrace (3 bed), 89 m², 10 Nov 2025, £237,000, done-up status unknown (https://housemetric.co.uk/house-prices/Richards-Road/S2-3DW). Nearby: 89 Heeley Bank Road S2 3GL, terrace, 67 m², Sep 2025, £172,500, bedrooms unknown (https://housemetric.co.uk/31046228/S2-3GL/89+Heeley+Bank+Road). Fewer than 3 done-up sales found, so no median.",
+ "W": null, "w_basis": "Not priced, so null. No floorplan or photos reached; the listing could not be opened. Budget break-even: W above about £175,650 fails the budget gate.", "C": 3000,
+ "scores": [
+  {"n": 1, "score": null, "est": false, "evidence": "not scored: listing not opened; no floorplan, photos or done-up street £/m²"},
+  {"n": 3, "score": null, "est": false, "evidence": "not scored: V null"},
+  {"n": 4, "score": null, "est": false, "evidence": "not scored: V null"},
+  {"n": 5, "score": null, "est": false, "evidence": "not scored: listing not opened; floor area 109 m² comes from a search snippet of 1,173 sq ft only"},
+  {"n": 6, "score": null, "est": false, "evidence": "not scored: listing and floorplan not opened"},
+  {"n": 7, "score": null, "est": false, "evidence": "not scored: layout not seen"},
+  {"n": 8, "score": null, "est": false, "evidence": "not scored: garden, loft and neighbours not seen"},
+  {"n": 9, "score": null, "est": false, "evidence": "not scored: works not priced"},
+  {"n": 10, "score": null, "est": false, "evidence": "not scored: works not priced"},
+  {"n": 11, "score": null, "est": false, "evidence": "not scored: no survey or description seen"},
+  {"n": 12, "score": null, "est": false, "evidence": "not scored: street checks rest on the search result only"},
+  {"n": 13, "score": null, "est": false, "evidence": "not scored: no park distance checked"},
+  {"n": 14, "score": null, "est": false, "evidence": "not scored: no supermarket distance checked"},
+  {"n": 15, "score": null, "est": false, "evidence": "not scored: parking not confirmed; one snippet says on-street only, drive unconfirmed"},
+  {"n": 16, "score": null, "est": false, "evidence": "not scored: interior not seen"},
+  {"n": 17, "score": null, "est": false, "evidence": "not scored: exterior photos not seen"}
+ ],
+ "anchors": {"Sheffield railway station": "est. 15-25 min by bus, est. 50 min walk (not checked)"},
+ "verdict": "PASS", "biggest_risk": "Listing never opened (every fetch refused): status unresolved, as one Whitehornes search page says Sold STC and another does not; lease length, layout, hall and works all unseen.",
+ "sources": [
+  "https://street.co.uk/platform/properties/76ead99f-ee15-479d-9dbc-917a6801dd4f",
+  "https://whitehornes.co.uk/property-for-sale/richards-road-heeley-s2/",
+  "https://whitehornes.co.uk/properties/for-sale/in-heeley/",
+  "https://whitehornes.co.uk/properties/terraced-house-for-sale/in-s2/",
+  "https://housemetric.co.uk/house-prices/Richards-Road/S2-3DW",
+  "https://housemetric.co.uk/31046228/S2-3GL/89+Heeley+Bank+Road"
+ ]}
