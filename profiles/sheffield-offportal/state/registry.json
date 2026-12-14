@@ -30441,7 +30441,8 @@
    ],
    "retries": {
     "H0371-s2-olive-grove-road_r1": 1
-   }
+   },
+   "parked": "Bill 14 Dec: out of date or not to his taste"
   },
   "H0372-s8-little-norton-avenue": {
    "street": "Little Norton Avenue",
@@ -30651,7 +30652,8 @@
     "status": "live",
     "url": "https://www.hunters.com/properties-for-sale/3-bedrooms-house-in-backmoor-road-sheffield-s8-8lb-s8/34790693/",
     "evidence": "Hunters page (single-house listing, ID 34790693, Backmoor Road, Sheffield S8 8LB) opened. Status words quoted: \"£240,000 | Available\" and \"3 bedroom House For Sale\". No Sold STC, SSTC, Sale agreed, Under offer, Reserved or Sold wording on this page. Secondary: Rightmove listing 90552006 (stored copy"
-   }
+   },
+   "parked": "Bill 14 Dec: out of date or not to his taste"
   },
   "H0374-s8-abbey-view-road": {
    "street": "Abbey View Road",
@@ -30756,7 +30758,8 @@
    ],
    "retries": {
     "H0375-s8-nettleham-road-no-75_r1": 1
-   }
+   },
+   "parked": "Bill 14 Dec: out of date or not to his taste"
   },
   "H0376-s8-abbey-view-road": {
    "street": "Abbey View Road",
@@ -31247,7 +31250,8 @@
      }
     }
    ],
-   "retries": {}
+   "retries": {},
+   "parked": "Bill 14 Dec: out of date or not to his taste"
   },
   "H0382-s2-odom-court": {
    "street": "Odom Court",
@@ -31336,7 +31340,8 @@
     "status": "live",
     "url": "https://www.rightmove.co.uk/properties/166354400",
     "evidence": "Rightmove listing page for 3-bedroom end-of-terrace house, Odom Court, Heeley, S2 opened. No sold or under-offer label on the listing. The only status-like text, 'Recently sold & under offer', appears in the similar-properties section and was ignored. Note: the fetch returned a stored copy with unkn"
-   }
+   },
+   "parked": "Bill 14 Dec: out of date or not to his taste"
   },
   "H0383-s8-greenhill-avenue": {
    "street": "Greenhill Avenue",
@@ -31662,7 +31667,8 @@
    ],
    "retries": {
     "H0388-s2-hartopp-road_r1": 1
-   }
+   },
+   "parked": "Bill 14 Dec: out of date or not to his taste"
   },
   "H0389-s8-28-fraser-drive": {
    "street": "28 Fraser Drive",
@@ -31727,7 +31733,8 @@
    ],
    "retries": {
     "H0389-s8-28-fraser-drive_r1": 1
-   }
+   },
+   "parked": "Bill 14 Dec: out of date or not to his taste"
   },
   "H0390-s8-71-thorpe-house-avenue": {
    "street": "71 Thorpe House Avenue",
@@ -31790,7 +31797,8 @@
    ],
    "retries": {
     "H0390-s8-71-thorpe-house-avenue_r1": 1
-   }
+   },
+   "parked": "Bill 14 Dec: out of date or not to his taste"
   },
   "H0391-s8-34-brocklehurst-avenue": {
    "street": "34 Brocklehurst Avenue",
@@ -32134,7 +32142,8 @@
    ],
    "retries": {
     "H0394-s7-south-view-road_r1": 1
-   }
+   },
+   "parked": "Bill 14 Dec: out of date or not to his taste"
   },
   "H0395-s7-tavistock-road": {
    "street": "Tavistock Road",
@@ -32451,7 +32460,8 @@
     "status": "unknown",
     "url": null,
     "evidence": "No listing page for this house (Whitehorne, asking £274,950) was found. Saved Zoopla link https://www.zoopla.co.uk/for-sale/details/51500294 opened as a search-results page: 'We couldn't find any homes in your exact search area, but we've found others just outside and sorted them by nearest first.' "
-   }
+   },
+   "parked": "Bill 14 Dec: out of date or not to his taste"
   },
   "H0399-s8-woodseats-road": {
    "street": "Woodseats Road",
@@ -32535,7 +32545,8 @@
     "status": "unknown",
     "url": null,
     "evidence": "Saved Zoopla link https://www.zoopla.co.uk/for-sale/details/71022323/ (search-returned) opened as a results list titled 'Properties for sale in Woodseats Road, Sheffield S8' showing '1 results' and '24 close matches'. Its only card: price '£170,000', '2 beds, 1 bath, 1 reception', 'Staves Estate Age"
-   }
+   },
+   "parked": "Bill 14 Dec: out of date or not to his taste"
   },
   "H0400-s2-daresbury-road": {
    "street": "Daresbury Road",
